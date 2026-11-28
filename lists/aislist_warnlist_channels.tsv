@@ -1,9 +1,9 @@
 ! AiSList warnlist by YouTube channel ID
-! Source: https://github.com/Override92/AiSList/blob/84bc552d8020a34378a01f7f825bd3fe0acf83ae/AiSList/aislist_warnlist.txt
+! Source: https://github.com/Override92/AiSList/blob/8a666fb6b7d728b60bf2bb670ec31d6024684e74/AiSList/aislist_warnlist.txt
 ! License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), by the AiSList contributors;
 !   converted from handles to channel IDs by https://github.com/theSiegs/aislist-channel-ids
 ! Format: channel ID, a tab, the channel's name on YouTube as of the last check; lines starting with ! are comments
-! Names: 1249 channels
+! Names: 1256 channels
 UC-3EFheERl1W1z7IwmduzTg	shhupclips
 UC-4jBCkBdDLoxY_zrYkW9iQ	Fashion Model Look
 UC-8tvuLTOvHt0q3CGBNsIuQ	State Guy
@@ -15,6 +15,7 @@ UC-QnKwjBTU_X8y-7TrEfmTw	Last Moments
 UC-R-4s2c3odARrcQyLrx8hw	Scribe 40k
 UC-TCNuRc61HZTjYY81qRuew	Creating with Conor
 UC-TrU6gsTZnvAG5HFyJyihA	WEHR TECHNIK
+UC-V8rgibzFlmVDcTxh_zdLA	Ocleg
 UC-WO4MLkwH6qwQ_IUdiKGDA	HowToCado
 UC-ew9TfeD887qUSiWWAAj1w	ElevenLabs
 UC-kc7_m0l9Wkm_c3saiWpiQ	Inspector Ray
@@ -50,6 +51,7 @@ UC1CL0rKkmmgqioqqnnX4awA	VOYDER
 UC1CPNvzGpXDmffPn1j0iUhA	Узы мести
 UC1DFVGb_r7XMm2aycYKiCKg	Hot news 24/7
 UC1DQKZwwurwVdUXzsE-oqDw	Forest-light Journeys
+UC1HOe1-UlUcTP6PV0xfIpcw	On Scene Files
 UC1IhbQTh-wGnTEhmO0FT0Iw	HOUSE ALL
 UC1KNH2NZXNpdGJy7dAcCIrQ	Bob The Caveman
 UC1KTF8Fdk4Ss56D0OIRsHwA	Chr_Zone
@@ -66,6 +68,7 @@ UC24XSklp-8JIXT0cgYDsOMg	Sudo Bit Logic
 UC25U9CHCRrclDuTjHEZ2tbA	Stories That Inspire
 UC25jAu-PvMBZBmTWwSgw_GA	Visual Realities
 UC27gdNzzYMrcjsVBbhwkL4g	FilmZeit
+UC28P_vFSUQXFtqu0U2SSsyg	Vela Noir
 UC28mudr47-QkO-WCCQi3SsA	Golden American Stars
 UC2Wr9TnxcXSV_jG6316JRVA	Military History Talks
 UC2YRbL8wY0LGOyKcopEQl9w	Psychtify
@@ -571,6 +574,7 @@ UCRlZ3pLvpD1xj2xE2uFalBw	KikiDrama🌈
 UCRmnt09hfWo6hD574tLVVDQ	EWU Bodycam
 UCS6LVHasOtD87LPw_YSGBag	World History PL
 UCS71ix0oDvTXHXzIi73VMpA	Heaven for Sale
+UCS7SnOADySsgZe3oZM-ix0g	Fowler's War Room
 UCS8cOE0k_qORCEeBGZ9WYtQ	Keytos Security
 UCSAtrh_h8UnLV0sZRLX5HaA	Crisis Desk
 UCSGboP-kGhR-JJ3KnfqitsQ	The Label Audit
@@ -982,6 +986,7 @@ UClEH97oWJjrm1PX6ZCEcafQ	SkyWhisper
 UClP6F8fvD43bfEHxCoQIe9w	Mister DIY
 UClRB23yiz8XSdRVOLCB_KoQ	Poker Club
 UClRZFstArXKVCToDPtfzoig	Echo Chamber Trivia
+UClTnNoi8zUqyNAzsUl68F8Q	LowResShorts
 UClU4X_4-eq_NSQYY9RoQ1wg	Melodic Guitar Sanctuary
 UCleIDRmHszshxvWFeAAn0Yw	Shafin Tech
 UCleoRM6IOsrBvPuNKUvPrNw	Destiny's Daughters TV
@@ -1041,6 +1046,7 @@ UCoAZ7r1N9QArgaDBmAH6-6Q	Seniors Hub
 UCoCXf-YgPrwXnOU4rFxlCjw	DRDR
 UCoDHaHdMiRexP2nS6wG7WTw	Retrotrek
 UCoDp1ykYk6ubzWhdXfgW4rw	Make Tech Future
+UCoFcLmI_pmK0uWXwZoKWPJg	GTA 6 HEAT
 UCoFuknHpK3sa_2c2AzYVQ2g	Reality TV Rescues
 UCoGgPc-kt7JaNSPkFEoUCNQ	Nostalgia Waves
 UCoH2qJSyODQpBKsK63Moc6Q	spiritual brother Sci-Fi
@@ -1152,6 +1158,7 @@ UCtonhNYQrmgU-9JdqYE0SQQ	Richard Alferosa
 UCtpmb_Bdx0TlYFK8aWF2EyA	Rewind & Reveal
 UCtqCqD7qAlSD18h2Zo4kdQQ	Jashu Teacher
 UCtr20QIzn9RH5_fWoMUu4ww	Ya BegituLive
+UCtx390cxCObMopSjd-EzquA	Leba Tech
 UCtzMTHSGXJKcCLvYAV5TW-Q	Clutch on Ice
 UCu08Qf4VemH1EJUZr3MRC3A	BrainMethod Official
 UCu6S_MpYydihE-R_MMY1y5A	The Scribble Scholar

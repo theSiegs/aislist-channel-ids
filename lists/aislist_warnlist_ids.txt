@@ -1,9 +1,9 @@
 ! AiSList warnlist by YouTube channel ID
-! Source: https://github.com/Override92/AiSList/blob/84bc552d8020a34378a01f7f825bd3fe0acf83ae/AiSList/aislist_warnlist.txt
+! Source: https://github.com/Override92/AiSList/blob/8a666fb6b7d728b60bf2bb670ec31d6024684e74/AiSList/aislist_warnlist.txt
 ! License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), by the AiSList contributors;
 !   converted from handles to channel IDs by https://github.com/theSiegs/aislist-channel-ids
 ! Format: one channel ID per line; lines starting with ! are comments
-! Channels: 1249 of 1381 entries (0 not looked up yet, 119 with no channel, 12 deleted)
+! Channels: 1256 of 1388 entries (0 not looked up yet, 119 with no channel, 12 deleted)
 UC-3EFheERl1W1z7IwmduzTg
 UC-4jBCkBdDLoxY_zrYkW9iQ
 UC-8tvuLTOvHt0q3CGBNsIuQ
@@ -15,6 +15,7 @@ UC-QnKwjBTU_X8y-7TrEfmTw
 UC-R-4s2c3odARrcQyLrx8hw
 UC-TCNuRc61HZTjYY81qRuew
 UC-TrU6gsTZnvAG5HFyJyihA
+UC-V8rgibzFlmVDcTxh_zdLA
 UC-WO4MLkwH6qwQ_IUdiKGDA
 UC-ew9TfeD887qUSiWWAAj1w
 UC-kc7_m0l9Wkm_c3saiWpiQ
@@ -50,6 +51,7 @@ UC1CL0rKkmmgqioqqnnX4awA
 UC1CPNvzGpXDmffPn1j0iUhA
 UC1DFVGb_r7XMm2aycYKiCKg
 UC1DQKZwwurwVdUXzsE-oqDw
+UC1HOe1-UlUcTP6PV0xfIpcw
 UC1IhbQTh-wGnTEhmO0FT0Iw
 UC1KNH2NZXNpdGJy7dAcCIrQ
 UC1KTF8Fdk4Ss56D0OIRsHwA
@@ -66,6 +68,7 @@ UC24XSklp-8JIXT0cgYDsOMg
 UC25U9CHCRrclDuTjHEZ2tbA
 UC25jAu-PvMBZBmTWwSgw_GA
 UC27gdNzzYMrcjsVBbhwkL4g
+UC28P_vFSUQXFtqu0U2SSsyg
 UC28mudr47-QkO-WCCQi3SsA
 UC2Wr9TnxcXSV_jG6316JRVA
 UC2YRbL8wY0LGOyKcopEQl9w
@@ -571,6 +574,7 @@ UCRlZ3pLvpD1xj2xE2uFalBw
 UCRmnt09hfWo6hD574tLVVDQ
 UCS6LVHasOtD87LPw_YSGBag
 UCS71ix0oDvTXHXzIi73VMpA
+UCS7SnOADySsgZe3oZM-ix0g
 UCS8cOE0k_qORCEeBGZ9WYtQ
 UCSAtrh_h8UnLV0sZRLX5HaA
 UCSGboP-kGhR-JJ3KnfqitsQ
@@ -982,6 +986,7 @@ UClEH97oWJjrm1PX6ZCEcafQ
 UClP6F8fvD43bfEHxCoQIe9w
 UClRB23yiz8XSdRVOLCB_KoQ
 UClRZFstArXKVCToDPtfzoig
+UClTnNoi8zUqyNAzsUl68F8Q
 UClU4X_4-eq_NSQYY9RoQ1wg
 UCleIDRmHszshxvWFeAAn0Yw
 UCleoRM6IOsrBvPuNKUvPrNw
@@ -1041,6 +1046,7 @@ UCoAZ7r1N9QArgaDBmAH6-6Q
 UCoCXf-YgPrwXnOU4rFxlCjw
 UCoDHaHdMiRexP2nS6wG7WTw
 UCoDp1ykYk6ubzWhdXfgW4rw
+UCoFcLmI_pmK0uWXwZoKWPJg
 UCoFuknHpK3sa_2c2AzYVQ2g
 UCoGgPc-kt7JaNSPkFEoUCNQ
 UCoH2qJSyODQpBKsK63Moc6Q
@@ -1152,6 +1158,7 @@ UCtonhNYQrmgU-9JdqYE0SQQ
 UCtpmb_Bdx0TlYFK8aWF2EyA
 UCtqCqD7qAlSD18h2Zo4kdQQ
 UCtr20QIzn9RH5_fWoMUu4ww
+UCtx390cxCObMopSjd-EzquA
 UCtzMTHSGXJKcCLvYAV5TW-Q
 UCu08Qf4VemH1EJUZr3MRC3A
 UCu6S_MpYydihE-R_MMY1y5A
