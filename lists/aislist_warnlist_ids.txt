@@ -1,9 +1,9 @@
 ! AiSList warnlist by YouTube channel ID
-! Source: https://github.com/Override92/AiSList/blob/941f71b5b723fb138afd1ab2c0fa4c046c055c07/AiSList/aislist_warnlist.txt
+! Source: https://github.com/Override92/AiSList/blob/9367e3fb53ce91c3345ce810954b59596d4770a2/AiSList/aislist_warnlist.txt
 ! License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), by the AiSList contributors;
 !   converted from handles to channel IDs by https://github.com/theSiegs/aislist-channel-ids
 ! Format: one channel ID per line; lines starting with ! are comments
-! Channels: 1256 of 1389 entries (0 not looked up yet, 119 with no channel, 13 deleted)
+! Channels: 1255 of 1389 entries (0 not looked up yet, 119 with no channel, 14 deleted)
 UC-3EFheERl1W1z7IwmduzTg
 UC-4jBCkBdDLoxY_zrYkW9iQ
 UC-8tvuLTOvHt0q3CGBNsIuQ
@@ -361,7 +361,6 @@ UCHhAPWPrNJscVPZArCYLm7g
 UCHhacmexabz7rGXaXWNlpLQ
 UCHkR-_PsIFPb0d_-Au7F0YQ
 UCHlQY3jmgFWHhVKloQkPUNw
-UCHo0MdzWrdWrXz47iUgcQ4Q
 UCHu0zb_l4Gb5X3Ow9XmCVIA
 UCHypZnXHuljzvLY8lCPJREw
 UCHzcS9Hm5dieyRWDMY-earw
