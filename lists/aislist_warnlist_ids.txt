@@ -1,9 +1,9 @@
 ! AiSList warnlist by YouTube channel ID
-! Source: https://github.com/Override92/AiSList/blob/a3c4914f250406fea462ed324851e3fa57a256ff/AiSList/aislist_warnlist.txt
+! Source: https://github.com/Override92/AiSList/blob/6ef1552853f4e3c495b8c41f12a469c4bd026f4e/AiSList/aislist_warnlist.txt
 ! License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), by the AiSList contributors;
 !   converted from handles to channel IDs by https://github.com/theSiegs/aislist-channel-ids
 ! Format: one channel ID per line; lines starting with ! are comments
-! Channels: 1256 of 1393 entries (0 not looked up yet, 119 with no channel, 17 deleted)
+! Channels: 1264 of 1401 entries (0 not looked up yet, 119 with no channel, 17 deleted)
 UC-3EFheERl1W1z7IwmduzTg
 UC-4jBCkBdDLoxY_zrYkW9iQ
 UC-8tvuLTOvHt0q3CGBNsIuQ
@@ -461,6 +461,7 @@ UCMN0LnAlFXW0sPMQjkUfm-w
 UCMOO1mtWd1IdTh24dCWk7hg
 UCMQe5CTiRjrUIpO_5B1WtZA
 UCMYMjbAh3Kws4Ctdn2-Q6fQ
+UCMZi9Rjb-zv33XFpswSw9Rg
 UCMaljdQlvwwvLtNSCu49P0w
 UCMgo52JEPdiJ3U7V-DUte3w
 UCMlFYr6At7xS6wqLxI5zooQ
@@ -507,6 +508,7 @@ UCOjUdjki4E8ZqJ6DTuc-R5Q
 UCOpwnST30vJmriyEe1i1z-g
 UCP21VZJKo9UTsuTqziL8lOw
 UCP56ZVJ_SdbNGX_c6ZTDNIA
+UCP5DyRYoT5VgLNhC5-C5osA
 UCP5EtTAuQC6KGpc0jsFW21Q
 UCP7lMaoGpi9Ob2yfi0q0CDA
 UCPBEzVBqBeBFe9xC_FNhUTQ
@@ -571,6 +573,7 @@ UCRjxhVtRUKgSmPYGRJuTaOw
 UCRlPqVhqIMcyRblHvGmfeGg
 UCRlZ3pLvpD1xj2xE2uFalBw
 UCRmnt09hfWo6hD574tLVVDQ
+UCS5vH1qOpLRy59hpvO3ejJQ
 UCS6LVHasOtD87LPw_YSGBag
 UCS71ix0oDvTXHXzIi73VMpA
 UCS7SnOADySsgZe3oZM-ix0g
@@ -689,6 +692,7 @@ UCXNVw0S9_LZHhWTr-skizhg
 UCXTT4hb_D1PWTR-HO8Kf_Zg
 UCXUiP6el7fGGa_sl_ISaA9g
 UCXXoj2jey9OQFHyRGnzJDZA
+UCXYK2EM75ocb8eeum7nuhDg
 UCXZpQgX1897wYDLtvzmgyIA
 UCX_q7ll-ZGPf0B-J7e1ZfEg
 UCXeTFAmfzoG5YrsR3zYp3MQ
@@ -866,11 +870,14 @@ UCeh9UTrI8nfdlpvabgqjn_A
 UCeidUnZExdXv-MuZxa-MZqQ
 UCeitNjrmhdmrUSTbHniQQkQ
 UCelLTglLNzDnWvborIw_PIg
+UCelfWQr9sXVMTvBzviPGlFw
 UCen0ko30XIeN5IARS3E_Znw
 UCeqbrlDltNUoo4Dmk2sd9jA
+UCetJS9C8OwWTVOLUEMDjZfg
 UCetlTBQaTUictu2spa_iVRA
 UCewgt8Ym3WH7vkA-L5QBzLg
 UCf332wOilj7kL_mTw48YBXw
+UCf5v0x1rRPZ-hlZoL-lxhsA
 UCf85binLu3Be6uRX1GkIaDg
 UCfKAtiLKpoMyPgTGcU48Jvw
 UCfLCfpqqPlZw11lu1ppUSYQ
@@ -955,6 +962,7 @@ UCjNur5y19geAy_03Q3n6c9Q
 UCjTo1ZPRh7vF31AV2_9L6aw
 UCjZt_I_6K-HEa-FIB2jzPNg
 UCjcPuKe4fvFhhDUmqsi4eHA
+UCjgqQdZXoUMbKagBbgfc2Wg
 UCjiBl5JxSff9-cyd5SR9PJA
 UCjirBmtJM0eRUqY9DrQjR6g
 UCjpCAwT05jzPDpYa0orBOrQ
