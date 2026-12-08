@@ -1,9 +1,9 @@
 ! AiSList blocklist by YouTube channel ID
-! Source: https://github.com/Override92/AiSList/blob/8e6046f8bd71bae13708c17781d6f44a00104538/AiSList/aislist_blocklist.txt
+! Source: https://github.com/Override92/AiSList/blob/99e27d7c5fca9719ec95430691720796c364a49c/AiSList/aislist_blocklist.txt
 ! License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), by the AiSList contributors;
 !   converted from handles to channel IDs by https://github.com/theSiegs/aislist-channel-ids
 ! Format: channel ID, a tab, the channel's name on YouTube as of the last check; lines starting with ! are comments
-! Names: 70815 channels
+! Names: 71028 channels
 UC---VSS6clgbT9mXRPqzzZA	Demon Hunters AI
 UC--0UqGwM7yRxGwoWVLIOwA	Frecuencia Aurora
 UC--4XQRRSgqOI1e0Zmj94Rg	here_is_joy
@@ -63,7 +63,7 @@ UC-2aTg7CE7uW3L0HhfCJ68A	田舎のしあわせ
 UC-2axfTvy-LPr42jG4Pnxkw	Ai Marvel Creation
 UC-2hn9CLJvB5kDFUcbCOaNw	Luminous Hearts
 UC-2if0CwHU8U-KgzdIjIO8g	Afro Korean Stories By Rose
-UC-2l1ncgX-BUDmvWwbivN3Q	Cronista Apocalíptico
+UC-2l1ncgX-BUDmvWwbivN3Q	ARTFIC.
 UC-2o2AzcBOX7648rGazDCpw	The Neon Queens
 UC-2oR0_LijnGi5YcCYHVNBA	You Are Born
 UC-2p1onwmzXaFTe0fhvY5nQ	Flow Surface
@@ -698,6 +698,7 @@ UC-cX5g7HOSpgtNYX6svIzpQ	LUXURY VIBES
 UC-cYUy9jcP2JkTWJaZhn0Mw	Ai Cat Tale
 UC-cctRDOSvFLLwQq9dDeGSw	Avelune Melodies
 UC-cdvZb-DBBrITpBeJNzAUQ	Azan Raees
+UC-cfFKprEG5E6TwiQnibsIA	Property Divide
 UC-ck8_uDgt92zGQ10FvGB2w	EAGLE TRADER
 UC-cui7zGzs147NJ4BuHmD9w	FunAI1
 UC-cwOu5UYWoC85vX9e-YvGQ	NerdScience
@@ -713,6 +714,7 @@ UC-dQaYZY4yZxK_4jit1Gu7g	TIME TRAVEL STYLE AI
 UC-dUVcdCcCnsPBGRpUpYn1w	Karen Stories Central
 UC-dUiWGQn98PPe2pa3JZSQw	Battalica
 UC-dckY-Pml5PSxVNNskJrag	Satisfying video
+UC-dfkq9hxp7qu2LMhY1SpFw	Alice's Dream
 UC-dg5JcyKPV2SYNku5v6V_g	Folktale Kingdom
 UC-dgtzDiqZfzVQh9yjjtnXQ	BKDJ
 UC-dhFoIcdftaaaxCPKuEJFA	NOTTE STUDIO
@@ -777,7 +779,7 @@ UC-gpsOQFKhrhCNZ-YrCBfnw	Fayemiwo Queen tv
 UC-gsGYzUOMj0sbWSCgFBnuA	Shirley Iverson
 UC-gvxmXTxYg2Qgj0Gi_7f9g	Jyanime
 UC-gxlb21zHlzcsLkuj0oLVg	Dibaloops | Time Traveler
-UC-h0r9wCbqGu3HruIDBCVMw	L’Histoire Murmurée
+UC-h0r9wCbqGu3HruIDBCVMw	Heresy Historian
 UC-h1iMElk3rNbk9Q1peY6Tw	Angelic Chants
 UC-h5JAb3X53XeDdqTnKZ4SA	Ancient scrolls tv
 UC-hAH9JAQqcRyqYFOvfSFnA	AmanNova
@@ -1086,6 +1088,7 @@ UC-xMbxGoNmh_z7-oJn7ciMQ	NOXVELT
 UC-xThDu_hJI9ajSbdfXrBBg	Dreamy Frames with Ghibli girl
 UC-xbXDm0OPgTXYQ1Gibbf4A	AnimeSaga Yt
 UC-xeEVM8UPtW76ENFXe_dJQ	The Selectora
+UC-xeks7f7z46_Oa-MyfxXXA	Lost Forest Expeditions
 UC-xfz8pZa8WMWkSVYnzHdwg	Nextworld Films
 UC-xpelmqYF-FgOr1jPUjUlQ	studio 2800 - Music
 UC-xr-4V6Hf-cU760L6V59FQ	Jeremiah Carter
@@ -2206,7 +2209,7 @@ UC0vYRi8uRLMY9nXtUiWgPEQ	Scenariolab
 UC0vYcB3AQM9Nk_jUPLeleIQ	Darkest Times Reconstructed
 UC0vaSN_QXUIZVo9vds9OMlg	Sci Fi Universe
 UC0vay2KodOMxaFZO_8sM9lw	DF №000
-UC0vbPwTh8t_j6QGpXHyMEfA	Forgotten Farm Truths
+UC0vbPwTh8t_j6QGpXHyMEfA	Farm to Factory
 UC0veJKd8WUS3K6GkM2hDmbA	Trevor Matthews
 UC0vgxEQx-bApMGH3Zs341kQ	Aussie with Alf
 UC0vjvB6iMWRWGjvt83c1VnA	ObitoTV
@@ -2330,7 +2333,9 @@ UC10sSnxlyv8Rh-0ixXEkxnw	OneMoreBite
 UC10sX4LdQQgll6LJPyH0KTw	ShittyAIVideos
 UC10uP2fq26Cten0WQtj8byQ	What If Your Money
 UC10wy9TN0zxVCJ8g6iKP7Rw	The Lore Beyond
+UC10xejt-lK8PqlqGLFgwb6g	Architect Explains
 UC10zc3IBptacDhrg_9NkkoA	Cartoons shorts Ai video
+UC113bXNT2tx0BakJZRfhn3A	RiseVault
 UC114zPW20ucoiC7QQIJ2CdA	Drama Unfolded
 UC11ALNqfRi58FEn9ogDoBLg	Lofi Cat Premium
 UC11DrRK_f2lQXqWdxqHxzeQ	PRIME PROGRESS
@@ -2593,6 +2598,7 @@ UC1EySXN1yyYNWbTrfLY5k8A	ShortReel Sparks
 UC1F-4TcrUdOOOs-bdwXSOCg	Luna Valdés
 UC1F1xkhLx_in5BcJKMTBT_Q	STAHL RIDER
 UC1F4OSLcxtiRmq-UCRHT5Gg	Uphantasy
+UC1F4usMfAPlYCwVJ5ku4-Ug	tomaya.
 UC1F5xCUCIWOvBxVTqNzPrSQ	AURA MOTION
 UC1F6bE3y45MHhBrcMnTJ4Vw	Cats' Life
 UC1FCbdvKCuYr8BclGUkzKcA	幽玄 | Yugen – Dark Japanese Ambient
@@ -2775,6 +2781,7 @@ UC1OdmoC-I8l0Iw54sJ5mfRQ	Ibrah | عِبرة
 UC1Oexo0qgt2Re5YD6fAqYvA	Tales Beyond Time
 UC1OhWRly7_P8qaDfLJ79aVg	AI_Dripp
 UC1OhoRX86k3b-jpj3BG62Jg	The Silent Diaries
+UC1OjczFbPNtaXxhnOsie7kw	Weapon Insider
 UC1OkvLl7b5ZIyHt-lMBo3xw	Elseverse
 UC1OsQhDfBkun8BSq99Ijrxw	The Financial Edge.
 UC1OznRRORgW_-Sb0kEI_XDA	InSlowSpective
@@ -2793,6 +2800,7 @@ UC1PQiOgc4ndW1-GX940mvmQ	Process Insider
 UC1PVCQ2Mfi1Qf_mZcZIKkDQ	The Hidden Narratives
 UC1PXNj4AVjTE3_BjDoM6Zmg	PictoMinute
 UC1PY2NcFFV8aQqKl9WjtOnA	Cute Cat
+UC1P_K8GD8ppBZMppPjf8yYQ	Finmore
 UC1P_pgRlGjc2gOlGmN5Lf1A	Beyond Being Dad
 UC1PabEktjbnXN3xdgZibSLg	Fruits Drama
 UC1PbZa9xUHgsrr-MiubmB0w	RandomClips
@@ -3172,6 +3180,7 @@ UC1j0rSGGfT9ErjVaicw2rCw	AI FILM
 UC1j0vzeE1VO0NBKYJFpC9-g	MacroFold
 UC1jD7FDIGdgvltmNCcsdD0Q	Chef Meow
 UC1jDJbkHpP5_-Hz1nDFYrgA	Final Reckoning HFY
+UC1jHnGWr_eAI9fDL198UiOQ	Odd Minute
 UC1jJ1J-NU5KWIhYOqn1wtjQ	CITYPOP198X
 UC1jOrmAEO0I4Y4-8A8F3j1g	AlgoWars
 UC1jeMmOO6V87lBokTHaS_rw	SCARLET LINES
@@ -3185,6 +3194,7 @@ UC1joVb_N98a-2e6giZB45gg	The Guided Path
 UC1jvgED1M6iux5JYIGwwokg	Mexico Nipón
 UC1k-sWj6AYliy0kRgbLvoiA	QUANDROM
 UC1k8CSav-WK8NPDyo1GhbLg	Echoes Under the Moon
+UC1k8qhtSxKYv5tsfINnTTbQ	Daily Count
 UC1kB5pd1pWitVb0M2urPxhw	Vocal Game Orchestra
 UC1kIm0vWsO0W_sewbQ_hF7w	ScornVeil
 UC1kJY1H7ViPwDQLVfEOKEXw	Bible In godlybook
@@ -3224,6 +3234,7 @@ UC1m3X51t-Q6rFZ328SI1Q7g	Patrick History Remaker
 UC1m83Aol_HKl1tZuUM8zHwg	Crazy animations
 UC1m9g7dQmR9BQ7-EvNdkSAw	VistaExtra
 UC1m9lX3jEEI8QVhb5mfH8dQ	African Creeps
+UC1mAubkCrLPyEA1fkCCfCaQ	トリベラフットボール【反応集】
 UC1mMu36rCzv9JaJdNEpoVqA	Zutto
 UC1mNYi6UOCUquLam4wg1Peg	History Information
 UC1mQlEF38P5mxk8TdzScjGA	Selina's Love Chronicles
@@ -3350,7 +3361,7 @@ UC1tDY3J6mWhkdgV_l1Efgcg	Cliparoo
 UC1tGSoD6tB_ffNjM4f4p6aA	Arte93
 UC1tIioX6BCr5t1WGEmAS-nQ	Cats Reacts 2M
 UC1tJyd9CPYyY_IZW1wsmnYQ	Curious Beyond
-UC1tLyr7D-2-74vhiAKzoccg	LOFI MINAZUKI
+UC1tLyr7D-2-74vhiAKzoccg	NEON NOIRE: SEOUL 2099
 UC1tNNo6r7XNjFHhFzSvnJPw	MathFlow
 UC1tQQyT7GuLTj-K5oEw1Hhw	Still Rain House
 UC1tSa9d5xobctwIqZNNxSGQ	Gastronomic Roots
@@ -4170,6 +4181,7 @@ UC2bCCKqr3Fj4Unyk_ri1buA	Viewtech ID
 UC2bFcF7_3aI1TwX4F25phrQ	African Love and Lies Tales
 UC2bG_2ZG4G726wfn6sm66Zg	SV Studio Vibes
 UC2bPIQwSdOoDAspYIEnXZrQ	VoNWooDSoN
+UC2bWQWlEchDqSuRiPat9j5w	Living English Podcast
 UC2b_N_wXLgVjz5qrv-QjJEQ	ehoes_of_AGES
 UC2beQWylAyhNG4r6RnQiAJQ	Gotha Wave
 UC2bjlWSRKKcF8KITXXXzIyw	Leo ki duniya
@@ -4296,6 +4308,7 @@ UC2jFGEejq3WEQe1UNuXp-Tg	Motor All Day
 UC2jHP3YhgMucr6UlgFzRhbA	Binge Toon
 UC2jRqvdrR8XoWOxEQ28AGtw	Karma Panda
 UC2jbwvxYVwAlzyvxgYDZq5Q	Crab Ai
+UC2jnhilCre9ZvRQ2ahbL4xA	Artikelprüfung
 UC2jyYdz13vgVSSkpqubstKg	Elara’s Midnight Stories
 UC2k-qphp4VjiNgDtxUZJI2w	Impactful Video Ministries
 UC2k3XZ0ZQ_6JfZuKSdno7fA	Duke & Duchess Tales
@@ -4491,6 +4504,7 @@ UC2utqbhBypnEeQEtXC6Hk8w	Viney
 UC2v83kWMRs5rCdal1zMAUGg	Techlogicguy
 UC2vDH-7-TKXZxbvFskHsjbg	Samurai Spirit Music
 UC2vINphtJq1_ApHBIC55QSQ	Día de la luna
+UC2vJml9BomxsdN7yApDnNkw	WWII Box
 UC2vNbqkRrcW730U-8Gk7Vjw	Kolbo AI
 UC2vQAHmA_wc2Uzhk1QESr1g	Manvox
 UC2vQQLCtNzdVi-uZSurO0Og	Esoteric Facts
@@ -4578,6 +4592,7 @@ UC2zslXP9ANcwccO2OCpdfIg	sreeverse
 UC2zzV1XpKtCO-oL5nfCX2mw	MUSAFA MUSIC
 UC3-29RgWBlyIxcZ1gFA0v1g	Billionaire Vault
 UC3-2sN8iO194NwduFBuwEHA	Future Unbuilt
+UC3-ATVgdkF27jEoUn8_bagg	Lorien Vale
 UC3-PFa7oFevb4Ybx8SKXxdw	African stories by The globalink
 UC3-RPJZC4Wu9hMvAnAjuHJQ	My Mini Kitchen
 UC3-Yd1AMnWypaSoUPOPYKXw	Silent Fleet
@@ -5334,6 +5349,7 @@ UC3h5QBHs3B0fnjB78nG40wA	HypeLoop
 UC3h7zazuNpFezo1oVQpyXcw	FINANCE THEORY
 UC3hDJV9yYFyIBXeoUW-ZRYg	Funtime cartoon
 UC3hHjK7O79NHLxKxU3jv8DA	RAMA FT VIKING SONG ⚔️
+UC3hN-xoNRhQLbsk3rlszEEA	Cozy Moments Room
 UC3hPczQqVN28AzFTKn8NIuQ	CapCut Creator Studio
 UC3hPedsgCXKijFs7Xy6KgUA	AI Movie Trailers
 UC3hQxO2yb4TjIar90ccXjfQ	The Ultimate Discovery
@@ -5673,6 +5689,7 @@ UC41SEEfIJeIjBQbuY0iyAWA	Tuấn Phạm Chí
 UC41SK3pdYEHORFpn1VYj-4g	FunnyBanana
 UC41c5xl80VtMjF4KfzV0dlQ	AI Kids Story
 UC41kxKN6rzmkJFo4AUubB3A	Kosmischer Puls
+UC41o3UKrjpjl0O3Ic9i2T2Q	Behind the Enigma
 UC41pcs5R3kQuwxNgd70zeow	Conciencia Artificial
 UC41wAtfyaeSUJL46o7uVpsQ	AJ ai kitchen
 UC41xwbN_TyRUsLm3Kym2mRg	Cursed Mortayne
@@ -5750,6 +5767,7 @@ UC45zNaqx9SSka5oAR_-JMiQ	Wonderify
 UC469lL9Y7iMRGJS23aOu-wQ	🌈 AI Magic World
 UC46LAmxYLWbsjpPVwi8KVsA	Fruit Island Drama
 UC46Nu_MTzpoOaVcPy4xDGhQ	NTALE AFRICAN TALES
+UC46QXK_XZkPpf3YtaF9Rhew	Erkundungsstation
 UC46d9NfZA2FRvOhut2vvFCg	Curious Baicon
 UC46eOKPmz2bhY3Gvmw1h19A	Shelter Line
 UC46ffvpinVyY8oizAVXDC3g	임또파민
@@ -6013,7 +6031,7 @@ UC4LpaMVeDu4cfXtSWxT3XrQ	AI Draws
 UC4LrtSjybxRa5KJ2nacR6Sg	80s FM Music
 UC4LvY8wQE8fn5L4s1BbN8OA	vader explains
 UC4M0GYSU-QkVS3eRxmkpMxQ	Solmi AI
-UC4M1w1SFkIwZppvV_Mw8lyA	멍냥브리핑
+UC4M1w1SFkIwZppvV_Mw8lyA	슬레이트 필름
 UC4MGxjPAW_wDn9TZhb4fjrQ	Tales By AJ🌸
 UC4MIE2TTPb9fDAyljlNidpQ	AFROHAN TALES
 UC4MJNUPL0BCrAGKXKXRmpRQ	Roy Hendricks | The Last Inspection
@@ -6033,6 +6051,7 @@ UC4N3Ajn8YnbWDypFQ4dQ_6A	BOTTFF4848
 UC4N3W7DR1OXvlznBohy4EAw	Trades of the Past
 UC4NIHcXYMQd_xIgxyikPPfA	biltoki
 UC4NJrbtJvJ7OxftDbqrmxpg	SOI CẦU TUẤN KIỆT XSMB
+UC4NMYMJWus02Nwp4qrJ2iTA	PANDA BEATZ OFFICIAL
 UC4NTp4zf61-5EKVZc4DN9tg	Hit StraySound
 UC4NUGYgVywqx1_8YFC_Fl0w	Mercadoria
 UC4NWUIZ1taWmlj3YmY1I_Sg	Global Tech
@@ -6151,6 +6170,7 @@ UC4ThH0CuUl3N1evG129hE-g	TWiz
 UC4Tklxku1yPcRIH0VVCKoeA	Quantum Makers
 UC4TnkLbL9vd6El-oCYRaHfA	Grimly
 UC4TnqLN6yTOhz_2psGaG_HA	Ai doorbell daily
+UC4TnzX3yReo3KvyrZ3yXNbw	Home Clean Masters
 UC4TukK6LRVuB-ng1hsR5isw	Primal Why
 UC4TwRk2Y3tMfF-zN78LLemw	DreamAndDesireAI
 UC4Twv9gQpyglMayY9-Z9qYw	GregAboutMoney
@@ -6559,6 +6579,7 @@ UC4oSTH4RxfnULN6mINL3J2A	Lume Studio
 UC4oWM5XfZ-7A5lnk4BToouQ	Benzou Manhwa
 UC4obzbCsFQABhe-RhBBzYsA	Sweetheart Melodies
 UC4ofBasVF1D6Fhs6524lrtQ	SmartyBuddies
+UC4ofb31iFM9bv8gUJz7QcPQ	EpicPulse
 UC4oj5hqdyPfigmwWDPKidZg	The Brand Audit
 UC4okP5dGyUOz0T6U6-OvcQg	Chaitanya Music Factory
 UC4om3wV0UF0uLOzaKnmrblw	Deep Focus Zone
@@ -6989,7 +7010,7 @@ UC5AWWOYEHv4ThkGeYNL_UWA	Pixel Tales
 UC5Ab2bgfTkmG9qAjXYwFR5w	AI Story Toons
 UC5AboRhfqvo2-sgs5rWhOBw	Higgsfield Ai Stories
 UC5AiepVJHEFRAu-uCE3PZ_Q	Manscend
-UC5AjmLAOrFYiUOasCerOfKw	Built On What
+UC5AjmLAOrFYiUOasCerOfKw	TopTalks
 UC5AmBkqCRIhzHKGbrqSZFdQ	Story verse pov
 UC5AoKm4B7EHayftWHM623Ag	Ai Travel Dairies
 UC5Aq_zL37dRGppQ6J4_b3fA	Mini food Ai
@@ -7359,6 +7380,7 @@ UC5X3G6-djKdPFC72wJmv1uA	Sleepy History with khushi
 UC5XEIVAlFG1EnHQe20jTgMw	RG4M3
 UC5XEm2nTs76DCooLoaUhZzw	ANIME CLIPS TALK
 UC5XIvPWVuB2dkUR4NbhKBIg	SmartBuy Hub
+UC5XM_-_pCrdPJnWKAbKd-rA	Mythos Unchained
 UC5XNhHIDwS7KyVZjk5sgtwQ	Belladonna
 UC5XOCSZPhP5HrcAwLNn0KZQ	Yapping Stick History
 UC5XSW_RAhkk2BlTaTgCbE2Q	Physics Says No
@@ -7439,6 +7461,7 @@ UC5amwbVB5SucRfcCpZoPLzA	AI Does Human
 UC5arjgdmd2MZT2i5p4IlqAg	Mythic Sounds
 UC5arkcPHpa2wHAAREedddSA	Review Ready
 UC5ascL7IvoH-91VN6d2Vx3g	Plotberg
+UC5avxR_68Kw_CbzYaxsuHCA	Professor Doodle
 UC5b8DaCG1SadDAvtFt1wlmw	Ruchin_official
 UC5bCe28pUNbtrHO8hzd0pGg	Snoopy's Cozy Melodies
 UC5bEwH_KhD9b4Emaveg66tA	Fox Picks
@@ -7593,6 +7616,7 @@ UC5i0jQSIgg8qRLhKLJ9xy8A	剧有引力
 UC5i2_5WNj4Uf2daOwLzYZlg	Antonio Camerino
 UC5i50tYBQqwHKHi4xhi0JjQ	Marine Dog Stories
 UC5i8pjCWFzPHJqaDe7VC00Q	Mr.whosetech
+UC5i8wrw_gErhIEYhIQUx2Kg	Yard Gear Lab
 UC5iAGKW2g3zqzU-W6zUeRcw	Bad Cop Files
 UC5iC8aFDpPQ-JHuwUT2roWw	HFY QUANTUM PRO
 UC5iJ6AQXdLOf-f3yWkyibUw	NeuroRendered
@@ -7639,6 +7663,7 @@ UC5kFb4VI0ZQyAcCvH8oLV7w	Stranger Clips
 UC5kHoKr5XnVschyRoDWLsIw	Neural Tunes
 UC5kIg0mN1Y-_82RIK0i7Kzw	Meow Family AI
 UC5kPh2J2H3fXjRQhoj-Ml9Q	Weapons of Victory
+UC5kSxC_-m-J_HqBjZ3xujAQ	StoryQuill History
 UC5kTabe13lFtF1la6KZuhOg	Chad Recklton
 UC5kTgxXI_AisqApZBv5c8JQ	AstroBox
 UC5kTnLN0YvCT4LKN1VJQDiQ	Stitch Aloha Vibes
@@ -7749,8 +7774,10 @@ UC5qPv72wQTUAw1uHniL-b9A	Alexandre Lino - Terramidia3D
 UC5qSWl_hrw_1B1Bco1K0UPg	Faelight Films
 UC5qSwXI7M9-4n5TcpmkYczQ	Rust2Riches
 UC5qe23latPX23EUMkG4ApTQ	Кроковный Михаил l Нейросети l Бизнес
+UC5qevb2nG8qA4ZnRCk0UVUA	Flavor Hub
 UC5qiHBxqW2kTOnKCfv4KFPw	vTourMap Global | Knowledge Atlas
 UC5qkvdUjpEAldSJM2JJMY_g	PC Control Lab
+UC5qmu95XWS4twMHwPrDiIxQ	Évaluation Éclair
 UC5qnvLKFsiUSPjbCR1OVrmA	WW2 Legends & Traitors
 UC5qoeV6qTX3oGoJiu516cow	GONGS of the MIND
 UC5qtXJlZ43Tscnv_y083-gA	African tale by veekee
@@ -8262,6 +8289,7 @@ UC6JK-493yrGEzlsUUq6eFYw	Romance Flick
 UC6JMkTezp7k1EyA3BWL5YXw	Untold War Archives
 UC6JR8fxhs75yUwYjc9sVUIg	Outta Explain
 UC6JRqLH8tmhRoWB3Sl7ArVg	S.A.V
+UC6JSISK2E0c4lSJuyhnztCg	Genezyz Science
 UC6Jg6aeRJ40yLzUpxRQa7JQ	Kroniki Wielkich
 UC6JnB2-gyv439DQMat5o9VQ	VoidTag
 UC6JqUqQ_DRepeTYyLoprEXg	The SUV Nerd
@@ -8664,6 +8692,7 @@ UC6fI05KR1QdrmF4DHg35TWA	Hellbreäker
 UC6fJagizoziFAsgcWiTPF9w	晚晚小北鼻
 UC6fPrsKeGj52MJoGUl0fhIw	Bruna Artworks
 UC6fQYeU_u2emBM2l2GOiLqA	LULANKO
+UC6fVKjarMVBVvWyKjK_PvhQ	감성로봇뮤직
 UC6fVug8legpKp_uZ9JRJlQw	ROOFTOP BEATS
 UC6fffh09lTc1RNMho5XTOrQ	Jedi & Lords
 UC6fmObRWJFTMUyKcWEtC8FQ	LEDICIA SOUNDS - Música desde Galicia
@@ -9242,6 +9271,7 @@ UC7AopoSEqbzs3ebKWSM9RUA	Chaos Metal Lab
 UC7At7PBZ3bszHRaUTdLv0nA	Monkey & Fat Cat
 UC7AyU7dTR_TKKv7FWyyLH4w	TerraFist HFY
 UC7B18cb1tkRvYcMbn_By4Hg	Afro Korean Romance Stories
+UC7B4Sr-6MI5wAVGDm2JbhwQ	SniffNSelect
 UC7B7IUO-fUMpX-yNFq5KroA	kids junior
 UC7BEwiGmJblkkgeNdfElUyg	Goody Ai Cinemas
 UC7BFfSY351e3GtytHb5gV5Q	Apni Kahani
@@ -9632,6 +9662,7 @@ UC7WWYHvHLPzj-8c83PWUU_Q	AI fruit cartoons 🍉
 UC7Wa5FsVqJQSSNCc0Fu4K2A	Midnight Archives
 UC7WdC2Dmc5ErYO5ocn3l5XQ	(AI)nime Adventures
 UC7Wdn2grNlT5Mzf_DYn2Dug	Stories from History
+UC7WdttvjB6emCQrQ6VZ2c3A	The Firelight Realms
 UC7WgVB5_Xl7EkldMDhyzOnw	Meow Story Cat
 UC7WsIXK1Nbp6BAuxvkNCnUQ	DreamSatisfy AI
 UC7WsWvFNhQmRiy79zKsjNvQ	Faelvoria Harp
@@ -9706,6 +9737,7 @@ UC7_f4_lNffXPzNaofbnTTRQ	Pastly Explains
 UC7_jbDHi0Ya1gXTTL0poZLA	Benson Nature's Preschool
 UC7_lwWyZZ7DVkOG5kdgdPzg	WHY 24.19
 UC7_myT57G8q-q7FA4-Re05Q	Rosekiss
+UC7_ooWP_KBiOWrtZkhg8InQ	Objects Have Stories
 UC7_pKZMoFTQXo0lyz-1MrrA	Faith Prayer
 UC7a0UVRkUkD1ApOc3O0jyCA	All you need to know about
 UC7a8wh4hkmYPd3S7eVgXMPA	A Broke Producer Experimenting with AI
@@ -10097,6 +10129,7 @@ UC7wRxXZSk48XiLphVzSOEWQ	Ai Marvel
 UC7wT5bO0HtMZX9kEGpQMICg	Boundless folktales
 UC7wb5Uh8G4-Yjfy_kI0pxSQ	Fruit Drama Tv
 UC7wcGvxu1GGT3h4FSDNnFpw	Ai Animation
+UC7weooeYXs75Fs0FxFWaIkw	Guns And Geeks
 UC7wj1GPprlabh0FKhvAmEaw	Fruit chronicles
 UC7wj2SoOqv_nfBrDQEFyS1w	Impossible Feed
 UC7wm5XHcyj6SrBbyx6fPI1Q	Langoor Joshi Vlogs
@@ -10136,7 +10169,7 @@ UC7yYSqkr-V5fphLTRuo0kUg	阿斗AIGc
 UC7yeQcCZdAQd9Fhb3WXWt0Q	RetroShock TV
 UC7ylXnjk1y4RFhOYjqmZnPw	ES - MUSiC
 UC7yvf0XCVApH_k1EA7cH1YA	Capital Juan
-UC7yzAeGyg6gk1pJ_BMzieXA	Mille et Si shorts
+UC7yzAeGyg6gk1pJ_BMzieXA	Mille et Si plus
 UC7z-zH_F6047_yspfvQ9KmQ	RBX
 UC7zCQtIU8gMS3xEKkXODnsg	CORPORATE REGRET
 UC7zD5_fuJ9WXmuGXl4tfwaQ	SCENOTE LAB
@@ -10498,6 +10531,7 @@ UC8KJN0j4CnvCySKYhbCVCxQ	FUJI SOUNDS | J-music AI覚醒
 UC8KYJP5DjPyIdqoIfeJz65w	THE SILENT FATHER
 UC8KYmaFF_jEastQzu1C-0hA	LegendX AI
 UC8KaB8GBTzOgbvvldlQ4QqA	Aimee's Stories
+UC8KgeBnS9ovsLthTfVG-Wew	English Podcast: Easy English Talks
 UC8KhUiF6XGUC7VRas_9TAug	Scifi Time
 UC8KlKs85BLghdvWPff0RHOQ	Eternal Mysteries
 UC8KmSVpydPrMSm3Fju-ftlg	Grandpa Life Tales
@@ -10580,6 +10614,7 @@ UC8PD9rxHNQM3YP3K79pVboA	DK-SOUNDS
 UC8PE6JCKcrsXLX2P3vTaa8Q	Russian_AI
 UC8PFQV4rDRwunbn0SyTJ6Rw	刀光劍影 Knight Drama
 UC8PFYrbiduiB1tw84vOpGAQ	AI Nature Grow🤑🤑
+UC8PLL7L_3flDqz3iU3QREyQ	Creator
 UC8PNjcj55RgtGOq_ghKUNWQ	BlueShield USA
 UC8PSjz5WTinb8WpLpGwpVdQ	Ai faith stories
 UC8PhWxEcEd_TGucEHRNjjjA	Wonder Traced
@@ -10737,7 +10772,7 @@ UC8Xbbeq57oPlcmk-EsQSW9Q	Doodle Dollars
 UC8XjD6s2uFWn4s0iIuZIGDw	Value_Addon
 UC8XmPLa7hmGjPYBMVTaemOQ	Amaira Ai Animation
 UC8XtPrwiMFjshMCoePpybYQ	RIFF STATION
-UC8Xzxe4FNPdHShu3NQ7PYBw	Echoes & Tales
+UC8Xzxe4FNPdHShu3NQ7PYBw	The Inner Stick
 UC8Y0zRQHVQgR7ebFeSWiXjQ	Mr jenz
 UC8Y38csT-CXqwmeEXPLa67g	Beneath The Tractors
 UC8Y3yplysBw2f8ZLRmyvOdg	Encrypted Decryption
@@ -10910,6 +10945,7 @@ UC8grt_ZOL4XrpxZkk8fWnag	Timbuktu Tales
 UC8gzbVR4azWwtv1rtYJiARQ	Midnight Cosmos
 UC8h0XbtYRxRHsENsw4ksyEA	Lumivora Soul Stories
 UC8h2EXldrrL7unD-ilQLYwA	Kitty Stories
+UC8hAws6LYRgVXMoY_QCnG7g	Hero Homebuyers Houston
 UC8hIW8kQ82m5ttKNIwuXQ9w	Tilly Norwood
 UC8hOzcjulgZP1NtKEdIcWow	MidnightMate Love Stories
 UC8hPCd03JX4AFJZKulUrVWg	Sh1Roe
@@ -11494,6 +11530,7 @@ UC9B1aoG8UoggvUxcghMUnvg	Faisal Bashir
 UC9B69Ry4tE0Fv98gapnJMqA	Ai police
 UC9B6kNDMv417QWQEoxW94hg	Joy Hits
 UC9BA88s0867jGn00wvIF-HA	MelodyVerseOfficial
+UC9BDM2fO7nNsSdm0ir89osQ	CosmoFinds
 UC9BIkc4Jky9XJSFVCwab0IA	Cosmic Me
 UC9BLLBvERgXdtUKhHiQAGLw	Kings of the Moon
 UC9BPZt-4W4y0TOnudSjbcNw	arcana
@@ -11968,6 +12005,7 @@ UC9_Vg8qeJ0SL8f2SiTqgSPg	Lorely
 UC9_Wh7ByY6f4EQzCjVw3OxQ	Keshav deshmukh 2
 UC9__iuVsvmH4F5Aj1iVJxdw	Thee Quiet Romantics
 UC9_aAknBWSyicGluewMZ6jw	Off-Map America
+UC9_at1Uem9cQzxFpSKlPHxg	Chapter by Chapter
 UC9_csMr_xWhhHKZTs15dD-Q	Mark’s Buyer Guide
 UC9_ds8EZLuXuVEZTckwh1KA	Mira
 UC9_gRlQXuXwgx3xa8NCnMTg	Jumaimah
@@ -12260,7 +12298,7 @@ UC9qPc3FFERwShi0JlwilLyw	PEACEFUL ESCAPE
 UC9qVjCyTEMlzJMCWiQy9TQg	UNLIMITED HORROR STORIES
 UC9qY-BkWHXjs6AaGLA0iE7g	3DaizyOfficial
 UC9qZwNg3oMWYMf4VAR1KPAg	Tech Cheese
-UC9qe2b4_Fr3eh382H-OfDpg	Last Seat Jazz
+UC9qe2b4_Fr3eh382H-OfDpg	AnimePlotLab
 UC9qiGvIubV3sANEmz6cR7fw	Sumanth AI
 UC9qohL22FzmOERqZ71kxfnQ	Ai Digital World
 UC9qqKl0pbKba9xeYMyE-NkQ	justAIthings
@@ -12423,6 +12461,7 @@ UC9zLt-ERRfiSHG5ES9sBKGQ	Factlix हिंदी
 UC9zR3N6hI6rHeYACbjJ3llA	Tech King
 UC9zUTWzV1XJnEI3BEanqraA	Money Moves Daily
 UC9zZ_Y7nO4dJfMPJjHa6SZQ	CSB AI Animate
+UC9zaC94VUSrmIdQKrhdydDQ	Vale of Aldenmoor
 UC9zbLF0jafo8XPskPT_TKyg	SB Movies
 UC9ziXlDRkKqu-KYZyPZ96Qg	Inner Systems
 UC9zncDyEPFDtLr5jD1F4-qw	H-Sound
@@ -12713,6 +12752,7 @@ UCACymugXWxfKJEbKBFhD5ng	Caligine Films
 UCAD10eIu5bLlbfmo17tisow	Japanese Chill Lounge
 UCAD1Wynd1h2TqjNdtk0O8Wg	تخيّل لو
 UCAD5cGLxglowtmkWK3xO8KQ	Laskur
+UCAD6Vn1Ext5r1Yg9sbO9rXg	Verdent Toolkit
 UCAD87FNS9hYEZWu-CWaKpoA	More Tales And Stories
 UCAD9D_tfCIPeANVhvyO7GNg	Abbas Yousaf | AI Marketing
 UCADEOxoY94YxVA6o-JFmZDA	TrueAfricanTales | By Stella
@@ -12774,6 +12814,7 @@ UCAG2sIxF9QP0VlnbnmtiaLQ	RAVENRIFT
 UCAG3Lge_iGHvZMf07xrMQoA	Echoes of The Bible
 UCAG9ypGp-SsA7piF6Kk2bIQ	BrownHouse
 UCAGDNM9aMG4O87uZoQUZ9vQ	Olivia The Mountain Dog
+UCAGDmCocVhE8d3j8sDmzNrg	Ember Window 4K
 UCAGFI2rdLHjKaTuDLeAuHAg	ICT STUDIO
 UCAGFKAhIc_-jd5m2u7bOmvA	Cruise Navigator
 UCAGGHywyHfEeMMqnYUEbANw	Real Undercover Stories
@@ -12991,6 +13032,7 @@ UCAR2CxaZ2bxF89gc0VD0p4g	Zorynth
 UCAR5itZYmVhX1fBbD4CSHhA	Mali AI
 UCAR7zaB7oIkDXNsWvKf8pOA	DanceWild
 UCAR8IzAiXvEzABENW5-x-jg	VOICES of MIDGARD
+UCARBKH9cRLEh3SBIierVBgA	ComidaPlus
 UCARGL_IUCFmfo4bw63tf5tA	HyperReal POV
 UCARPaDB1nOXFC97M7eL3AzA	Hellenic Score & Tales
 UCARQNSX9yYHtZ98iQpSlm_Q	Shield_Wolf
@@ -13033,6 +13075,7 @@ UCAT_ucFsMK3fLoDu7sZBoHA	Jimmy Ai
 UCATkfv8m2LL1CXxJ_1sG9Yw	factrix
 UCATlusy9xotz0AflpcJOfFw	Brenny Moon
 UCAToquCt9gEzI-kFfnEUVHQ	ForgeNest DIY
+UCATpUBklQhw9qdzL9h9bzMw	Nexfix
 UCATrnngOEkZzVp7Dp651V5g	BooBits AI
 UCATu2HISYbh4UsekbruQ3_Q	GeneratedMedia
 UCATyidusLbgd54WOCIryJow	Myour Music
@@ -13388,6 +13431,7 @@ UCAm4ESkzmUeCMBnzKWB43Zg	Magic Slime Ai
 UCAm9paRY9aDOGWA9uXz_pdw	Grindo Gentleman
 UCAmA73Dp7Zc6DHHp6x3FMKw	EPIC MUSIC FOR BATTLE
 UCAmBV1UoGf09zA1n2iArkNg	The Judas Archives
+UCAmC2Y87CorVJoE4vDorkPQ	Sonaire Ambience
 UCAmENtZBEuj6NY4XSAIHMaA	Time Traveler Vlog
 UCAmSAaMr5DQLJQ8HvUS-niw	Smart Fixer
 UCAmSRC9jVn30RfIagNJIQqw	ONLY AI SONGS
@@ -13400,6 +13444,7 @@ UCAn2nUrR2b7z0K9GLaMu4Ig	Oddly AI World
 UCAn68uSlOTVvNxJiNrB833Q	Prem Explains
 UCAnAgIFIQjLz5W-yah5zhJw	Dunia Rezeki
 UCAnBGeLsYa6ntXfCAkzBmxQ	latentixx
+UCAnC8W51PZRtCsNxB7SMwzQ	Rocky Pictures
 UCAnG84l0lYi6rhR7SL8a1rw	Obsidian Hymns
 UCAnLSAoGrPmRYhsL432jF_Q	Fictionary
 UCAnNlHsx2IM6pFv5HneQUjQ	AI DJ
@@ -14802,6 +14847,7 @@ UCC5x4NWrbxlnwWlnoq_Gekw	LWT Wildlife
 UCC5yEi6Nn5NBi2oML2PqoVQ	Jack - Reborn history
 UCC63TcRLdzXUawanzuX2E3A	Josephs AI
 UCC66LzNMCzHvS-vKCHR3Apw	Goro Saye
+UCC6BqFjxg18yIwe6KVYYXAg	tether
 UCC6Q9UyKm7fGp0jwzRAunQA	SKILL TECH STUDIO
 UCC6VqKef1YdtSCnMu8ji1dw	LOL Nation
 UCC6Wz-KVotEckRNgkt8gkgw	HOAZONE
@@ -15093,10 +15139,12 @@ UCCN5S30z5ByBeI4eUaU8-JQ	INDIANA AI
 UCCN5ZL_uaLwoo_13hMD958g	Future Innovations
 UCCN5h71d-7jXWp7XZk2ADsA	Let Me Tell You
 UCCN8SK2_V9oDpS3yuEIbTsg	FLUXZONE
+UCCNAHJ8_h3Lq5s6ufEENwdw	USA Facts
 UCCNBjB4bwVtcoRjFH-q8hYg	Fanko AI範式
 UCCNCz0cB0t52ZKmeRl9mOdg	Nightfall Archives
 UCCNDJRBITbzHLF54oBUAbIg	AI-Rave Central
 UCCNFt-lrRKcMt6ZR6JJQCrw	Orc Chronicles
+UCCNLsTWFEO1UNzCPLUE4ePA	GoAncient
 UCCNT8FLfay345DYdEC9UWyg	RareHaus
 UCCNWJ7Qj_qhAMHZszJLwK1w	HistoryBuff
 UCCNcHj6vkay2PQuEN8cia_Q	History Before Sleep
@@ -15346,6 +15394,7 @@ UCCaMeWldrhawvE_ihB2zNbQ	HFY Stealthy
 UCCaP_7GlMHEnp47Iv6RT-cw	Findzi
 UCCaRUoo2tp7C-Y1HW-fYFaw	Joy Joy
 UCCaS7R4hscHvYum7Z4-x7IQ	Cwtch with Nell
+UCCaZjYOrj1jUV_8m-xS_D5A	Kahanicode Ai
 UCCa_ohiIv-4IzXD048aZJLg	faded wave
 UCCahF32bUxkRtig5GpfX-Lw	AratoBeats
 UCCahdrjy5lP3x-kieoUxB1A	Mochi Planet
@@ -15625,6 +15674,7 @@ UCCr2uIxLkU3_-Aw1U3Y3ljQ	Auto Pulse
 UCCr5T9sRvt6Q2JTL7cpBR4w	ProgNPsyMetal
 UCCr6268WTZ7oVMd5pEsT-rg	levhain studios
 UCCr6TCRXpr3Gem3eArt3P6g	Velkira
+UCCr9nkgNmpBxIYL7XlNA0dA	Kinetic Studios
 UCCr9uwpcVpRKvL7Xcb4buXg	Ann Explainer
 UCCrD1rzhV4M70Pr-KTDpF9Q	WWII Untolds
 UCCrPlB1EKWZCcKd3oSDokkA	SAIMOON
@@ -15744,7 +15794,7 @@ UCCxlxERqMLSRwzHXrw4CdOg	The Perspective Lab
 UCCxqClc0HlXf6WY1PXRM5-Q	Terran Unbound
 UCCxtAwbJinaZYpKoIHmYNMw	Silas Mercer Cooking
 UCCxvswoxPbRq6autT0E70ag	UNIFIED HEART Studio AI
-UCCxzWgPiMcb_QPmAx7SI3zQ	AI 1106
+UCCxzWgPiMcb_QPmAx7SI3zQ	𝑨𝑳𝑳 𝑮𝑨𝑴𝑬𝑹
 UCCy2JNBZ8AKg_q5shfNU5dQ	melo.
 UCCyOJa6PRmroku-5rhdWaJA	Kaway Bible
 UCCySec-MTiIIIzR74eRpsgA	EraLapse
@@ -15964,7 +16014,7 @@ UCDAetQSt7xHim74KQt7heCA	HOLLOW CREEK PREACHER
 UCDAf_Lzyy5m9R14wyHoEJMg	Vinícius Apolonio
 UCDAiSgZx6vjZN78_CFmvQbw	Anime AI Cover Labo
 UCDAiqesd0wJasca6aAajfhw	RoboNarratives
-UCDAjl0YJWKoGCU5lld-LDXA	PROSTELICAP
+UCDAjl0YJWKoGCU5lld-LDXA	VASCAVIA
 UCDAm-9IznFtHZ8xSbG71t7Q	Deep Productivity
 UCDAsGjE5f_I5KWWRSt67QdA	Pixo Vibes
 UCDB4OUj8kprGuFSEdZ9QDoQ	Ai Dog Shorts
@@ -15996,6 +16046,7 @@ UCDCPWe3qOTt4IJyhhmOHboA	Walt's Counter
 UCDCR2WHKIfaclOznm9AK5Zg	AfriNarratives
 UCDCSzNtOrAEree-G1-_wLjg	Suno Kids TV
 UCDCVw_cEoDyBgGFvdEBxgHw	Golden Story AI
+UCDCZFEmRNs3_VXe_y06HBmw	Knowledge it is
 UCDCZow_YpJp7ZhN5Rp8mP4w	Soma Sounds.ASMR.
 UCDCbz-7-lv57eed_FuAX2vw	Ai_anime_and_music
 UCDCgqfvrH7rxWIrAya8nV0Q	DLS Saurab
@@ -16019,6 +16070,7 @@ UCDE4fUDuZSWrkXH8BigIb9A	HFY | SciFi Storytelling
 UCDE79yIB09nwqhzbxAlA8nA	Uncle Inans
 UCDEG-xrSomHkH0kYq-M7LWg	The black painter
 UCDEGW904IY0xojkfFb7Hq1w	bhaktdhan
+UCDEKafDEpoZ912iAQ9iaN8g	Speaking English Podcast
 UCDEYparIhS3BTYoWvSh1LpA	The Value Oracle
 UCDEciti1I0Tknk-Vqi6AXzw	Tranquil Dreamy Jazz
 UCDEdHQOzW1LqYf0KxK4f9iA	Soda TV Stories
@@ -16172,6 +16224,7 @@ UCDN2bJQGtlVCAmuvlDNW3cg	CAT GIRL AI
 UCDN3-oI3voznpCxND4RrhTA	xHugss
 UCDN3ED-CJl8AcWYSmJBXdwA	Mutation
 UCDN6kbFpjtBGVjv-L4_sVWw	Moli's Family
+UCDNQKl7T1Ia3iVA06nZCqAA	Iffy Days
 UCDNSIeDPtUHZGi_ofrTXkOg	Hidden Hero Stories
 UCDNZFAzUXK8VcBe_2SsyG7A	Temple of Desire
 UCDNgS031rG4QS1UBDSZ_kEw	African Tales by Elovyn
@@ -16770,6 +16823,7 @@ UCDwBjgqEpe16NPouqv-NTUQ	VABO music Official
 UCDwBkOWBm_nGrbC1ts16vMw	BG Films Entertainment | AI Movie Film Studio
 UCDwHxXej2vpM95Y39s2pLnQ	Sora & Rumi World Tour
 UCDwR2jWn5doygc1z3A7umOg	African Star Tales 🌍 ⭐
+UCDwV5MIJc_MMPdqxIaLNP_w	AI Jose
 UCDwWV5fZiE9b-PtG2F71vQA	Tunes HQ
 UCDwY2LsJJPYMmjxgXDYSPyw	AIdeaShow
 UCDwZ5amgAhsBuDUtRlkcs4g	Historical Spark
@@ -16787,6 +16841,7 @@ UCDxL1HFVc0HGtaCA4nlfl1Q	Justice Zone TV
 UCDxOiOot_xB61Rd2Lh2iR2Q	Sera Rabbit Zoe
 UCDxOpVhar7piGKuRLIjr8Vg	Gatot Hamiseno
 UCDxULpx7lhiwB3vMq8m71aQ	WWII Uncovered
+UCDxWA8ovceeyG16Sx67jvTg	Nippon sports News
 UCDxWiMJuvZKtldBkekNG5Zw	Shen Harmony
 UCDxcvtkjcp27zz0bEI25Ziw	Hana Was Here
 UCDxeAcf1isDkpgTJ46pPZcA	Revenge with Claire
@@ -16867,6 +16922,7 @@ UCE0QzVluW60xus2od7hC8GQ	Kahani AI
 UCE0RdcKQMvd-JtgMsysxchA	WhyThisExists
 UCE0SLL1qc9kDfoEH-p0UHzg	Wild West Tales
 UCE0UNZdJJWnnMSdu-T5khZw	Little Lumos
+UCE0XPp1AL3euV4IhSjQjzew	Fluent with Emma
 UCE0izBVMXEGmHvBP_L4Fhnw	Amen Moments
 UCE0lJMtJlL1Ql_9yVOgRumg	The Forgotten Diaries
 UCE0nLHdYBTBAA3xibog4rPg	timer5555
@@ -17574,6 +17630,7 @@ UCEcO3PJwzPYx2AzVjTiKHpw	Machiavelli Secrets
 UCEcV-wKdl4rYcLXm3MWGzag	DYSTEP
 UCEcVJBNKno3zlhO_RdMJwYQ	Narcissist
 UCEcZ0R4JO_8t-1UHQS8G4Lw	The Dream Weaver
+UCEcdAlhGNia2d26BHH7wfRQ	SpeakUp Sessions English Podcast
 UCEcd_xlG0zRmK7dCYPStWCA	Vanta
 UCEcfiGMk04p-9KaXdhY_SoA	무비직구
 UCEchW6-CdRmGAiRNP36LnxQ	God of world
@@ -17650,6 +17707,7 @@ UCEgPowmYWZ8Q1c1QF8jsC0g	Saniya's Tiny Kitchen
 UCEgWP4m9cHqpS99dhMS2fjQ	Economy Backstage
 UCEgZJ9Ih5fh0mDMQTcu0W5Q	IMOSE AI AFRICAN STORIES
 UCEga1fYd8k6Vg9AJPZpyBjw	malikzeshanai
+UCEgdesviPxalRyP2_ZbsGRw	The Human Mind
 UCEgevqurhRIfDeqKJeLj6Aw	Dark Country 66
 UCEgkrdXsPqJxA6wVeJ1TZAg	Berserker Ballad
 UCEgl7uyh5R5fxWsYh93S0Sw	AI chef 1111
@@ -17982,6 +18040,7 @@ UCEzIPD0uxNlBytOaXH_BH6Q	Neural Lens Music
 UCEzIZhfvPqqvbgJOFPxHtlA	beyondrealityslive
 UCEzL1IeVYQdxPACOoHc8FLQ	HFY X Extra
 UCEzM5fkFIsKhbBkYFHbCTqw	Gear Sense Now
+UCEzMRhei_PtojwS6rqkVNxg	distant fade
 UCEzNBPzXmGFSKuFwlJcP1Rg	Mindful Milo
 UCEzWopaIapJ0fLNXRg457rQ	NINETY NINE RECORDS
 UCEzbC8gZ7f6MsmGGwFCThrw	His Side Stories
@@ -18003,6 +18062,7 @@ UCF-PEVZAjvbKm7ITdA2W0xQ	UGBAD ALI
 UCF-SuGEX3Njukcxk89iS2UA	XoX
 UCF-TcpNXG7kv3VyLk-dKSqg	SabiduriaBiblica
 UCF-VQJ-nOXU0zsO_tiJS1ag	The Awakening to True Reality
+UCF-c2T7aaJtZU0FeCQv4xoA	Uncharted Biome
 UCF-r95jGU1w1QkZCWrHZElA	The Curious Feed
 UCF-tVBmHM_YOQCLcx3XDE1A	Mistrielle
 UCF-yHmXbMKxxTPD9gD4o8zw	Dark Age Datacore
@@ -18259,6 +18319,7 @@ UCFEEtRzKqElgx7bdMHjqvIQ	TallestVerse
 UCFEJRTdcRURXLjR8cHz6cVA	Cloud Report
 UCFELoAk15C6mnPHywtJLn-w	TwoMenInTheMoonlight
 UCFEPK6IX_FQpVycvCysYRbg	AB Ai Animation
+UCFET2_xU3aWFQSSbn_OfqFQ	Top Shelf
 UCFEVitmLgNpsIWSgudaLvCQ	Sound Passport - A Journey Through World Music
 UCFEdudApGWtutojmbE6QpQQ	Shorts_Daily
 UCFEgMQTA1q1vzn10kBJirVA	Ai cute cat 😺 fun comedy show
@@ -18739,7 +18800,7 @@ UCFfKub9We0DcM9B5BJhUnSQ	HOMELANDAi
 UCFfLxpy1DFHTt3AIsvX6jsQ	tailanh thauhau
 UCFfR6RUmYUDtHy1DGAAfK3Q	NEO FRAME STUDIO
 UCFfX0Irc-sDkk5mkD32Ujow	Lofi Jungle
-UCFfbDhhgcPVcGnckolyU3Qg	Ai series
+UCFfbDhhgcPVcGnckolyU3Qg	Food vedios
 UCFfdYuQkczx95bfdxdk7aEg	Pharaoh Explains
 UCFfeMe5Me4rGiL7nDt_YKDg	InsideFactoryCreations
 UCFffm8b3rBk0OKgZ95UAs6Q	Aloo Horror story
@@ -19284,6 +19345,7 @@ UCGAeFZbt1hSKIW0eA9ZMNJQ	Cute Cat AI
 UCGAf0OPS4eVazBK4FN_sEtA	mask
 UCGAiy7Po03FjOfwAI9ZvT2g	3DCrash
 UCGAkEw5eanNApaz6kXfC4dw	Animals video 1995
+UCGAkuoftipJGkxZd9_LwLXw	Dusty Dan
 UCGAnHnhnZUkqeNbpEbIj5TQ	Delta & Dust
 UCGAqtaUbXuzl0J3_Rbr5iUw	cat lover
 UCGB4gC3HDgtA5NgK4Pi4X1Q	Tech Explained
@@ -19316,6 +19378,7 @@ UCGCTLiLsfuBF5Y7vFC1PWeQ	Destiny AI Movies
 UCGCWfTWPdX9ljSFRIrEXgWg	Ao Som do Passado
 UCGCeot-RagOtjRagvEUuCkg	heretic.mp4
 UCGChTRo-Cby47XLeebh9yYw	Moonrise Listening
+UCGCqlbGwXONI9UyV1wjQTgA	Best Buys Guide
 UCGCs666lABxgF4HYQJk9XQw	The Alien & Human Story
 UCGCu7S1A3wRdS2-kMteN0fA	Lost Archive
 UCGCuy7ewP7lQEbghf2n2XPg	Tiny Bite AI
@@ -19406,6 +19469,7 @@ UCGH2SoxmDt2rqUHCjovAONQ	Honey_AI
 UCGH30vd3nLMk44eDy3POMQA	REBELLION MIND
 UCGH5k3uL8xyBq7KFabKxp1g	Sarem AI Stories
 UCGHA9DZaETBvsq5yCbj5V8w	Feynman Universe
+UCGHDkFaVMVsqEkq5W2OaDIw	Inside The Walls
 UCGHHsRBCq1INUiytFUr1jdA	The Better Choice Guide
 UCGHJ8lW2VQRZ85UG-gNGecw	Ciao Meow Ai
 UCGHQTsKO2sDQyvcR8c_0XIQ	Velvet Tunes
@@ -19568,6 +19632,7 @@ UCGQzK5zOrMuwt4Rkla5Umrg	USA Pop Culture Hub
 UCGQzSd1I2oCqKoUiFlsZIAA	The Mafia Code
 UCGR-vWjGRWS5py7-il-1i7w	Earth Anime AI
 UCGR1k2pDHLSei-CML01Noog	Robo Punch
+UCGR92GVsLTZZQ2kRo2RhseQ	Case Unsolved
 UCGREWwB-JZZ8xa4HicS-atg	HFY Narrations
 UCGRJKCQKiG1_CauwUR6ClXg	Runaway Scale
 UCGROlIw0hCQu2orAiNX-KsQ	Lottie Drama
@@ -19888,6 +19953,7 @@ UCGjee6mOtUnNx67QmzV3HQg	Quadri AI Stories
 UCGjgLH3Oa8sEA4t7eImMXsw	TrueFrame Lab
 UCGjk7NMO3NT2WaWmPWjgp2g	Tiny First Moments
 UCGjos6IzOt4LggMJkfKpn-w	Dark History Daily
+UCGjpeajmFWXTyCCnlPzPjKA	Ink History
 UCGjqdFrabr0I5bOu75l3IpA	AZ4R
 UCGjx8iMBTX40qihzcWxBZiQ	SISI TOMI Stories
 UCGk02k49PVhl21kbXx7FlXQ	PUPAI
@@ -20014,7 +20080,7 @@ UCGrYweWxgBZqxYA68f-tdpg	AI Life Stories
 UCGrccO4cSyN1q72R4Oq6dgg	Temple Timeless Tales
 UCGrrhkLiVcN0gL73Bk-rKiA	True Crime Explorer
 UCGrsG7cTCbsyqI0mK1XhEEA	Raj Here
-UCGs13IamVxRx6dWYwTUN9sg	4180scs
+UCGs13IamVxRx6dWYwTUN9sg	Tired2026
 UCGs5AV8YwGWXyqA9edhhZrg	Watts Awake
 UCGs5jvx5bDqBCI3BViGIhCA	SEMIR-AT
 UCGs5oe7bg1R2hZhuGjUw0Dg	BOU Stories TV
@@ -20700,6 +20766,7 @@ UCHRap7Jhb5dl4SejT6R7Eqg	AI Chef Pro
 UCHRbFGRFmxYZSntm0lt_L7w	AI MARVEL JUNCTION
 UCHRd_D93rwEUPHce1yiXZ8g	English Stories with Nora
 UCHReclEhfhDTfHKp8qU_5Qw	Metalus Prime
+UCHRfRni5c1b_IXfJv2EJAkQ	Timeless Archives
 UCHRi2mHRvtVGLRM1qsVmj8Q	SHAMANIC NAIVES
 UCHRmObF_2GPfgcIexmYPV9w	Testament Ledger
 UCHRnhKBvfhqFYLQo6VJPsMw	The Niana Lynch Project
@@ -20835,6 +20902,7 @@ UCHZUUMjHYe4hcefa1FMPrqQ	Pro Capitalist
 UCHZV9SY3NazWxNJBbtSBrRA	Baby Podcast
 UCHZeEXaIjejPjS416IxeOcA	The Machines That Built America
 UCHZlR4slhateL11T18-YJ2Q	Jernblod
+UCHZopHsBa0LKl9S14f6HEYQ	Unsolved Minutes
 UCHZp0QvJAW7VBIf6SPStwGg	AI Animal Force
 UCHZvTH0TdwH9vpPsFAI4wyQ	Missing Number
 UCHZyGVM4uNQkwsZnsCgcbrg	Glorious vibes
@@ -21065,6 +21133,7 @@ UCHmQKa2P1OtvnGqI4zH1OoA	Stick With Me
 UCHmTX_aKYPeGMtCTDEXqMcg	Md sohrab Alam
 UCHmUdzAriQFEEmx4513q2kw	Ziggy Funny
 UCHmZ61nFvec3wt6ri5g_1lQ	Otter Stories
+UCHmdd6ckO4ercByTAG8ri4Q	David Im
 UCHmiTrpMFM7zIMHZ2_s-u5w	भजन संहिता | Ai Animation
 UCHmiih1hg6e3Ls85zA03uNQ	Geisha Girl
 UCHmkJMKvqC_vcGOQl7DiaSg	Ravenmoor Library
@@ -21076,6 +21145,7 @@ UCHn5qn7oLDMxR5q8VMQqnVQ	AI Reveal
 UCHn8WEc4wMMIWj54vLlOg_Q	AI Animated Story 1M
 UCHnCIb9ZYxJUAQqkZ7XBCug	Gadget Matrix Lab
 UCHnGsN6SSGfgjtJzmUcbguw	HQ 95
+UCHnGx59gWUJo728siPN-vsg	English Journey with story
 UCHnISBMNJ4fVpk8Yr3elMJA	AI FLUFFY CATS
 UCHnK6sqZVEyejbyHu-_etRg	Tales of Prairie Mercy
 UCHnKBPCBi9cNwAtuuJni6Xg	TheHollowHearth
@@ -21202,6 +21272,7 @@ UCHuISO4CufNGVNFvv4PzCWQ	ALPHA RISE
 UCHuLW38BonKTPNiD2ZMnF6Q	History Framework
 UCHuLvN-Cu3588_A6wddLl2w	GK BIBLE STORIES AND SONGS
 UCHuMOo2Jr3xqRzDau64-DGw	John Mancho
+UCHuMbTYZT1Hbu34FhBkexSA	Astrowise
 UCHuMsUA7kGa-OtcbCylFXLA	African Echoes
 UCHuMv3VJXvkXrdmKmwN63Mg	New Star chili mili
 UCHuYORZFTV8BxmDkGww3CSw	Suzee Q Creations
@@ -21264,6 +21335,7 @@ UCHxqTL6GgHBEZnWq4Gz5aIg	@SG AI fruit vegetable talking
 UCHxsUvjFJgppw85FKnzPwmA	POV Soldier
 UCHxvoKoeHqsbALWYtZD1M1Q	Aurem Tales
 UCHxxNV44sQhvuXjkj2cpIBA	Ackerman Manhwa
+UCHy1ObIemWsgS2hTbM2nDEg	Heimwerker Vergleiche
 UCHy6_W69Ah3XYy2xa58X7bw	QT- Family Drama
 UCHy7d--dAbwFQ5fDrjv2erw	RoRoo321
 UCHyGnye3hrsTgdNjbKdg8nQ	TrailerLab AI
@@ -21336,6 +21408,7 @@ UCI16NCm09CpV8_WYaPYlaKA	AI shorts Bold
 UCI17ett8-oZcHWzxkPEw4oA	SNMINIKITCHEN81
 UCI1AjA_m4_k2yyptdxdehXA	WWE Fight Talks
 UCI1CKAu0cgFqIqjnUX_arcw	Transport Chronicles
+UCI1FTKMe-ksrWsDUNpooycA	Mythical Speaking
 UCI1JfnjadzKg9YG1zI8YPnw	Ai daily vilog
 UCI1T4M5pgyjHPMi-i9HmW5g	Penunggang Badai
 UCI1TlqKMtsIR0p4A34-BTXw	Tales of yore
@@ -21718,7 +21791,6 @@ UCIOeLkop1av_152RkCy-CxQ	AI Democracy
 UCIOhm5XqvPlrRApOqwIcaCQ	Plot Glitch
 UCIOlszN3opExD_ZkpLrC1EA	TEN-FIELD
 UCIOoySFzFEaHMA3Cq_as_BQ	Mr Xenn
-UCIOsiQtOkr-OpnXLyLAP4Tg	Die Dunkle Akte
 UCIPBz_yn7FOEW_bThl4_hqA	DAYWA PULSE
 UCIPCSXcDmW2S2r-VJugmQ4A	Olamilekan the African storyteller
 UCIPN7RaQTAhW4WcgrLBk8_w	Kids AI Story
@@ -22234,6 +22306,7 @@ UCIqlS2saQMXrKr3apyLS3vA	Mani Studios
 UCIqleVq4-vCH0CPT3PEdeRw	ThroneVerse AI 👑
 UCIqpXOBCc57oYc8Iz2-uMFA	Ai storyvarse
 UCIqsMx4V3MAoAmO1LcCuvBg	TinnyToonStories
+UCIqvctOq3DPPapgpALhcLsg	Buy Easy
 UCIqx_0AKHqDaErw_w65IrtA	Echo der Schuld
 UCIqyp68D7OOb9xPTGQyomZQ	AI Life Himanshu
 UCIr716CFJDcTtEuI7T9_ECQ	PRIYANSHI GIANT STORYS
@@ -22368,6 +22441,7 @@ UCIypRtGx9sym98EfX0bUw7A	Balls & Guts
 UCIypevwm63OGMnDv9OoPrxQ	Big Sis Money
 UCIyrs11wZmHPU0N0ebo46FA	American Stories
 UCIys4hRZADu6L7nJdDbeQvQ	RS Explorer
+UCIyx3sO7_ULhCRg33Lv4n2A	Shopper's Journal
 UCIyz4-HshTaK7pOS8cck3PA	GlobalHarmony Epic Scores 🎵
 UCIz-lRYe5W3S5hrk-l2hIJw	KPS AI Kitchen
 UCIz0fTwBP0hpvGtWgHZjIzw	HealingWoman358 | Night Light Jazz
@@ -22599,7 +22673,7 @@ UCJC5K7z59KkWCk1M5PsRDXg	DARAW ENTERTAINMENT
 UCJC8ltz7aqveTzTbBHI8EWQ	Allison
 UCJCS-pzCjQixSg1GIjk8uMQ	Thinkenz
 UCJCb5wbREBCFTJ2n6662eug	Ai content kids
-UCJCc-WZTrT0gpcyP2BscJBg	reggae master 🇯🇲
+UCJCc-WZTrT0gpcyP2BscJBg	reggae King 🇯🇲
 UCJCcnoVuAXApZdAS9si6TDA	Geoclysm
 UCJCdJ3QoTKFfk23KPGlw-GA	(#Beats #Music ☻️🎧)
 UCJCeTU7DaRmCxOrRO-nMjGQ	Arali
@@ -22613,6 +22687,7 @@ UCJCzycF-bU8QV0sOjKLlS4A	Late Night Lounge
 UCJD-7zvyLfHqji-45nj8MVw	Hollywood Confidential
 UCJD7gwo2_2DgtEU0uJpfvPQ	K series
 UCJDNEoVDKmFrAKzZn5z4XjQ	Nursery Kids AI
+UCJDNGdKTGCkD2Da-PMOUyxw	Finesse
 UCJDX1-BqSklwNJaMqWCCodA	Hoa Hie Stories
 UCJDXHOyzrl1cd0Dgttndgcw	Cute PawsTV
 UCJDbIe8Z-xhOlAeTKxJzDtg	ByteClear
@@ -22869,6 +22944,7 @@ UCJS7RxFQPPOZ6zSyV_5Yr4A	Wild Decode
 UCJS8OXhA8wyojrZaIU9Uzwg	EvilCrafty
 UCJSBvz1ltwH3Dy9LSiygNBg	aithefuture
 UCJSBw18uriFzdhT9xG74riw	BagaCrico
+UCJSC-IZi9Olxg2UeuOpqe1A	MADAME VIVIANE
 UCJSHlZoPQPbGs3QXt45WEYg	Hazwan s.
 UCJSKlSlJ96XOaM2mtiMeSNw	⭐ Legends of Middle-earth
 UCJSNb77rwCSVfIVtMafx63g	TenderReason
@@ -23054,6 +23130,7 @@ UCJcD5JPaO08Z2o8Y_Oe1tKw	United Tastes of America
 UCJcN6JlZ4mkMW26NUvdXIdw	Estúdios Leblanc
 UCJcNuWgFzQKLWP7ES3s3ruw	Silence Speaks
 UCJcRapmA-s8Wpd476BvRL2w	AI ASMR Flow
+UCJcSExe-vShLnzhu48SaAnw	Tiếng Anh Cùng Leo & Lily
 UCJcSM_yYbzep_yXFYuaTZjA	Chamber of Solitude
 UCJcW4uG80PcnKuBg5M6Iitw	Echoes of Empire
 UCJcgk1aAeXKk64LBdvXVEiw	Rhythms of the North
@@ -23093,7 +23170,6 @@ UCJeao1P_l_d4IYbtiCRe1pQ	Revenge Kingdom
 UCJeazIcuHw1XCUGCCMVBt9A	Tiny Brain Studio
 UCJebhi9a0BlSyViUWrx6YPw	AI Story Toon
 UCJecBnwEWtexNJO44Rj1eWA	Quick kitchen fix
-UCJegzrpUbvJIhNV2emgx9Gw	Philip Anthony Mitchell Sermons
 UCJekvan2YJqaltq_K-fC3pA	UnWoke
 UCJepSsJTLU3-nea3mDHLXIQ	Cafe Hours
 UCJeuuKtth_Tj4HCC_Fn4lfg	Glitch gremlin
@@ -23225,7 +23301,7 @@ UCJm8f3SvilQYQj82Px296GA	Alpha's Royal Lore
 UCJm9b0Mb9YYFxXxLlDd5NEw	Ai Avi
 UCJmBXfBrF6ybWLbpzN3JqXw	Calm Drama Stories
 UCJmCHEAlDa7UEL56CC0b8OA	Dollar Explains Daily
-UCJmF6hWQTkGZ8qvm-NlFH0g	Sir Danish Khan Resercher
+UCJmF6hWQTkGZ8qvm-NlFH0g	Sir Danish Khan Researcher
 UCJmJzDdHcYi2rXs_3Zo5wZg	Legend Era
 UCJmUBkaIrw6yy1ih03R4xpQ	Veilcore Music
 UCJmUxT3rExrvrSvf1O9eE1Q	Noor Tech Studio
@@ -23432,6 +23508,7 @@ UCJyLVwxtUXPBf21P5dl-VbA	MiniDrama Lab
 UCJyLzYfZoAafqs4GfmJk5Nw	BAD DEAL
 UCJyPV7LzTxIo511dZ79hzQg	Yonder Oldies
 UCJyPXqFJ2mVz_IqRt_zIyZg	Cute Cat Mews
+UCJyPwG01UczVH4-T2GnRTsQ	USA Counts
 UCJyRnWnw_Y-lV6jR1uugJhA	survival skills
 UCJySV_NYwav_iWeBApS3xww	TruTrace ai
 UCJyUyOwSWA7E9Jfv1WGlcNA	Old Barn Legacy
@@ -23786,6 +23863,7 @@ UCKFvnSb48CndaeJDWYkiPDg	The After Lounge
 UCKFvvqN9rOZYa06XKnFfbpg	Crystal Cut
 UCKG-TuWMHuc-tsa0kRvkrhQ	Indian Ghibli Life
 UCKG1lD4orPKdqXIzmR3tBfA	DarkTimesTales
+UCKG4UgFgaSqRbptjWVJcm7Q	Elijah
 UCKG4ichs5uWSz-MFCBw34TQ	Power Drama
 UCKG4leM6HOr1gORZeiBpMCQ	Black Story Tales
 UCKGBRtUMf1IqI7pxJZz_ENA	TendieTales
@@ -23846,7 +23924,7 @@ UCKJDi0ErgmP3Xv7Btr2VlWA	Bookish Sisters
 UCKJG7QXE-PYfKjWyYsfrWkQ	hk
 UCKJJDUA3zSwFOFHgUo0gf1w	Tonight at the Dramas
 UCKJJNtdM7QuV5iEh2zDEGdg	Cosmic Trips
-UCKJYYwjTGxTF9rXupzrSZ3Q	Holy Authority
+UCKJYYwjTGxTF9rXupzrSZ3Q	Motivarch
 UCKJYcvYzfY9ZQ4qX1zrpYmA	Shred AI
 UCKJ__LnYSPwcVfhQT3t_lAA	HardMusicZone Imaginary 80s and 90s
 UCKJbcJ8aljX5qUHBf_P5cdw	Higgs Field
@@ -23873,6 +23951,7 @@ UCKK_BKEHvgI8jMO40ujWh0g	Eye Patrol
 UCKKi9QwiAEZUwtpt_W4U41w	AI Short Films
 UCKKmBEMYhCwoOFmjiOJPAhw	Tech Refresh
 UCKKy7HxWfaGrAPlnqU0LK2Q	Heavenkiddos Tv
+UCKL-Qd26GjKR5ONnZ1vQ2Tw	English On Spot
 UCKL0-BNGhenKxt9Kw3vH90w	Manga fantasist
 UCKLD95s-orwL1xB8DyEpsQA	cyzr.
 UCKLKdz1BrUdnU8GgY3-J7Lw	The Species Project
@@ -23997,6 +24076,7 @@ UCKRe-HWy-ROZROapS-w9gIA	Tales with Ogenne
 UCKRe9MWnqr__E4fVmR7_zGw	Storytime_AI
 UCKRkEDF1YhOWD5hlkmiEz1Q	Blues Guitar Haven
 UCKRopPpAw4B3xqLlx10YiLw	Dreamora
+UCKRp9QaI8QAzKUWp8nU0uhQ	English Unleashed: The Podcast
 UCKRwaTrSpFZq9tRcaIM0lZw	• NOCTILIMINAL | Mind Transfer 1971 •
 UCKS-Ce34SUk_mbh1XA8X4qQ	Sweet Payback
 UCKS1NYR0Up3KdAAEhRQ0izw	JP Neo-Citypop | TOKAI NO KIRAMEKI | シティ・ポップ
@@ -24885,6 +24965,7 @@ UCLISctJRaXjd2Ozve-D47Bw	Steven Talley
 UCLIdoJ0vPEIDpZ0j4eGWsZQ	BIBLE Ai Hindi
 UCLIgKxK_hG6kAvuqrmjUnEQ	Glum Aleks
 UCLIl-wsYvVAruuaKlyh4BUg	Tee’s AI stories
+UCLIlqoJ1cW7C8lIMwwdEakw	Market Nook
 UCLIocL0Iwt2TNlVHJtmU-3A	Chosen Divine Light
 UCLIsUSD_7NycXNK7Pn6rDoQ	METAVERSO DO ROCK
 UCLIyEYdlEn9Ptniwe_ywGQA	Back to the Book
@@ -25268,6 +25349,7 @@ UCLdnOSJTnaQxZSmlmsNga8A	Ai 3D kids land
 UCLdomsr6QJpWul9HOdfjqTg	Valtheris Short HFY
 UCLdpHak74HM0QV8hqxs--uA	MrLeast
 UCLdquqevKm8xIrPbylab5IA	Tales by Sheerah
+UCLdtR1MCIJc-I1mcq7uk3aQ	Pick Better Every Day
 UCLdwD4q0yZ9Vm6qRnciJ7EA	Lowkhid360Music Vibez
 UCLdwhuRJgKNVgGZ7t9OM0ww	CarsTimeShift
 UCLdzBZpGEYgK1PHFVTjfVEw	Rock&Curves
@@ -25343,6 +25425,7 @@ UCLiUsts60XfisZga3wUHgXw	Deepwater Apex
 UCLiZDKsddikJXo03ouMdO9w	The Verified Legacy
 UCLiZTRGfVn4jGsN3nBIJ9Xg	공식이안줘서내가만듦
 UCLibwxIKlDtlrWF-SG86PMw	Mr Time Edits
+UCLiclmykqPCM1KvdVF6ULtA	L'Accent Voyageur
 UCLidsQClODjB2b1YM0bUpwg	Satisfying Drama Stories
 UCLikB64oRrSPZCx1PnmKrCA	LOG SECRETO
 UCLilXC7I0C-ORSRhsxG-rXg	aiheroml
@@ -25736,6 +25819,7 @@ UCM1jcN_DDNCp87MevLSDGyA	T S Vlog
 UCM1oIwO_mT2cxCGwEeogZPA	History Echoes
 UCM25lSkb8czIBtDwtAQ88XQ	AI Mini Recipes
 UCM26uOkgZRcES37-LPBth9w	THE TRUE AI BIBLE
+UCM2Cdj7Sk0V-oB5yyHVT9ow	City Yardstick
 UCM2Lj5_-mfQnZw-vWh2xPAA	WW2 Escape Stories
 UCM2REphJkm6VLZbaALkSf8A	Havana Son Classics
 UCM2RotkBHaAaGFcUBqVF6FA	LoveMuse Drama
@@ -26427,6 +26511,7 @@ UCMect4TVPoPYVP5KxarhnQg	Rank Explained
 UCMeg7v6loyHVvBpYWfcD2Ug	Wealth POV Stories
 UCMemSXHOQ-vWxxDoUVmuKKQ	Simple Ai
 UCMettoDQjB6twl-72povd7A	HFY Veylox
+UCMeuIILaldWbBB7L-cdevCg	Ancestrify
 UCMf2iV5wN2FnmwvpVkldznQ	FanDrama
 UCMf3j4eqvxTISNaH9jxjXwA	FRUIT ZERO
 UCMf4kQq5VGHCdV2-msojQOg	EnginePulse
@@ -26903,6 +26988,7 @@ UCN5upndWP9SuSboHxM-wMCA	Mo Hero
 UCN5vu0297F_bZQHmfvykomw	TungTungShark
 UCN5zNe9MA8d7YlSJLkjGUEA	Sopranos A.I.
 UCN6-CjrVzzXedK0XHnHuTrA	Belle Invests
+UCN60iBhiZjnsBY5X2wpeMag	Healthy Everyday ®
 UCN62drfqLCkkLko3yJP-BSA	Chantz Tunes AI
 UCN69VI7r7vgNz-acLBnl0RQ	Mivya Moments
 UCN6FKWxzfqmjotfA5Dhn24g	Forever Yours
@@ -27631,6 +27717,7 @@ UCNijWFe8kQA43goBAnKzjkA	Ifeanyi African Myth & Legends TV
 UCNik6NC5lEcMhT7_V8fuV4Q	Riri AfroWave
 UCNikCmTVZH7oEOwfl01rkVA	ReelyPsychology
 UCNinZ-mGpt4Toc8YQXUw0CQ	shony
+UCNiudbpuDQeaEfuae1HQU1Q	Mthoss
 UCNiyZIGXLN4zVPwHBqQGB7w	Kael Chronicles
 UCNizIYJg7I31vFqDj487WGA	iTanya
 UCNj-Ifciau_FhEmjkvxZWYA	Rainy Lofi
@@ -29068,6 +29155,7 @@ UCOySbjbxul3OYMZqt2DYLBQ	Encountering Chinese 遇見漢語
 UCOyT5D0BfCrKaAEOi1bL67g	Animation Ai
 UCOyUphYimJiSHNQg5fxr65A	Nick Finance
 UCOyYTw-deou3ax6gvCmX2dg	John The HVAC Guy
+UCOycPsu8Sb_3LvAuox8Cliw	Best Electric Bike
 UCOyeqlx1s8S9T0qVJjra64g	Odd Old Times
 UCOyh--LiEItA8wrGw33KHzg	Eras Perdidas Doc
 UCOykqp8jnaC0knFciYNn3fQ	AI METAL MACHINE: LEGENDS OF FIRE
@@ -29251,6 +29339,7 @@ UCP79A0QbYBXOtF2sHmiGcTQ	VintSnap
 UCP7CzWN9QStFO-73VAqjePQ	SANATAN CINEMATIC UNIVERSE
 UCP7DJ18PxidNKArL6n-TGwg	AI Fusion MARVEL
 UCP7Daga7_avqrdu-Ccg5RXg	STEALTH
+UCP7F-qwOyB981g6PdfHLRdA	Rich Serrano
 UCP7R1fRqHafzKYhXh2zyxbg	Golden Age HFY
 UCP7R2VWD5kSZFQKUfaMT2jw	Vida03
 UCP7SHtGWSOR3550LDd-C-cA	Zara's African Folktales
@@ -29452,7 +29541,6 @@ UCPIjPz1at1fUDfZ2IDxun_w	А что если купить
 UCPIoEglcIQ80_JNw4PmgAcA	Ai funny zones
 UCPIokSHY6X9MSd3idwhiYyQ	Shermaar AI
 UCPIq7duJz878FFO9ppnRjbA	Park Thesis
-UCPIsfft4O4v_9UayjSSqb5A	Ai with Baniya ji
 UCPIuaXBeDpJN_gU4VoPK_dw	Jenlisa Writes
 UCPIwXGgNnjqIrpi_vOO8tuw	Dilkash Ai
 UCPIy8dnc9rCRmnT_uo4_acg	Pathogen Parade
@@ -29721,6 +29809,7 @@ UCPXURL3Q8eYzCghPi6XDDbw	Tales by Phina
 UCPXcc8uBr5w0bW1vBkXJmrg	emma_studio99
 UCPXeb3BMWTimKN1TPtv4bLQ	Secret Family Stories
 UCPXmX1mseOThQX8gcZEGDOQ	AI Buddha Wisdom 🪷
+UCPXn3In5ChDieW7vu59XktQ	no_i_kent
 UCPXtvgInBEqiAvcR-0b5NNQ	澳哥AI瞎玩
 UCPXwhVDTC4o9dWMzGyHEiWw	Mogul Mindset
 UCPXyaaNqOE_jEDGfvpbmrxQ	小茉推文
@@ -29844,6 +29933,7 @@ UCPewlCv_Hw3t-hfFQ2X91Tg	Cat Story AI
 UCPeyg_C0DB1EvTsjR2SZDtA	Belief
 UCPf-4P4uK2cngYgPjmszIiA	T-MA
 UCPf1eF5ztDXF4BXjsDCve3A	The Untaught Human
+UCPf50YGi3sYlxeuWENQ_V9Q	MatFacts
 UCPf9-Xf8KgOP19j5Yw7C3tQ	Astraveo
 UCPfAVGAn4BI4s9KPLs55MXw	Animation AI
 UCPfIKWnd2b1KwpAt-5rnpCg	Harlem’s Hidden Rulers
@@ -30383,7 +30473,6 @@ UCQ9pE6PJ8ZTNTGssHK2Uf_w	Curated Living UK
 UCQ9t3yQnHhN0VxzQhhv8K8Q	Distant Heartbeat
 UCQ9uh4UTaXeHGhGIATSa2Kw	Cute Cat story
 UCQA05ipspCrvotiTpGBw0MA	pure drama
-UCQA1iJ2I02gDH6JcEmjO5qw	WhyWomenLiveLonger
 UCQA35tcCoM9iQHMjqXy54bg	Zone Rouge
 UCQA7I745FLrONW5QOWl_oPg	Kpop Super Hero
 UCQA84pWh-7NdykXIz-BXMSA	iam4t
@@ -30534,7 +30623,7 @@ UCQI9Mt-SGYx1Ohkl31PzxKg	Galactic hfy tales
 UCQICnVkEbVlQ52VdyvULgJQ	Animated Folktales Super Story
 UCQIDcEtGx6E-kd4JwMCV_5g	SIRA KIDS
 UCQIE04B5UabBhqBc3z44-OA	TimeTrek AI
-UCQIUXWr34kRPpCAGx3hggzg	SeenPup
+UCQIUXWr34kRPpCAGx3hggzg	SeenPaw
 UCQIWs1nRXhQ8mbdCn3_d7LA	Ziya Prism and Oasis
 UCQIYNoOpSadP94M__EIi_GA	AI Life Stories
 UCQIeMoOZmMn0NFfdWNdKKlA	PulsarParadox HFY
@@ -31802,6 +31891,7 @@ UCRV4NYkf64P6PLy6SSW3cvg	Reggae Tahiti
 UCRV4Wi5O2tj9EDgRA_wdvVA	Zelvora
 UCRV5J64BClRWxD25n4GmHug	Kingdom prayers
 UCRVC1RNFuS2ggzl5C6utQXg	WW2 Pilot Chronicles
+UCRVCyKwHvdvP0rofRGSYLUw	Built This Way
 UCRVE5kvWBKQ8XkloNNGFcHw	AI Paltan Masti
 UCRVH8piDuINEW9KNJw_t1vQ	悟 Secrets of Manga
 UCRVKjqx42wc2xNW0rX2SK1A	Shadow Zero Recap
@@ -31999,6 +32089,7 @@ UCRfgPkKLNp8rKXOih43QTRA	Aiboombox
 UCRfiNVzmDKFjKqTGDkMXFmg	Dale Kowalchuk
 UCRfizylvCWTboAtZ5IP_b-Q	cat Ai version
 UCRflyfrQKBRmwtbr6Hathpg	VE:RSE
+UCRfm1qKZlB6-YTM4hqzVlWw	Little Clay Dreams
 UCRfpDM-fNjdv9Kfgf4Bu0zw	Evergreen Ai Stories 247
 UCRfsQgrf07fXa-KrYf_IqwA	Shatter
 UCRfx0LkZBjbbkB5NwASF5ag	American Tales by me
@@ -32010,6 +32101,7 @@ UCRgH3NQjROiFx31G9YsqsCw	HugBuddy
 UCRgNOcgrIe94AppHtOUTOPw	Old Wheels Studio
 UCRgNiL8qbSbk4xVAH9oAR3g	Dona Cilas
 UCRgVrTnlL-VTADL-3mf_Hew	Most Influential Tabletop Game Icons
+UCRgY9CzUoeSjZNEkU9kX2rw	Catholic Chants and Harmony
 UCRgbUjJptnPMdHIzNMXSCaw	The Forgotten Portals
 UCRgdtkl7OMlGOT-6ibUyp1A	Ihuoma's Folktales
 UCRgetcrWMhi9O5CN3SV3IDw	Petrymusic RO
@@ -32454,6 +32546,7 @@ UCS5hkId-z8N8fHU2WSVOn1Q	Luren Ahn
 UCS5iVWaXxmIr-7gLXWi_Rrg	Zeonix
 UCS5jBl8JxNh2ZAEcf8zMjMw	InitZero
 UCS5uUkwpHS84i6CNTxSQSjA	Terrafying
+UCS5vCItpe0NUGkb7TcIda7w	Gaming And Chill
 UCS5wMUZl7J5dLx9RzUuvM8Q	Velvet Hearts
 UCS62RtMRKlJolsEZtiKwxDA	Ai transformation
 UCS6632M5pHGV8cjpz-msNSQ	Mr. Bit
@@ -33120,6 +33213,7 @@ UCSg0ch-kj8IcM0cVVpfMxNw	Lazy Rider
 UCSg2RWTZe-9qhytWhBQ1xYQ	Bible Unburied
 UCSg5b4MV0t9U963xtDzVgPw	Ai Stories by Minal
 UCSg7QtueFacZMgtky-pkmBQ	The Heart Listens Stories
+UCSg8Bowar6MJPZJslD26QiA	Items Insider
 UCSg8FFgM_340R9tndtU9z3Q	AI Cooking guide
 UCSg9QUODEvtUjMrQVYLg0wA	LoveVerse Stories
 UCSgCI3Xm4BkexEqRHkis2Ug	PsychoVerse
@@ -33530,6 +33624,7 @@ UCT3KAH3OIqq3ZWZJTh2UCtg	Unscripted Clips
 UCT3LxP4DNsR4WPZmxuy2DdA	★S&CW•Studios5965★
 UCT3QC_V8TS9PJI69cdszOvg	Dark Psyche Zone
 UCT3SegG3ap9kw22Hw0yCd2w	Spiritual Portal
+UCT3Zsq51u9Wkkd2oij7Mi4Q	Vintage Christmas Radio | Golden Oldies Memories
 UCT3_IgvxUK5XtGM2fU8ZIoQ	AI cartoon
 UCT3_ZtJCda8ShqtQ6_2EvNQ	Sticktoon
 UCT3i3D5b81f8JHOyUgkynhw	TripHop Dreams
@@ -34450,6 +34545,7 @@ UCTsZKpr7e33W8xhRY2qutcQ	Superheroine Stories
 UCTs_cQu0EyFqK-SLP6RfOUg	Prisme Style
 UCTsaljcnyN6ArNtPVzFfajg	Evan
 UCTsb2NwxQQYJ5RQ9rUoBzZQ	Al tech
+UCTsg4vbp2PLZIwczhQzWKzA	English Story Readings
 UCTsgUnzgCbWWSzbHXyHDCYA	Valentina Myst
 UCTsoj5UKGzyh3QbJcBBlfVQ	AI Kids Story
 UCTsxwILimhARzzPq93x-eCw	Happys Entertainment
@@ -34500,6 +34596,7 @@ UCTvDRzUkjtletFLQnYc08Mw	Vonrad
 UCTvFZ3QMTQoY01Gg373yvVA	Hidden World
 UCTvI_MZxxYviRkWFU743TNA	Fit Facts Toons
 UCTvKfN-KJZ1djQz-Qe0_ITg	Fictional Movies
+UCTvMDjmhpuYU8Wfvf54Fzvw	English Easy Practice
 UCTvNBTsLgsn8YrGAEtmFc2Q	kwuivihhclip
 UCTvZjBjfTSyjCdRWJ-vo09A	kannada AI video
 UCTvdUAyoWAlBJGfNRfsG1Ww	Kraken Haul
@@ -34683,6 +34780,7 @@ UCU4_4gH2VCXeH4UJ9zwHaIQ	Historische Pfade
 UCU4eresYtfkUJbkHTFHOnjA	Mama Odessa Tillman
 UCU4f8Pa0k_JXYbLiA776eLQ	vlog-World
 UCU4lKkSZ4EwZCTaOHjuIcTw	Inside The Stack
+UCU4thzPYiTGbySlD3XMYuWg	FreudeFunde
 UCU4w-xJRk_Xo9Nn1ZGxfMmA	Paper Hand Productions
 UCU4zehYtpaZpURr7fMOrlkQ	Ethereal Dreamscapes
 UCU55R6a6h3uRwmx3QlE5lgQ	360toons
@@ -34767,6 +34865,7 @@ UCU8sPnWVqVb3gdlgL_gI3bg	Mini mood stories AI ASMR
 UCU8t8rG612sMg7vo0XMNvYQ	Behind The Strip
 UCU8wQ4Hp2XRN1Jicsz_yb7g	Zavaniq HOA
 UCU8zjXfNePFDA9QtOp9gTDA	Toy Machine Works
+UCU90SspiTHbhZWIy9Dbiu2g	Patricio Paulo
 UCU946DS3DoudHde6tbSk_aQ	Epic History Guide
 UCU97qn17OV3BR0g3WmLenpw	Story Dream Animation
 UCU9Do7Km3wki6fTm0RUskFw	Heart of Prayer
@@ -34776,6 +34875,7 @@ UCU9Iabyxo4S2nsLf0UpKNbA	FollowUp World
 UCU9L3eO0MLlZvUbzygVjU7g	Afro Korean Storyline TV
 UCU9L6r_AwOSZ1U39H8YJ1cg	Artificial Absurdities
 UCU9M4bCrDh-zvH2KaL2eUhg	Ai Cat
+UCU9TtKjNj3nxz2v-c_2zPeg	MindGlitchAnimated
 UCU9VV21SuhxUB0b2Xxm5oJA	HistoryXA
 UCU9VfN80_5PBe4ON9ILSSbQ	Мёртвый Сигнал
 UCU9WTU5grrmD14WAJr-ewQA	Rainlight Grooves
@@ -35444,6 +35544,7 @@ UCUjO3C37ScQ24FU2wLRNUcw	Ai.Nueramix
 UCUjRRdmu-CDpb3oCTRYYaug	US Files Today
 UCUjSQZ2luEAqkegmMfkpacw	Moon Cinema
 UCUjSjXTma2LfbK_hhKauq9g	Deep Time Detective
+UCUjSu4SarDlujhQebmgb7QA	Soulless Music
 UCUjUJpQVL8sKXWpO_UpOB4A	Animagic
 UCUjUuXnK8bfp2jNqGO0YPpg	Harry Potters Vlog
 UCUjWgcmMPKgR0xtFkNELk4w	Shadows of Stardom
@@ -35737,6 +35838,7 @@ UCV-oV8yecSfMZnzdKAhO_4A	Interesting Facts
 UCV-sMn9KmPPletrwoLcfRVQ	Marvex AI
 UCV-tUWhaeOzQxyUpxzCSBdg	Ostapov & Havrylenko | Words & Jazz
 UCV-w05dSGfHJFQBJlH19N1A	Libyth
+UCV03SRZXJEz-hchIAogeJOg	Claude
 UCV04wLv5_n748XnPkkEk_RQ	Poetic Art Stories–Stories That Teach Life Lessons
 UCV0HVCgB2gRIwICOAwfBkDA	Foodflow Ai Asmr
 UCV0LFElX67wBwnB77IJaeqQ	The Agency series
@@ -35855,6 +35957,7 @@ UCV6GfOgYTP2r0xPd1cNEwhg	Ewas Fables
 UCV6KYkdllSAS_wAO40nd_Aw	gogumama Music
 UCV6MiAELxpCC6a0WZymQytw	Marvel x DC - AI
 UCV6OkPor-iZGt3ps4-RsXiw	Future Monkey 🎬
+UCV6PA9SasekE52K4pbr9P0g	АРХИТЕКТУРА ЧУДА
 UCV6TKPzGJBMYs3tic3HcPRQ	PLUBZ0
 UCV6WGYbVgIt_MU9-shnKOOA	DenkWendung
 UCV6bI6S8_iiNOVHpwbdnP6g	Animation toon ai
@@ -35869,7 +35972,6 @@ UCV71D1MQVhumRKX3ec5xanQ	The Record YT
 UCV728AidQhBMSFVLh13ORCw	TV Stars Biography
 UCV73bzXrQZVo16YLztHFJzQ	Silent Accusations
 UCV791S60neFPQk6_igVkM5Q	Next Episode Drama
-UCV7BvPlubNCvnLGYq8ZHcpA	LallaVision
 UCV7HpwQLzJRKrAeZZ0aE7_g	สะใภ้พลิกเกม
 UCV7PKkf53Ka6HpR-qDXFtoQ	Oddlet Explained
 UCV7Q43dyLxFp6GKPd_kF1FQ	Mr Manish Tech . 11M view . 24 hours ago......
@@ -35939,6 +36041,7 @@ UCVAnVi3mGtU96eQ39_aXibA	3DShort-ครีเอเตอร์ใหญ่-โ�
 UCVApawyf7xQDlHkHLlrPmzA	Tobby's Films
 UCVAsm7gJ0ZLwu-vnYKWUxww	Dadar Gulung Drama
 UCVAy-wb6OMSGy7V9FutxMEw	Real Cosmos
+UCVB3UQxijBRDx9_xMx176FA	Polystick
 UCVBF-4inudkJK2IhnLDB2Xw	CNF | Noticias Financieras
 UCVBF1WZJmCzBCtEf8rebPYQ	痞子自留地 x 用愛發電
 UCVBFbCqNm59stOlz0xbdhvQ	Lightknows
@@ -36489,6 +36592,7 @@ UCVjNrbe4q8YNMXZv53fJSkg	Single Dad Tales
 UCVjS1yiUX2PvahdUtwteqGg	siddhuMagicWorld
 UCVjSidL4JQkgkEuKC1LDbaQ	Faith & Finances
 UCVjWHc-NYxNXVNsd0rqNv2g	المشهد | AI Films
+UCVjhktOknkzkBq7WhLz3nPA	Royal Picks
 UCVjjh4JOd0Ti83zTooDABQQ	Stellar Frontier
 UCVjqTdB71bSEuJdn_caUQIg	Sea Green - AI Music Productions
 UCVjtuAG7suhoHgSCaHG4_Bg	NSP
@@ -36525,6 +36629,7 @@ UCVlKmwM1wZDbvoTaYHHW2IA	Construction Archive
 UCVlQ1UmcxAzOnyO3n8HIJSg	Matte71AI
 UCVlWBBL7nunbOuMUWJ4V-4A	V3t Explainer
 UCVlYPAlNRDai3TL3Y7uQw-Q	Veil Journey Sounds
+UCVl_kNHtHsV12R50-Ie0OpA	WWII Memorie
 UCVlac2qmGsnfg6IQafGTQoA	Avern
 UCVlcg4vf-f3X33gnGqY37tQ	Anon True Mystery
 UCVleVMhwFdtuWIgNCqgfb9g	Romance Stories
@@ -37043,6 +37148,7 @@ UCWBymKP14BtnmoM9OzLu_Jw	Catastrophes Reconstituées
 UCWByxl_TY4OJXJOyss9bKdA	Luxora Beats
 UCWC1Ju7j-b4gBeQgsGrZK3g	Quiet Monument
 UCWC54w8BdtgpBu31aXpPBiA	FOLK & COUNTRY CHANNEL
+UCWC67rkPvqENGE5XnkyhAEw	Biz With Ben
 UCWCBgzdv305ZcUlJgzjmivg	Lumeris AI
 UCWCICzxlm0I8Dt_L3gsnzXA	God's Word Today
 UCWCLU5d1Cjc_xnTr90Jc2DA	Measured Revenge
@@ -37256,6 +37362,7 @@ UCWOmQ-cBR7528kiLLZiKwBg	The Palace Serenade
 UCWOsPSXpzcjLXQwUvYY1YIw	Oddly AI
 UCWP-B_746__zsUa9WEcIiXg	Kombi Family Ghibli
 UCWP0VHkoduB1xOeWh9Vx6RA	Lara Paollini
+UCWP28kPDT-L8eFXjveK4Pxg	Mentalidad de Éxito
 UCWPF4FHucuyBICqk64hARcw	Phenomica
 UCWPFouekshv3hp5RSHAwW8g	Tales by Rossy
 UCWPGtc1onComaYPRt_Id_gw	stickman animation ai
@@ -38140,6 +38247,7 @@ UCXEqq2RzASGflw4t7ONmQjA	Family Ties Drama
 UCXExVaRLFKX4XmPYX_WFpLg	Fresh Fruits Ai
 UCXEzvnhyh2uvlIhsBFRKw7A	Readipedia
 UCXF49BbmsODhJ7aFE8paWEQ	Axiom Tale
+UCXF8aIhmiwEJRcLzQakc_3A	Cat Realm AI
 UCXFEEsIf8yNEqZynE2kV6kg	Money Pulse
 UCXFG8DR8zhcgpN5N0GTAJUw	NOIZE
 UCXFGdkBbGmqlI77lZjgiucg	Explainify why
@@ -38484,7 +38592,6 @@ UCXaGyM5UVLt8mxiNg2bt0uQ	Best-ShortDrama
 UCXaIEum1UX6fDSL-4lqcixg	Cleansify
 UCXaIP1bUTYSHV01JCY67B1A	Prehistoric Period
 UCXaImeqLS5CGlTcTWrqKp-g	Girr Girr 🎧
-UCXaJO0QKOGailCEApMTngbQ	upskill
 UCXaJT1hv9MS0ECEVzjwHFgg	HistoryStoriesDaily
 UCXaMDPjnr0-FcM55ZHTuBUQ	DesignwD
 UCXaNlEyEjtM3mLztWU_9s-A	Lynn Butzlaff
@@ -39478,6 +39585,7 @@ UCYUu1Z73GwOo79wPOYJ8i9A	Homorex
 UCYUuJV0b9nUfafVBfXmF-NA	VDO AI VIRAL (Gorra Ai)
 UCYV3S7iG2RTv4jk7kW4k2Vw	History Graphy
 UCYV5eLgiF8MTGWTo5okrTzA	Noobie Panda
+UCYVDvtvCzZKm9hcMHhVvsUQ	Forgotten War Memo
 UCYVHaB5giNhh4ngHDlyBl7w	Lucky Ducky Paradise
 UCYVKXoPvnotB0q7pPMrwh8Q	İsme Özel Şarkı
 UCYVMAe1l_fmBQMKi_Pg3mgQ	Westros Theorist
@@ -39500,6 +39608,7 @@ UCYWT6mn-W-MjskJdk0TzX6Q	👑 Legends of Africa
 UCYWVo1A9Au-utpozyoI9bNg	Fadly Noor
 UCYWXJAxr8wLZWn0Zvyz1HVw	𝑸𝒖𝒊𝒆𝒕 𝑫𝒆𝒔𝒊𝒓𝒆
 UCYWfNLxkyLh-OfgztmdlVqg	Ridam Labels
+UCYWqZp41tbwSPCe-CBBp_Vg	English with Ralph
 UCYWt2TT85ocaofiH0Sm10XA	Everyday City Pops Mix
 UCYX09yWxROOTowL_fgIGIuw	Baby Cat Adventure
 UCYX2n6g_ARZEaZXw9U7dZUw	Amish Home Tricks
@@ -39643,6 +39752,7 @@ UCYdvZkPRBm5ecy2TRNyaCgA	rCent Music
 UCYdwnF3RlHK1oTWlbZX2NOA	blackrose
 UCYdx_89ahQkgB6cmau8zkRg	Hype Mix
 UCYdyEPIne702J9Eg1zGudWg	Ivan's Journal
+UCYe-CV3q7rHeoC3JKO3JiLw	伝説の歌声でJ-POPカバー
 UCYe0Ft6Lp74gYZ9EYDoHyFg	GiggleToons
 UCYe2i3oF6DqY7zU_lkA4l4g	BD Animation
 UCYeE3WU6EIcBGsqxPz6xcxw	WWII Archives
@@ -39667,6 +39777,7 @@ UCYf9SibArtRoa_1I1YUEyvQ	Eden Romance Stories
 UCYfBvo9QqPe27pJ0RPmn74Q	Afroseouldrama
 UCYfEjGy8YYXo2MrOPil_lXg	Fire Recap
 UCYfRFf1_gjuvHJ4KdMDIbzQ	Veteran Paw Justice
+UCYfRiVnVGv6rnwdcRkoP1Fw	Lightright group
 UCYfT7cBwNVEkNPX6cRnfb5Q	Modern factory insight
 UCYfTixy76gWI__drZK1-1Og	HFY Dominion
 UCYfWXrO6ly6x0IC9lgOW8Fw	Ancient Mind
@@ -39872,7 +39983,6 @@ UCYrHTRvymer9eHTc498Vwow	Wise Quotes
 UCYrKLgcFFBXeKSy4Oy20p7A	Frontier Hearts
 UCYrQi-ZPVpejawn_3XBh8mw	SolaceASMR
 UCYraTVOxy9mUHHu0ApDPCyA	Dreamina FXai
-UCYrjdPc3UjMB_QcSn2_tDmg	abnerhulop
 UCYs0OJ5ucmD9z65eWEXAyvQ	The Mythic Lorebound
 UCYs5U3x3p6aWxHxuE9TUz6w	GOLLU PEHALWAN
 UCYs6kgXpCrWWfxXx0u7fn0A	folktales by kaliboy
@@ -40291,6 +40401,7 @@ UCZEGzTRRC4rFKK42CzDTeLw	animotionStudio99
 UCZEL1ogyiUZWoGAMjTm1Vng	Rob Morris
 UCZEM1TPQRYaGcO0SjtfdHcw	Earth Radar
 UCZEO87aLYVfwsLNm6cIJKYA	Odd History Bites
+UCZERpBw5pNeklHCxT1wX7Cw	Cine E Pals
 UCZESPZ66_4zmBhTcj9wwcKA	Devilyn’s Bard Tales
 UCZESk6wAprY-sIU_D_WO1rQ	LevelZero
 UCZEVSb5hKyhNKJaxK9RisJw	AI VIDEOS
@@ -40448,7 +40559,7 @@ UCZNHwNscd3gXApZo694zMFw	Smart AI 🐼
 UCZNQrEzD13WIGMxRItHB8zQ	Doorbell Drama
 UCZNRO0LiK7y_2cXn50hYkTA	Unspoken Wealth POV
 UCZNWq1HFFtmWi0zCMvPqBDQ	hfy aircraft extra
-UCZNeCKYd1hvpyrefFOIcF_g	Wayward Town
+UCZNeCKYd1hvpyrefFOIcF_g	땅따먹지도
 UCZNeHrYWigOsQUTTQoULm4Q	AI Prompt Hub
 UCZNepcA7yIFTDden1NzrFdQ	YumiPloo
 UCZNhzA1q_-poAQKacheLU7Q	JomalKanur
@@ -40613,6 +40724,7 @@ UCZXNUjZZJv8NH1_MIipPdLw	The Eccentrico
 UCZXOre-TTRMB-GTNve9nZ7g	The Phoenix Rises
 UCZXPSAPw-GZn9hTeasK3Upg	The Midnight Reader
 UCZXRVNLADUqVlpYVp_KDZZw	Ai Tales by Ramsi
+UCZXTgICJK6ym_Edcxz3Lw5A	Read & Learn English
 UCZXXneSBrqHtrJaOL94sztw	Shady Lines
 UCZX_ZjhNWmZqrcC9bxE0wkA	Actually Drawn
 UCZXftHu2PCa0z_AAl55_NqA	Storyboard - Yaniv Hecht
@@ -40690,6 +40802,7 @@ UCZb8koPlEM86goINZiLMiAA	Curious FM
 UCZbFNfE-8ut0zPDlx9sAXZQ	Arden
 UCZbMhdwGZGmo4HWyQaBl24w	ASMR glass Ai
 UCZbMpmJ1otk1B0oBgWdRVBw	ButacaSalvaje2
+UCZbOA024PeEZXdH3yM7RdyQ	Winter Snow Serenity
 UCZbOx6T8Pc3NkVjuMjPtluQ	Biblia Oculta
 UCZbQQqV7r0DLLRQ4AFH6AxA	Rachel Ailunova
 UCZbYCFGMOhDGALQO_B5MfOg	ToonCraze Cartoon
@@ -40806,6 +40919,7 @@ UCZheeUWgLRwSnFCaxjrXOgQ	Past Echoes
 UCZhsklvRejuNtv8Z1wwv4_g	Bass ASF
 UCZhwonkgBoFaqUxo45xLtZQ	Love Songs Melody
 UCZhxjuPzFOn2Sqi37yDvgSg	Animation5.0AI
+UCZhxqy5714t5XvELuoUbcnQ	Shelf Collective
 UCZi4mw_bdWbE-rFHJ3c0tCQ	Ai Islamic podcast baby 🤩
 UCZiA2Ohw4_oXE5UPCIjOxRQ	Fault Line Ledger
 UCZiAJmJ2_HiRbMEdbUKZhzA	Rise Of Conquerors
@@ -41097,6 +41211,7 @@ UCZzhuWQw9w8uNcqby6c0LaA	Sky Archives
 UCZziWGprurhXs3mn2yTt0Iw	Shadow Boy Films
 UCZzm8vol6tVdlUOGtNgnbBQ	Mind Explained
 UCZznG7DNWt_FlHt8QgI0pkw	Silent Rebuild Studio
+UCZzux34RSbAmrPH_4OUNuow	Build Zone Polski
 UC_-5MomVfHHFzKLKMwlRihw	NationInFocus
 UC_-8LRs9lbpTJraudoPU8vg	Fame Fantasia
 UC_-L2Eg1YWEwYzaVN2VHN9Q	The Doubt Collective
@@ -43097,6 +43212,7 @@ UCap9439Ls_qy582EH3eZJpw	Behind the process
 UCapD2mFeFF5JGBGDh5FFOFA	Her Revenge
 UCapHr67oJ4INaRn6fVA1Jzg	DIAMOND MEDIA
 UCapIqqkNOCSNIQCgIO13Xhg	The Elder Darkness
+UCapJXR0Qj9lcUt0cNMB9aBw	Geschmacklich
 UCapLt078PdXrd-VYIRCoDzA	AFRICAN FOLKTALES STUDIO
 UCapQdjTeKQeI-z5SB1OHW3A	JSP Aifilms Trailers Game Fake made created by AI
 UCapXfaWN3OJ9fOZW0BsCV7g	AI Vibe Studio
@@ -43195,6 +43311,7 @@ UCavShUmem9tecA1HfUZQNMw	Long Way To The Rock
 UCavYtJWZin83IBOREuHFK7g	Spotlight Stars
 UCavdddK0tdO8rFUq8EAIgbw	Riley
 UCavq8HFqgjXGHUVYeS9aJBQ	Midnight in New York
+UCavqwHBjCgJKIuF-B1a0qfw	dawei
 UCavrJTWMgN4k0N_TiYPq6iw	郭 涛
 UCavuj-7LmJXKvh2NTwe5kHA	Xanh
 UCavvxYsxPvfwClE1nvdpq9w	Small Order Sourcing
@@ -43632,6 +43749,7 @@ UCbIm4UywL4JgRmcKajYDsjw	Stellar Human Tales
 UCbImDQf6Y7GfIciR6JpMZ4Q	AI Time Travel
 UCbImJNWsxa4iH_8Bo-LjKuA	Sankalpa Breath
 UCbIoDUBhGSt9LcAXTsAuABQ	Boring History For Sleep24
+UCbIqTFj4lgehQZlXIr3kw2A	English with Hamza A
 UCbIrGD-j90KVBWGgyZXnuoA	Tiny Tale Studio
 UCbIrsFdHYOmHhZoV0FISxjA	Continuity
 UCbIsI4vZh9LWIWsRqpZoWUw	Reddit Stories Time
@@ -43971,6 +44089,7 @@ UCbbMpvr8I0wvhrKKkKUCTpQ	Bronzewake
 UCbbOHGtQWN5_3kGCL4AURNw	Illinois Uncovored
 UCbbPegFjs_Cx1L3oVmML58w	Tales Beneath Skin
 UCbbV3EYWSh-gBy-uk1h1tvw	Peregrine Falcons - Epic Music | Cinematic Songs
+UCbbZqsc-qswrffN3s2HaNGg	Red The Math
 UCbbeQCNpFiblWYm3tb4PNZA	Erased Century
 UCbbfK5UU1tkNBN4ksCPfxtQ	WhySparknz
 UCbbkMExt3650nOjuUnGgwpg	RMXYT
@@ -44059,6 +44178,7 @@ UCbfsrMGw9d-Ucbb5TdLZ5yA	Face Off Studios
 UCbfuVAnW24PR-Qsoz5gGdDg	the African story vaults tv
 UCbfzlspnwOAmzbfFwfTtPtw	AI animals
 UCbfzqi9pV2VHiR9cBgM13Tg	Deadstead Survival Tales
+UCbg2JqMNbWMKTqcB6ThPVIw	Blast Comedy
 UCbgC0F1BKUzaEwFdathQP3A	The Kernel Log
 UCbgDTQWjIFkSzI45S4KPOog	Mythical Arcana
 UCbgFlgtS3TvVBqHWsSonAKA	WaveWarp Studio
@@ -44115,6 +44235,7 @@ UCbirNGn5GNkcyeOhPLa7MFg	SecretVerse Studio
 UCbisXJkz-uK84M2_IrHzCEg	TinyTales TV animation
 UCbiuvmGX1kN87ArjImmIKGg	Echoes Trenches
 UCbivJgdwcGbh7Lv2bgB3-yw	Wonder Pot Tales
+UCbixNlBdI-w5qB6FoJJzjzQ	Galactic Mercy
 UCbiy0c12rWGCdjxHCOP6H9A	Jelly Elly ASMR
 UCbizUBjue3oqfg7jigJjEmg	Distant AI
 UCbj1CL3gz4tRE0YOZx34RHg	jemoederopdebeat
@@ -44127,6 +44248,7 @@ UCbjTZ9ckGaNr7eyPDv5w98A	ai video marvel hero
 UCbjYB36xd8WChBPMx1dIeMA	AI ka Dhamaal
 UCbje1QjzCMSPAJt9nCSnKqw	CupidJr
 UCbjesDjN2jlQl-nDtXHRpVA	Static Legends
+UCbjiSNkvgnEHYOAXvyLMCEQ	MagicStuff AI
 UCbjixZ2nupAWMdQ9iL1Y4rA	【AI Music】音楽チャンネル
 UCbjmr_XNZxKpBQtI4EKtNIg	Crimson Romance Stories
 UCbjnRVoWFkFbd14wNaV0C1w	Europe Meets America
@@ -44183,6 +44305,7 @@ UCbmtqqQNqxdQE_85YiQJJhw	Why You Actually Like
 UCbmv8lGn6okCsYr89eF229w	BlingTalk
 UCbn-mU0m4TY9Ilz6kWPPAxQ	Tamil Echo Songs
 UCbn11ntWlb8uSbbWFd76iRA	Movie universe
+UCbn8IiQ8O_WyLdU8Jvw46PQ	Pattes et Palettes
 UCbnA0660z2nceFUxkzv9NgA	Marvel Ai shorts
 UCbnAFiyRw4lXnGjaBA2bQQA	veg cartoons videos
 UCbnEjCrIUtwxfP69fO8Af_w	KlausHoff
@@ -44599,6 +44722,7 @@ UCcAJ6QGQmvOUgnzj6NErf_w	Lucas Cinematic Studio
 UCcAL87Npfuvn5wwqUnBCdZQ	Hidden Universe
 UCcALVTNhVQM-Uku2x1sJ0QQ	Ai Rage
 UCcANSXgtGmkYXrk1z-bevKw	Ai creative studio
+UCcAT85E_OlbCc4-n9tTN3WQ	Gaon Ki Zindagi ASMR
 UCcAXC3vaLeZIKrbGkkQlBiw	Mino Moon Tales 🌙🐱 Ye na
 UCcAuNxB2sx8Dsm0eQmrc4ew	Explain In Simple
 UCcAwUsZYe7l2EWPREZv6lAQ	Estate Sense
@@ -44645,6 +44769,7 @@ UCcDNaWzViNjw07Qvh8CrwAA	Hengam
 UCcDO0IaOfalnPSUt0TZ6lfg	Shopping Safari
 UCcDTwHyhWj5pC9X6AVES2vw	AI Fruit Drama
 UCcDVIUcbKiPbHGN7bFJ0sjw	podcast Shorts
+UCcD_mLjtAFR38ZPIKcW_V4Q	Say It
 UCcDcut_1_iqf98mkKVVj9UQ	Boring History Deep Sleep
 UCcDerLCH02jGigVyuQGasyw	Bistendo
 UCcDf0bw_kUiPMQzXS-G9BlA	mmelt
@@ -44845,6 +44970,7 @@ UCcPViWY4IJLAvNXkbT2aNag	Milko The Explainer
 UCcPeTyxu9CBDL3qd1JLGQuw	Shamya Mukundhan Stories
 UCcPepFEA-OVxEOEQBvpv3vg	Historian Sleepless
 UCcPhII_9wH8dGL-0DHopgJw	Audio Cheating Stories
+UCcPjwM_EgdC_Z5w18Rqp_Hw	Flavor Street
 UCcPlmi1-fgVrx4RYRXZl9sA	King Sultan Short Films
 UCcQ4VwZN2akuhvTPmjyWklg	Kairo
 UCcQ7_QP12bGxocryKq_NERg	Quick AI Cravings
@@ -45045,12 +45171,14 @@ UCcaRVsqlj643dMIse0-fiKA	Fight Cipher
 UCcaW7IYLe60WlNltrzIrP4w	AI video timelapse
 UCcaYM5T_RXaI6KyN0W-J6QQ	SAMUDRA
 UCcaak89inVAmPbwgrvaOSyQ	HistoryVerse
+UCcadw794vPjR3fK_gFcjC8Q	Drawn to the Unknown
 UCcagqgncJpqXUX45oDNlAXQ	Marik and Ramsey
 UCcakwOV6EbED8-YUTQ6Vggw	Amor Íntegro
 UCcaoFzndKMsEpxs0F9ppG6A	Village Anime ASMR | Desi Cooking
 UCcaoRkd-QGRnkw7tZPggPKw	ShopiGuide
 UCcardZz41hBzLeFL6z_VfTw	Akhirah Bound
 UCcarxcT2aDLzBpUZUTCfjKQ	TimeLoop with Ricky
+UCcauTNaPCMfow88rcQIM2GA	Afterglow Jazz
 UCcauZ_bf0EuQzr3crytxZXg	Chronicler of Possibilities
 UCcazWYuWMtQXEFZ_VF_Rm1g	Guerrero Inmortal NV
 UCcb0ynlP9KMxrvqFThwfftA	Grandpa Braeden
@@ -45341,6 +45469,7 @@ UCcsl0udjO6-x9-HAHVTQk3Q	Bardcore North
 UCcsn0-pvNHnphP3TQU8bq3w	Pulso Tech
 UCcspA3f0wfUIDlodPJuY5oA	The 1$ Miracle
 UCct06WT0JxWduiSIjvOWHxg	Warlegacy Channel
+UCct1-RmWP0trFRUDbPaqoSg	Dynamite House
 UCct28iYpQA1Z8Yz2UbJF2ig	Minute Stories
 UCctAxKvMlx-DktgG-pbDByg	Jesus Hope Stories
 UCctI__HbMeXP-8FataZRfFw	FinvestorData
@@ -45373,6 +45502,7 @@ UCcvCbYICJJzgHWiP4nh9CDg	Kashi ai videos
 UCcvIC7S5ozsEPrpwrxDi-7w	AfterWorld@Cinema
 UCcvMmCUR8-YkTetUe7Cdm4w	The SmartCar Method
 UCcvO5aSn0aeZ1JWkDpqE78w	eZxplained
+UCcvOkshN8ws6sJ5iOse_ySQ	Solara
 UCcvTw5_ywGVVgJ_r2IDaqjg	AI fails
 UCcvVvG8BkCm6PAANU5AaByQ	After the Amen
 UCcvautS6EDxDBULbgQjjgBg	Mega Engineering
@@ -45431,6 +45561,7 @@ UCcysCjtg6xibNXcoXLL3ZPA	Afro-Korean Chronicles
 UCcyuhKSSuZKYnAZXlQfl4iA	Neon Oath
 UCcyxeV1W1D7h1sl3nxO_fCg	African FolkTales By Blessinglee
 UCczGoZBjC0QNUwX-ZiA7T_w	花影漫剧FlowAnimation
+UCczNPM0SoEUB0CNT7sQhpqQ	CosmoSélection
 UCczPChvHbgFOQBQzSlBzSVA	Ghibli Inspired Stories
 UCczRRvDNlNrJikaT4pU-LxA	Vuzak
 UCczTwVgRQzaigayHngG5WKw	Tale Officer
@@ -45595,6 +45726,7 @@ UCd7NepNlze_ic0Lnz7Kfckg	Archive of Ruin
 UCd7RY5duFAhnc4TJcaSmoJA	Sunset African Stories
 UCd7VSfxoCp4sApKWR4Kw-Sg	Undiscovered
 UCd7Zs3N4H3XI-qsptJ0S_uQ	TenshiNoRock
+UCd7bYsPFq5Eps66DbD72bfw	English Mindset Academy
 UCd7f9_-0tdaKa1fyOdwz5NA	AI Cartoon 5.1
 UCd7ifShIMTrElEo4aOVi3Tg	ghibli world
 UCd7jqCLUSJ7zM5dMQXxItfw	vejitebal+ fruit
@@ -45737,6 +45869,7 @@ UCdFoErhBrTamrBmS9PvtLrA	creation bull
 UCdFtYoSYtnyzgoQnEq1RQCA	Epic African Folktales
 UCdFxMTfA05sAICKJ98M0tBQ	MR.Mukesh
 UCdG-5N3G_7SYK248hUz_Ahg	MielKi
+UCdG4YBzy8_F1Btu6CZRK2OQ	80's Melodies Christmas Hits
 UCdG6mePuIOOInrKThBMqX8A	gugukcute
 UCdG7DfyfKY7IuPQtBbuUKiw	Ai Fruit Stories
 UCdGCpLqPy7TkpOPVONIWQjQ	My Life Is a Movie
@@ -47066,6 +47199,7 @@ UCeQyp1cDNi0TFi8UrwzZrQA	terid
 UCeR-x7luV1ZQvjSl9nQEi-g	Sirimalla Suvarna
 UCeR07jjZXaclDTEbDhyaWYQ	AI Miniature Kitchen
 UCeR6utF_Ai2Zs-Y2raf_QOA	Alex AI: Build & Tour
+UCeR7Bie0iKwRZoIQX0htLGA	Cinemar Golpo
 UCeRCbIUkWH6OKi0JAJSWWFA	Tiny Bite Ai
 UCeRF0mChKYoGI2wPjppr_LA	Gadgets Informer
 UCeRIRaDvy-gan2qon59h99Q	Endgame Economics
@@ -47344,6 +47478,7 @@ UCeggw5Wy4nIxJlKqHtZ00yQ	VibeVerse
 UCegyAEuTkIjaexYDJUmRsfw	HOA Karen Stories
 UCeh4I_i4eWpvkYPEDOuaCIQ	Tech Sleuth Pro
 UCeh7E5qQWsEYNtG_CpqsVhg	Late Night Science
+UCeh7Eh8Pu1rMu-pcxiDoCIA	Namelessnovel11
 UCehAEmoLpO5vojgz65IXp8g	DoMixi Tales
 UCehDdrkQ_c6RkByxFH2hPKw	8Bit ENERGY RADIO
 UCehPDwndbyujW6M95EpsLrQ	LUMINAI
@@ -47574,6 +47709,7 @@ UCeuMQPOAPrOdi3444a8Quiw	Krista Ai
 UCeuYnvsrlXcn2PrqI07Aldw	Explain by Stick
 UCeuYrG3LO9h-goJtcTMmJKg	Jagadeesh.random
 UCeuZBW3YZuahNhzmd5HsGAg	De-mirax Folktales: Africa & Beyond
+UCeu_b0qJ3wKfmV8D2wCClaQ	Quova
 UCeuaJvL3E9g5-AvdMcZQWiw	Noal Exploration
 UCeudxIz9DgQ5vhoxQ4OSmSg	Minisaga
 UCeuhpujo4u2G2JiPbBUPDdw	Tigre Rugiente Drama
@@ -48083,7 +48219,7 @@ UCfLudeJX23D4VmOPFirTegQ	Theorix
 UCfM-Uzf1NkgyBWzt-dQD65A	Vortiq Vision
 UCfM0RwKxj7egEj3_vV1e7ng	OutwardAnimates
 UCfM0VkZc--FukcZcfopVi3Q	The Legend Forge Studios
-UCfM74QykAp73qCUgx2mHcGQ	心野短劇No1Drama
+UCfM74QykAp73qCUgx2mHcGQ	星野劇場No1Drama
 UCfM9zA339eYBJVTLr715yvg	Make Informed Choices
 UCfMMz0jomaiCDJdA9J93lQA	TenorshareOfficial
 UCfMNVB2_CISdVnD2VtCydEQ	Lofi Breeze
@@ -48135,6 +48271,7 @@ UCfP-VgBW464SH66RNYrz8jw	tidbits
 UCfP2DOGI95Y-4nxzchbqGZw	MILSIM CAIR
 UCfPByid93R59dhuAQzrrXkw	cyberGiraff
 UCfPC4hmqmY3Feg0tuSvKB-w	RenderFace
+UCfPF5iRUPExSHkCO9zayEfA	오늘을 말하다
 UCfPGcRb4MZW_S-8EzD2m3Tg	AI Cinematics 360
 UCfPHQxi9vs1z3xwdW5qSnbA	Sasha Sharypina
 UCfPI-3ctk0CLYxM87hBmT1g	Dr. Clown, PhD
@@ -48266,6 +48403,7 @@ UCfW5l0CZzMDHHqKCxjmgjfw	Noxium
 UCfW9iG8w6I9FWiLb9OfbOEw	Jim Rohn Motivation
 UCfWC8Hzen2MmWZXfJJ2k76A	JNews Stream
 UCfWCDHY6WBTFbouUSkPRHuQ	Midnight Allegiance Stories.
+UCfWDLwIBkxwA0RVUrIgbbHA	The Beige Years
 UCfWFVxD3CoVxMQAiZuehRuQ	The Printer Hub
 UCfWH8rLzuz39DzFFOM800IA	Over Simple
 UCfWI_ag4Edr9ImMta61xcww	Classic Car Insider
@@ -48456,6 +48594,7 @@ UCfgI7i45P3hdekrF8V7lzrQ	Astral Legacy Forge
 UCfgK-RFDWrkSWs37hpbmMdQ	Shield Cart
 UCfgKQ5xmir4usnHTUdR0u1w	GlobePulse
 UCfgMQe7yZPxy-yb0gJQW25g	Seeds of Hope
+UCfgPXhvPLvlWfv_vA0KyyHQ	Celtic Waves
 UCfgTa_KEkyGRtU2ulLka6HQ	The Forgotten Grimoire
 UCfgW70fGEKpusNv01qKmvzw	AniMora_4u
 UCfgYKoeEkVKRsWQxCJpJjyA	WAFUUU
@@ -48770,6 +48909,7 @@ UCfyFF6BB8CwrdClsTuhquow	Golden Cinema
 UCfyHm8d8NR-JLHlMQR5NS5A	Kahani Nagar
 UCfyMMNW6GETPb2zDS6a7zdA	Epic Screen Animations
 UCfyNJ8aN39lIpcot_07HLRw	AI
+UCfyOwoPAWpl_i9dJHcNzqRQ	mostafa most
 UCfyPngIM1ttHQzyGUwRDqEQ	Mark The Ai Chef
 UCfyVMBmXNdI-Xs7j51HcMTQ	Casual Car Dude
 UCfy_UG54qSUALAygoi36hwQ	Hidden Truth Explains
@@ -49501,6 +49641,7 @@ UCgeTLkJaiQ7s99U8apZhD3A	Adrian Wells
 UCgeX8YBlgZFGvsyyKkr518g	Discovery Bench
 UCgeacm-K-ucIAfY58KM9Img	Ai kids story and fun
 UCgec9YZUC2S0nkARsBVvYGg	FinanzRealist
+UCgeejQq2vlMeYlxEQwLsgag	Chat Tantrum
 UCgefchntZNgIGJbhS31uXqA	Skyler Moon 🌕
 UCgemVflCLjf0B7js1EPbytQ	Rich Factory Stories
 UCgeqHQcFSakM5FOtnoYMH5g	Latent Television
@@ -49671,6 +49812,7 @@ UCgnHzA6TbTfyvXNB3JXynnA	BIBLE STORIES AND MUSIC
 UCgnItXabNai6RboCh8ufiGA	ダリア
 UCgnMDZIsjX30o8fhoaG6VGQ	Nerdy Cat
 UCgnO4ebXo-enwPc3r_uxBCA	Slavic Cinematic
+UCgnORmgQrecRE4gmTolU5Sw	Mr. English Channel
 UCgnOVJLWJw6z8Pu5sTWdNBA	Cold Caper
 UCgnOambiaeJReWabgqet31A	True Earth Stories
 UCgnPdcgtSvpbL6p1R_siFbA	Dreamscape Id
@@ -49747,6 +49889,7 @@ UCgsKBE4hnGHI80AjPuvzO4Q	AI Ka Safar
 UCgsKUIjXpznX_wDMYFpoZOA	Ai cats animals
 UCgsRKLvbVxYsoKY3shRn9Kg	Apka Ai Animation
 UCgsSwf67EHpRKMLAq3Lc57A	Osobowości w szczegółach
+UCgs_qW9CYoql0pQwqvX_6Tg	Romantic Love Songs 80s
 UCgsf1qPv7n30QPnebw3NrcQ	Cowboy Rescue Tales
 UCgsfoTfHfrn3Vou22ZWlNkg	Savanna Beats
 UCgsgbY8DhBVLz45jihna3DQ	Automobile care
@@ -49967,6 +50110,7 @@ UCh4_D6771Y7PTlVrwtJSq3g	Faith That Saves
 UCh4bEehD0RxnNl536FdSM-g	Inside Armor
 UCh4hIxWrPIuUvr5IDqkAxUQ	AfroKorean Tales
 UCh4ldQhJDsjUuQtf_xsSOAw	Calm Forest Nights
+UCh4owf2yI8nO4CTpQNxhdog	Nevix
 UCh4p6YnWJ7ZvlGmh22yXdwg	Shonta Curll
 UCh4q33IOrlkhjHW6IT_2wPA	Megan Tv
 UCh4ql-k3b3JfQ_SQCBv6F7Q	Iron Peak Records
@@ -50033,6 +50177,7 @@ UCh8eTfFPjr7r30Ycm7YuglQ	MoneyMadeSimple
 UCh8ftG8clYbrwv5aORUZENA	Empire Beats
 UCh8gvNuJ2ZO8BQmQgTw3Klg	Serenity Universe
 UCh8oBIYRg-tJVLLPPee9Cjw	Alpha King Secrets
+UCh8pg6CXz9erbbAHwJ36Z7A	Digital by Sabir
 UCh8uQ3RVW4qjIXCp0dL1XCQ	Yellow Medusa
 UCh9-OIAaqJVVUmcrL2eL6cg	Cats Short Vids
 UCh9Ii_2LhHqU6lnB3ByAUew	Bezexa
@@ -50565,6 +50710,7 @@ UChZp_Ms7r-K8SpT6q3PZP8A	Avelisse Drama
 UChZqRYWVxXSbFb1PH5ZYHAQ	Kitty Dramas
 UChZw0oanIAMKzNDXKTxZreg	Age Of POV
 UCh_3Wax16XGNdAxgq_-J5ww	The Sketchbook Info
+UCh_A7zCKqipQ1ifaSKKWsPQ	Easy English Academy
 UCh_Ch0G_qla7MjxUz8RZcZg	Know Before You Buy
 UCh_DsEHXAKt2nBLLbql1gkg	ZenByBren
 UCh_O2BxCDWRPOZFf72Lub2Q	Little Cat Stories
@@ -50645,6 +50791,7 @@ UChdRi02blHXsJd5-rOPVV4Q	خطة نجاة
 UChdTfUylJFPO54NTKsVmhhA	FACTORY TITAN
 UChdTpPUHpojYV9bjjwMpzJg	GameTime USA
 UChdUiNfliV-OtzCT0p0QWpg	Gold Hunt Extra
+UChdcJ_r6rfr-vhUqO-O0SIw	Nitesh Sharma Vlog
 UChdcK9TLwuwddZJtWFPPUTw	GauravAi
 UChdcoNRHxOLpT1EwlBdL6RQ	Af creator 💫
 UChdeEWGf8mPUWEJIdNDSVDw	Mini chef🍜
@@ -50695,6 +50842,7 @@ UChglAf9OKybwn3zsPWohrUA	AHS
 UChgljP2DO9ccrjAYPDdu-Kg	AI CREATOR image&video
 UChgm9gMV_0wJpFZBGNMQa5g	Sienna Brooks
 UChgr998G3pNSOFitQuWiylQ	GADGETS DEALS EXPRESS
+UChgvO9N8aRqzz9AVlES-JQA	Primal Instinct
 UChh-8R5FEs30mlQn2ubJyQA	Heartfire Stories
 UChh41FNifqht95yEL1btPTQ	Frugal Evelyn
 UChh4bBekKRMxuLFQ-6ROc3A	Jack's Nightmares
@@ -50828,6 +50976,7 @@ UChny7Ew_NmNLDI4gVMb2OsQ	AI kids story
 UCho-OdT7D51bk3oEYYVetLQ	BuiltModeOn
 UCho3lIvMkGp96FrkB_6krFg	Gpt Show Ai
 UCho4C6UtZYPBV8xwj_J_giA	Mini kitchen Cartoon AI Studio
+UChoB2nkbfaGDiGw1pWIofMQ	Sztuczna TV
 UChoDk51Hy1-zWGJnecqy1Vg	Pavolira
 UChoE0_cPOz2MfEWvNOOloXw	Story Room 20
 UChoHnPrFWGsXiEVnNi14a8w	Galactic Oddity HFY
@@ -50989,6 +51138,7 @@ UChwEddiR7sM9zDU-kwi4Ghg	AI cats TV
 UChwF4mAQN_WkRsfzL1mhyNw	Medieval Times
 UChwGf-3LqRIyUMNJFMEDjXg	Foster Cinema
 UChwJ1c51-4T-QkEj5CGby9A	RandoRank
+UChwJVmMTiEnsbtky062aQSg	Stoic Power Hub
 UChwRmUTvyO8HRcus1nrMBDQ	Vintage Cinema Music
 UChwXiEXu7qHot1PzlezTGxg	Starbound Chronicles Extra
 UChwXsEFhVby2O7uTqLZvH4A	Raw History
@@ -51057,6 +51207,7 @@ UChzT-8BQ2ielt3GIPtj2PWA	Secretly Rich
 UChzTESkk_u5mDdUXTGFjSZw	The Pokemon Chronicles
 UChzW1HD4BJY9xvFXUvoY9dQ	Car Market Decoded
 UChz_b1IB-djAyIDrSb0Slqg	Drama Full
+UChzpo6jkHztC4Vzn-p75Z7w	Pick The Top
 UChzwRwEJpK6ajIMdEZiJE1w	Raio X Do Dinheiro
 UCi-9KwmXpfXzRCEcpIqXjFQ	Warm Doghouse Radio
 UCi-9aIpZCDJCgxR9cHVCcRg	Focus Flow - Work Music
@@ -51150,6 +51301,7 @@ UCi4OXUFbq5rDg7zeSlrYD6g	Anzero
 UCi4T--StniE4-ZI4w6LeMng	Curio Scope 143
 UCi4Ud8whyWz7r4t1bdbzPFg	IFOLOGICAL
 UCi4VGxtDf55kqqk2tCPZL8w	Magic Story Kids AI
+UCi4WTfnSBy53azJaQ_xsayw	Xarange
 UCi4jMvz4An71RzMIo9Of0Dg	Letopis
 UCi4kqs3iKSIv2h_8jL3s39w	AI Chiri
 UCi4msD4gdkLxuSWhxA6K1Kg	Vitanora Health
@@ -51162,10 +51314,12 @@ UCi52jXjgQlJr4loQ4AX_XDw	Paladin - Reconstructing History
 UCi5B_T4nHbnSkZadUe1Gu5w	Артем Хорчев
 UCi5Cp75SF1bHej9gbZyOcWg	AI Ramayan BTS Shoot
 UCi5CzXUdGODm7bBUIwbbeLg	Kyoto Cyber Techno
+UCi5GE4N1RqWFqDK5S4-mVug	BenchWard
 UCi5L6WGaJZsRXFTrgh_8osQ	Miso & Mom
 UCi5L_0tzIUrZy97qpwOXy9A	True124
 UCi5LhpZg32LiF62UPtnPp1w	Savanna Story Forge
 UCi5PwwrMllGPHG-2S9hSkuQ	Sight of Fortitude
+UCi5VIgo-ns5I4Kpq_Smi1fw	BountyTable
 UCi5ZnfM2F9K9lrmXKJqvjlg	AI Travel Tales
 UCi5ZpNRFB4F3WFYpS_zn1YQ	Babies Psychology
 UCi5_5vjUhbBOxnlGC7J0NXQ	Bright Soul Stories
@@ -51814,6 +51968,7 @@ UCifN5oSfMVQ5APoPzyQnzxg	One Rock Metal
 UCifRVDJvRAkoAGznuRRozhQ	HFY Prime
 UCifT1laS7voCUoebPHle4fQ	K-POP WITHOUT BORDERS1
 UCifWNRrXHbRYdgYYiqE9OyQ	[토이팩토리] ToyFactory(장난감TV)
+UCifXMN5rU_fDhrWr6tMdYww	CardboardBros
 UCifZCH7l6sPA2jxyG9T3zeQ	How iz Made
 UCifZgmXmXra_r34xcH0TZ1g	AI-Films and Series
 UCifiK9gGgZn5eOUmMiMum8Q	Jaxson Tech Vault
@@ -51876,6 +52031,7 @@ UCiiEaMjcbQti58jRi4qHdzQ	Another Lifetime
 UCiiJdbEU4jqBN2JhRwQnndA	pinguzitos
 UCiiOkBZWqNLzz8RxUQTOQMw	Reuel Technology
 UCiiPKJybEhwu6AwISkpMs6Q	VOIDBORN | Dark Fantasy AI Cinematics
+UCiiRxIuxm0L8w10uj2ez6EQ	Future Road | KA
 UCiiRzdyC41W2QL4Z8LlQXOA	Clique Beats
 UCiiSU33qO5jbTrDyRSSnSYQ	9ridich star
 UCiiVsJuEHIrVPMp6H5jblEA	Paris Eternal Love Songs
@@ -52009,6 +52165,7 @@ UCipZwsaw1vrG1a9SB-6xkqA	AfroTale Central
 UCipaSdOm74RPnqe_d4OzWEg	Prime Tech Reviews
 UCipahvF7dx0nhUWSKeMQ6wg	Alma Latina
 UCipctdfEhrNGgnDX4Ise5VQ	Unsolved Chronicles
+UCipe1Ylk29KD6yptULQy4qQ	RPG Soundtracks
 UCipjAmiwUTiPJXzlEYJd8VA	RumiHunterStorie
 UCipjLwnXhtcquH9JA1ltDhg	Ai bot
 UCipn4QMloKe_Uk6Bs9kkBgA	DreAIming
@@ -52132,6 +52289,7 @@ UCivp2v5spdM-rLgz4mzcOXg	Midnight African Tales
 UCivpCyGlNGzGKA2qjz1k5Uw	African Dream Stories
 UCivpxUJvi1MhAWMI-DGKgCg	SANATAN CINEMATICS
 UCivqhIZb7gQLiItq5C-plxA	Fix Clips
+UCivsA4UUryjedSuJhaLQMjg	Hair Tool Guide
 UCivto_q7orAQEP0q8hsHMYg	aisra
 UCivuaL4kndgS5uIU2R5yELA	AITechGuru
 UCivzCjJPrPCaLDrwxDgoCMA	Real Terms
@@ -52247,6 +52405,7 @@ UCj1KyZXHNCoMoG4O1P6YNhA	The Civic Halo
 UCj1NhSJRUMHPX0SE1S9iTSQ	Trailer HD movie
 UCj1WCuIbijD7B5nH3Zi24iQ	RKV FOUNDRY
 UCj1YbCMCUCpaBahX2gkEQIQ	HeartLoop
+UCj1iDk6EJyez61px6OpWpKg	Lazy Myth
 UCj1lxrCNVrNoGdMxn5Legsg	Endless History For Sleep
 UCj1mAb9NGenBc0zoDQeNEgA	Gracely Inspired
 UCj1mkPNwOs6qp9q6UdNnigg	Golden Voice films
@@ -52530,6 +52689,7 @@ UCjHveHZ9o1DXmpZ9M5yDTkA	EVERYTHING BEEMER
 UCjHzdGa-D5v0G0TeVnwwDFA	Archiwa Historii
 UCjI9-dCUoz8h5TOLhGzfaqA	Dê Âm Truyện
 UCjIB1ISgcAw8gqk1nF60NlQ	Mécanique Curiosity
+UCjICyLVOZe9pBCARxCdRe0Q	Frontline Files
 UCjIL2UG_4I_rYI1TzSOZFAA	African Anecdote By May
 UCjIXpWW4ft4al10RdtZNeiA	The Betrayed Queen
 UCjI_kfpEAtFCkUGRwkfM23A	EmotionLab
@@ -52706,7 +52866,6 @@ UCjTZP5mcMrKf-7PCmc4GVFQ	Switzerland Needs No Filter
 UCjTa4XsbOezmi8dN3pP8oiA	Ghibli Days
 UCjTawa8WwLfEC03HkzUzZAw	Ai life routine
 UCjTbugpHicMGuQL_TXkOF-Q	Luxury Secret
-UCjTcgv-Hhdb8Hpc7OwxxF_w	AI CHEF'S
 UCjTg8PoQSmDGJ4jToIoflLg	Street Blueprints
 UCjTi-Zvdz9zQJvtSvZhKeqg	Celeb Wood
 UCjTjBUugKTEavaWHl5LYMow	Anglo Origins
@@ -52836,6 +52995,7 @@ UCj_E-ZgGQSDam_kzgIrdc8A	Miss Ai chef . 1M views . 4 Hours ago
 UCj_Ip9oZv9Desot3X-sJb8w	Dark Blues Echoes
 UCj_KdmGLT5Yblbh9zgKkSLA	Deutschlandlogik
 UCj_OdRFsk8Cug2XitalUFVw	Red Wand
+UCj_VWoUOy1WJfsJ5WIXG1zg	OnFieldStories
 UCj_jX-Da684x-k8Q3km4wbA	AI SHORT STORY
 UCj_kPtykol6IeijzehdUoZQ	Unreal Hearts
 UCja-ts4c-zkfOJwxDS5OXdg	RR Masti junction tv
@@ -52973,6 +53133,7 @@ UCjhDbAq_YsaRen0n4wWvk-Q	African Tales Studio
 UCjhFuM0VmfUZx3m89h8SufQ	Mini Creation
 UCjhK-L3qoySQVvUgXlj9m6g	Cozy Ghibli Tales
 UCjhLA504wgSFxrgGxvQzF0Q	Vergessene Wege
+UCjhNhIMeIURFxkhkydMTQqg	AskGazza
 UCjhSr5GhEF-rK90V0pwUw0w	Creators story Rahul
 UCjhUKCgMrczT22SuCnV921Q	MeowKitten
 UCjhV_7FKyb1QzcU5nUgtghQ	AI Recast
@@ -53117,6 +53278,7 @@ UCjqguvT9QD3zdF9Sy2IfmVA	SoniqAura music
 UCjqiR_gszib9SvR4y-7otXA	JRCPixels
 UCjqjYnYUmKBlofp55plfoQg	AutoUnmasked
 UCjqk9PxKPtqTOEvSBKJjgXg	MOVE Ai
+UCjqkixgBLzLPVmWZyolg_-w	Evan Wilson
 UCjqldMgm46MOGoBv7p1rGww	Classic Roadhouse Blues
 UCjqoie-US9mfQC-t6FqerbQ	R's space
 UCjqsoFSdOetZQybBotlCrgA	Pickle Parade
@@ -53185,7 +53347,7 @@ UCjuqVorqM5XmYS_bpcdLW6A	CrystalCuts
 UCjurFNFneRXQsAIncHB_-uQ	Afro Korean Seoulmates
 UCjuuCN5ZSXkC5MWsEhFbmog	Global Stage Talent
 UCjv-BLZClIHTvhqTItmY6jA	XMStories
-UCjv6LDzGCskVxesQsjSQprA	The Economics Vault
+UCjv6LDzGCskVxesQsjSQprA	Sunit Investing
 UCjv8qGyC-l7Z4-CkDNoSSMg	Vikings of Christ
 UCjvBjJIyHqASawG_zmy6mKQ	ai-story with me
 UCjvEaemAM2KWj1JCBfWETIw	Old Pals
@@ -54005,6 +54167,7 @@ UCkfRQenX7sS8PfRFzWe7F2g	Forbidden Chronicles
 UCkf_XAUWvgIUyMT9kJYHVww	Schroeder&Lucy's Inspiration
 UCkfe3nZYtBTpblwqZ_TOUVQ	JellyBean World
 UCkfeufsCByTvBPoLxqNM3Ng	Jack Rourke
+UCkfgEJCt-qS_JBJ_lYW5o6Q	Speak English with Thomas & Grace
 UCkfjtA8elzCwwMoC4pOrZEw	Sendero Bíblico
 UCkflobsA48LTMvlNOczVzRQ	Ai Cooking
 UCkfmlFUC7xQwHF7q6xH5v8A	YumYum ASMR
@@ -54438,7 +54601,6 @@ UCl3HqrS_2sa-bjCgM6Ez-5g	Kozmicverse
 UCl3LXYhu-2kFDtmFMZ_0Kxw	Ciekawa historia
 UCl3NO6_8whRtMx-0FyvYotQ	ZIPPY TUNES
 UCl3S3zzPfZlmaU8sH8g1_pw	RedditTechDaily
-UCl3YHhTa5OkfgtH_efJnIYQ	CrazyClips@123
 UCl3YUiAcuivKxSZFAAp2Fug	ai orange cat
 UCl3_nICs0w7xfpPJcdv2tzw	Tiny Friends TV
 UCl3aOr2bhiwp8tKmFD3TJ_w	Quietly Sharp
@@ -54507,6 +54669,7 @@ UCl7n4L90n5kHh1D9ekFJp4w	MOTAKUKI
 UCl7o94EDGcApWD7gU8Lp4IQ	Patton's War Stories
 UCl7vmdKIoKXwpZ7ZFmbfP_w	Eva Healing
 UCl7w3WLybIfGFntI6ogaGkw	Divine Miracle Stories
+UCl7w4y7tgiTIw887pLRyODQ	Palmen Plantage
 UCl7wB1rnoNvgHKrS2-JSSgw	ª
 UCl8-0qbpSYlDjUAmUOglB7Q	Ruby Dawson
 UCl849hqpYzD_fzlXQDraAkQ	BTS fan page
@@ -54688,6 +54851,7 @@ UClIsItmKcLmiiE4qcZPu3qA	Judy's Line of Sight
 UClIzMftTbi63WjiwQqu68Tw	Moral. AI
 UClJ0Yw29HXhadRYvrj6dmwA	Méridianrelax
 UClJ1ZN5z5UghrDWUwjcCWqA	L_Money Stories
+UClJ4u7McwG8j_cyHsWQ88SQ	Digital Octane Studios
 UClJ6ojSikGrwEKIZSx2mpaw	The Wealth Blueprint
 UClJDjVMgA0bmknws36312_A	Celtic • 14,4M views • 2 hours ago
 UClJFG-IL-k5Mzpk_nmCXAKw	AI Travel Facts
@@ -55593,6 +55757,7 @@ UCmB3GUOOlU2Ab6K1J9_k2EQ	Humanity Timeline
 UCmBA_qTwZTRfW3UwdMP4B8g	TechSphere
 UCmBFnhsiaAs8Gp6IfXy8l_w	HIDDEN WEALTH
 UCmBINnMMEqUlsa8Jhtk9lnw	Dark Tales Told
+UCmBLQYVX3yVe1LQanqAN76g	The Stick Mind
 UCmBODToNVyC191QaJ5L3Ckw	FuturePulse
 UCmB_jwRsu5XLxmB_xBMimbg	Manhwa Studio
 UCmBfEtK4ZJ-8tsZAVQaqLBg	Global Stories
@@ -56187,6 +56352,7 @@ UCmi-kquJ21cWHG1grbdhHTw	Gourav s Animation
 UCmi4WA0zunPiTCT1WGcpZEw	Olyrune Radio
 UCmiGeGdZdedP603ha7HTyfw	Timeless Revenge Drama
 UCmiOq2pEMF-w1VTTWIup41w	Finnish AI
+UCmiTZNsZf3pEyyLzxp5ho3g	Findaroo
 UCmiasAd4QgEAiaFvwBIt0Qg	Fruit AI
 UCmidBMfuhGEB143gpq4Mk7g	MAHIRA SELMI
 UCmiri0-okLMw27otsby76qA	Bharatha Vaibhava
@@ -56366,6 +56532,7 @@ UCmrxel07pu6MPSsvveUTgmw	ANA Creations
 UCmryodXTr0ZuCiR0zB6IsPQ	DER FREMDE
 UCms1J6GViP09yszdn_HrkvQ	US Star News
 UCms2GIQK6LbzA57Ly2-JIHQ	CrackedFiles
+UCms8WWit35XgWx16CqEDnzA	Why Men Do That
 UCmsALOd4lyfxbtuoAskCmxQ	Voices of the Ages
 UCmsHLVBfenk-hWycKjfX6ew	Relax Live Screen
 UCmsIVAHzKbNiH5dBBty5LTw	Zodiac And Beyond
@@ -56433,6 +56600,7 @@ UCmuo2vDyzjnnLAqbkwIZPhw	Ai Life Style & Cycle
 UCmur_v9Ug8e7WAYlnLa61Vw	Tiny AI Kitchen
 UCmusb-1GTRAFLEzFQEJQwoA	Sophie’s magic tales
 UCmutclvZ2QeLuiS9jvOSa_g	한컷극장
+UCmuvAuLCkc_-tkk3O9JCjcA	US Explanatory
 UCmuvctzi-0mo1keVnRdbiqA	HystoryAlternativ
 UCmux35brwl6HIFFBuel7JLg	Yaoi Blossom Box
 UCmuy8fatQt90j7rVSmmfMwQ	Duke Mildred British History
@@ -56573,7 +56741,7 @@ UCn1iKXoE7deVrtp9z40jx7Q	AI Christian Bible Music
 UCn1icliVp7N5EcLosJ-zJXg	Aria
 UCn1oPPzPKAPHAptZpaG-F3w	Reborn Films
 UCn1smvNm1lN4TZcS3km8g9g	Efsane Kovboy Filmleri
-UCn1yHI5X_f-9QCa9tmEmwgQ	KahaniVibes
+UCn1yHI5X_f-9QCa9tmEmwgQ	ExamNiti
 UCn20C-ItZYze3tgrb_0Cb0A	Fruit Drama AI
 UCn2DMISEXTnJYRPR60awr8w	M4-v
 UCn2HdNwKCpmAZmAUcP_ZF3w	Tony_X Animation Studio
@@ -56654,6 +56822,7 @@ UCn6U5v-0cTnR4uV1F3b2Jxw	Star Shift
 UCn6Wj1PYEmcCa1WkZeU5mDw	sk asmr ai
 UCn6Wn3tMWHtrQmgyvSYwZhQ	SUSHI MUSIC | RELAX BGM RADIO 🎧 432hz
 UCn6_cu9jAWaUFVDgrPZPWHg	Machiavelli BEZ CENZURY
+UCn6a7_mxiwK43di1EJvJ_3A	Parker’s Pages
 UCn6aUvuQUwgQ5Y6U_IA6X_w	Hype or Real
 UCn6b3mza-OE2YIL0YhSMYpA	CHISYSTORIES
 UCn6hWF9JDmU5s5rx0IR1NdQ	velvetverse AI
@@ -56688,6 +56857,7 @@ UCn8iH-yQPRvVwJwnQ2Olm3w	All28things
 UCn8kmPIGuwqBXII-AbWcW5g	Emily Morton
 UCn8mLAqjFe7Z2JlDJmr97_Q	Betrayal Frequency
 UCn8mfHotLyjm7GwMIZRNsMg	ParaVision AI
+UCn8o0iF7mAINbts2UNIXMSA	DAR GOSSIPS (GOT)
 UCn8wO_QBBrKsfMDvss07LYQ	Never The Facts
 UCn8yvZUOOmb9LsnoCE8Q04Q	AI Doorbell
 UCn9-xiVi7SUFJofGcF-glmQ	Verified Reviews
@@ -57159,6 +57329,7 @@ UCnb52lbCQJMUKxz9dHkqO1g	Feedshift
 UCnb6LSm34dCMse_-Thl3q-Q	AuraVerse Studios
 UCnb7TYB9Cxpq2rTGutfzh2g	Curiosidad en Líneas
 UCnbDkG48CwDoDrpTIJGIrbQ	Raven of the North
+UCnbE-2BjsfZT1jQGE7oxXHg	English Achievers Hub
 UCnbFWrit-Y3uqY39SsrMqkA	PropenomAIx
 UCnbGbLznzELe1youbKg7l9g	Calm Wife Stories
 UCnbHhvMUYRjDdTAqSb8qU1A	POV The Wealth Effect
@@ -57250,7 +57421,6 @@ UCngMxwGL3vfg9lr-GbOOy0g	Praecz
 UCngNT8K2wBzn8rUAx_lzfOw	ifeoma African tales
 UCngNxHdhRXD2Gzvy0y0SB9w	Ai by tee
 UCngT4sl3qy3x7FOe6bRTRjA	Hollywood Inside
-UCngTLgOQZjmjPWFLsBP-tXA	Sky Dominance
 UCngUmIudpvbEL5BlCpThBYg	Paulina Roquett
 UCngaPCrZ_EGtntUpsqK0y0g	Umbramyth
 UCngfc02-NKaN83Uf0Yh9w1Q	Wanda Grandma Wisdom
@@ -57711,6 +57881,7 @@ UCo5AGNpkyXueEdZQv8QiUMA	Drama Donna
 UCo5IwtSTv87iEc0ih6qD3PQ	The Darkest Age
 UCo5O8k6mUrbPs2v_N8QZQ9A	Prime Time Satire Hub
 UCo5PBFAkGQ1bWVcRGaPnxoA	The VibeCoder
+UCo5Rcp9w7g2_hUuTCr58NXw	Railway Reasons
 UCo5TUk6dF54ueLOzC_ftBvA	燃界漫剧社
 UCo5Vovfr5H7u59QaQxkAAsg	Emily's TimeVault
 UCo5WGKR_KKNKiMhAxI90hBQ	Anime Cozy Studio
@@ -57819,7 +57990,7 @@ UCoC2ZO6Tkcbjbp3UtJDJnAw	Tales by Lustrous
 UCoC2fnz5gVDlSpn-N5DruCA	Tales By Nkiru
 UCoC4RoYY2JvSn2XeLVP83qw	Tales By moonlight
 UCoC6ktKaySG8PVNPoWKlGVA	SOUND WISDOM
-UCoC6poNDRgx3HB-_COttMeg	S0meSt0ries88
+UCoC6poNDRgx3HB-_COttMeg	Blairhayesfilms88
 UCoC7OfhjC6xfqlE4SS3pdfg	heartcorescifi
 UCoC85IK_GQPeua4bGmy5n8Q	DjFrostfur
 UCoCO-hbohWOhedb81USRfIw	DANMEI TALE'S
@@ -58025,6 +58196,7 @@ UCoNKJd3ptGE16JB2ctJ4rnA	African Heart stories
 UCoNWDGQLFqQ-3RQkv56hmow	Tenet Tales
 UCoNXc9MlgHJBwKcMyozLD_Q	Earnings Per Page
 UCoN_mqcJRuyOAd3RrYhzHqA	BEATS Entertainment
+UCoNei6HjfzWVrlpCufCFKbA	Mega Man Explains
 UCoNoHKT5xUG3LeyaqbHU0hQ	Healing Mafia Romance
 UCoNy05p-YQd5QlzN1G6knEA	Modern History Files
 UCoNz6kRoQpuj_-8PEwYJlgA	PARADISO
@@ -58456,6 +58628,7 @@ UComF3XPkNbu-rD7NCfF5BVw	NotACoincidence
 UComFzx5OSgHynAbtZJwmg6w	Eternal Diary
 UComIr09kh10Swg7bPJxGbrg	NexaLoot
 UComSREwVW-jBnfF_AHZGIVA	A tale of sound - Battle music ch -
+UComTH61gfFJ5xBVaexLYXhA	Maps Explored
 UComT_9IAypFjEWwyoj-177Q	catclips143
 UComWyrKqL-_Par8KFkStlBw	VcVault
 UComedYOG7ISJbuJNSa-msOA	HOA Justice
@@ -58579,6 +58752,7 @@ UCotsC9TBJsKVOMJ_-7j0EJw	OathRage HFY
 UCotwqicMplAs4Lb937f-yLQ	Peaceful Flow Relaxation
 UCouAH-97_JrWATLJbFIxdmg	Reddit Life
 UCouB43nEQw7YXRakevqe5lQ	Thunder Symphony
+UCouBh3sdQ65T2IWFxIFm_-A	Rapid Tech Review XS
 UCouFMRkK7JMv86iHNG1BJ9A	Manoranjan Tales
 UCouGd8gcGQYuGaXbSh_p2CA	Sombra y Luz – Psicología Jung
 UCouK5v8V5zT4VllG4ov3fXw	marvel In ai
@@ -58686,6 +58860,7 @@ UCp-y1zOSlPzFOMed36AKlgA	NightFlow Stories
 UCp02VJbMyMYR4Fe8EZDmtww	TALES BY KWAME
 UCp03umpDS2z7J51OP2FNFOw	Duke Midnight Tales
 UCp06pTtC1nMbJm3yJVhHB-g	Liebe der Mafia
+UCp06sbFoGAY0k6R9YeMRAzA	Italiano Vivo
 UCp0ADRuvzian0HvnaJlhIqw	AI CHEF
 UCp0JlbYHE7bOMumh8Q6-RjA	Sci-Fi Traveler
 UCp0ON5LdGEQO_SDseFmUVrA	Christian POV
@@ -58845,6 +59020,7 @@ UCp9df43SaKMv_fddV18TWNw	Alpha Throne Stories
 UCp9eTbnNSBFIFEdCSmPTrtw	The Escalist
 UCp9kV0Q7Lc8DZfWKH8ScJNw	Neural Storycraft
 UCp9klouRA8R-w3rudVzzWGw	Familial Secrets
+UCp9wmMXPQlavC8a4MYa7qDQ	Fluency English
 UCp9xD3_RZfrpLzR5GAH56bQ	Retro Vault
 UCpA33Wg1-qEJ3tgZOurnouw	Wild Space Saga
 UCpA5Gs2qzMb7tiza_-qFXGQ	seyi likestotalk
@@ -59799,6 +59975,7 @@ UCpyL1l0a41G9UPbgZZohp7w	Toonkaado AI
 UCpyW-AaaZvPVCJ7QuKQvKIA	The AI Travel
 UCpyXoM5RbCJ_iCKpALQx7Zw	望樓筆記
 UCpyaq45A1EnHnToV-rFm-FQ	Try Not To Laugh Too Hard
+UCpyg42w08YoZVJ0KkrZG6yg	Backfire Bureau
 UCpyipwdDjy5nvlQ8VfD6EyQ	Bladeworn Studios
 UCpynAg2rRLDKt3PGxsMzPNg	TwistRush
 UCpypPspo8Tjhm9hoW10lG6Q	khushi AI Short Films
@@ -59936,6 +60113,7 @@ UCq4uHVNFdbo02tm7Wm33aVg	Primal Signals
 UCq4yDFKxJ30ul3E9d9LFE_w	Flashpoint Watch
 UCq4ytwGob6VQ32vy0YaM_8w	Vega Sorcerer
 UCq54g1ucvW7UUq9WQ-rYpHg	Satnam Mahoor
+UCq59pMujeo_SN8PVWDK2Y4A	Revenge Hour
 UCq5AOQ5nMIc52sOUJbI85vA	Empire Family Tales
 UCq5GO1krYX4mbp4W43wOlww	digiteldhamaka
 UCq5GO43fuQDITgpcL6I9jAQ	Ahmet Ekici
@@ -59971,6 +60149,7 @@ UCq6lsgj6B6kh4CE_Eq9ltFw	Deep Violin Mood
 UCq6ppzcGS6iiBTOtYzIodeQ	BTS Army 💜
 UCq6wwJVML21_hnKiJ8mwO-w	Xelvion
 UCq74gvZCbE60VpGbltcXrNw	Digital AI World
+UCq7D8YK0kXNztVCn-P3GB4w	Zestellar
 UCq7EBuZuZbLvHn_hpOfvGmA	pragyan max edit
 UCq7HKfit14EvbXi9F8A-40g	뉴로팝
 UCq7I-xhk9hpg1EfB2gVereg	Ai cartoon channel
@@ -60460,7 +60639,6 @@ UCqZfEscapOc3KGiaWr9QuLw	Sacred Tamil Soul
 UCqZfbl9wOmlDoIt9Wu6-gaw	Stick by History
 UCqZgtiP_6cEWrN8I1EcP7HQ	archenflgo
 UCqZh1um-TqwIObjEVvmWRLw	Bl Stories Haven
-UCqZkVNpi9APr_5HFVz0JSeA	Leo Valenti
 UCqZlumPwDnY_A-gE7dPoovQ	SajjuYarnHub
 UCqZpuhhJC5G4kfvBG7MTAXg	Science Sun
 UCqZqu2A1_JbV5zQPT97FpEw	Mukesh meena
@@ -60663,6 +60841,7 @@ UCqj4VX1UfL-6ktZ_MZyPUIw	SynthCinemaX
 UCqjBTJxHXe60ManNl2c1UWw	Schwifty Moments
 UCqjH02eERT5gJpOCVYiLuog	WHAT'S HOT ON AMAZON
 UCqjN8thWYjlQj9otNTMwjwA	JP Stories
+UCqjO_euhFiX5G7cGVM9KaHA	Harmonie de Foi
 UCqjrx9JRk2Yc6pA4FwQDZOg	Dark Diary
 UCqjuZURMXpKpSqi_2KcDMOQ	Starlight Short Dramas
 UCqjvQCzTSLNd6Ry0d8GGqJQ	AI bible story tamil
@@ -60829,6 +61008,7 @@ UCqsoZIyToQrz31F_UhuORgw	Blues Lounge Music
 UCqsqXIW2lMxSztY32gXKCQg	Beyond The Unknown
 UCqstbZOuTEqcFAkoRvZ3k5g	Magic Epic Age
 UCqsuPmQOnpmELxBvUjyhFRA	MelodyBoxHub
+UCqt2R98f0Ah55OKU5bqe9Xg	Cricket Chaos USA
 UCqt7rYfGEEcyKdwtRhJrOkQ	Fruit
 UCqtChvwU-Y3XoVA2FzNhlPg	Tech Orbit M5
 UCqtEcvI1IsVkG7FpPTMwZzQ	Omni Cat Luna
@@ -61403,6 +61583,7 @@ UCrPQki4k47lKncWL1ph4jiQ	Kook Rhythm
 UCrPT6ga44BM45bHwKJegIvQ	Lancisius
 UCrP_UEdeHnnw_EtGS4K-u_g	Blissy Infinity Ai Films
 UCrPkfEUqc0T0OupMD1XgJBA	Animal Revive
+UCrPqtIW7FVrg0l6cL5hmakg	Jungle Glitch
 UCrPuSMhAHr8QLDoAy3TY9sg	Tropical Roots Radio
 UCrPv799MxZOblo9AR4FRmng	Noctis Ballroom
 UCrQ0FTA-12XcEcHgrMEiNkA	Sophia’s Soft Stories
@@ -61657,6 +61838,7 @@ UCrdEg6av5EymOssaUxNrRVw	AI Remastered
 UCrdO9xNE_cjknoGGbKP3LaA	Undertow Within
 UCrdRkuqODdEhzOO-69ZBwPg	HOA Karen Stories TV
 UCrdVsADhhwUwzxarJhODZAw	Celevora
+UCrdbKhi8hHlcY3vFao0C7lg	Ink & Bone
 UCrdmQeN-pjyBMXjUZx45bHg	Movie As A Service
 UCrdmV47INEzWmO0tKAIyEaQ	MFS BASS
 UCrdrhtLA-Bl0PxfuD7GuNSw	Swords and Shadows History
@@ -61929,6 +62111,7 @@ UCrsPc1Hy_CNGChw-7LOzs5A	Tiny Kitchen Lab
 UCrsQWo459QDptTsIqXuAVpQ	Heavenly Echoes
 UCrsRPKM9rUtTHVJ85VUjTPQ	NextLevel YT
 UCrsRmouyklG7qBly7WEMJKA	Qyverix Studio
+UCrsSZTJpdr-jBKbWyzqfK-w	Tiny Build Studio
 UCrsVOHX7_EPeqZQUV3tmAMA	AI Super Models
 UCrsYD9-G2Eb3w9qW3Gjov2w	Loose Lines
 UCrsZ3vDrH2aCyEAMuVIoRiQ	Living Miracles with Jesus & Bible
@@ -62108,6 +62291,7 @@ UCs2aNpQqTho4zm5XRggcPfg	Trendy Picks
 UCs2bYZ-0Jy8aMfhXXxnfXdw	Ghibli Video
 UCs2boPBZobJ4beHEpHxpCXA	GenealogyX
 UCs2c4nq4OQFc17J0JFeKzwQ	BotLaughs
+UCs2gCpnGk-X2SL5sf6c3WZA	문명의발견
 UCs2hgD1BLdfnuDAvhQmAUHQ	LATE NIGHT ARGUMENT
 UCs2i3NtRYRO6Zu2-gLm8hIA	Earth Unrevealed
 UCs2lYdd5DJXLwP994on0Tsg	Vicky.Zarams
@@ -62156,7 +62340,7 @@ UCs5GY6BnHyRQOPTup5VQ4NQ	Psalmora
 UCs5IsqmF0JvxhTiu32xQZbg	IAstuto
 UCs5KxEaGMukBppakyz8sxbg	Phoenix Music
 UCs5VE0vvWIbqezqux91atEA	Living Singularity
-UCs5_uLt-_BX5sw4Um6KyzxA	Once Everywhere
+UCs5_uLt-_BX5sw4Um6KyzxA	R.T.S
 UCs5_wHx1VHgQoWTZvS4gjPQ	Daily Ai
 UCs5a0bRI4Cb08CEz2ncMrQw	AutoReforge
 UCs5aNVEjn-MgfnIQeyV15sA	DreamPulse ASMR
@@ -62346,6 +62530,7 @@ UCsFs5NJRoldY355vXM5c4zQ	Snoopy Gentle Lofi
 UCsFv_yNmXljPcFwDj-rfl_A	NØRSEWAVE SAGA
 UCsFw10dGJI0e4qweogl0iLQ	Blunt Explainers
 UCsFxwG0Q4yeHvhPbwjrZWQA	The Last Restoration
+UCsFz3tKC6nFpVaOrxgII_ng	Joonas Benjamin
 UCsFz9I18GZZpcNRtT1AHp4g	Paws On Air
 UCsG-AEAQ6I1XXWWcFh4T6tw	Visionary AI
 UCsG7XrlkHMS01Qq9wrUycLg	no ai
@@ -62489,6 +62674,7 @@ UCsOPLLa4iSwE96JEGYppv_w	g7t2y5vl
 UCsOQjHoySLfiR1eoLVRY8_w	sport news
 UCsOZVRQRjywimM4blK5kJmw	Endeavour Sport
 UCsOa0de7RRL6CI9vCH1x40Q	YourWesterosGuy
+UCsOalOrFJU2NHNvZ5w0Ff4g	Divinus Veritas
 UCsOgk3k3l-w7gFFEsdsPBJA	MJ_Music_AI
 UCsOhvwBKWgmW0yhcFp09TAA	HomeTown Tavern
 UCsOi8eTkc9UMzgT-qA_E8iQ	Luna Romance Library
@@ -62596,6 +62782,7 @@ UCsUDcbDUghdpYUHQ2pn1o1w	The Hidden Code
 UCsUFaOMlzz8X9Fjy9VH_jDA	Bollywood AI Dance
 UCsUI_NvVV-NRS-ny7PW7c8g	Excited To Explore
 UCsUJNCen6wBr-fmHDna6mHQ	Fantasy Origins
+UCsUL30qqbXAb_39rTXzbgmg	Bazarino
 UCsUOLvN8gEDsjiu4XjfVoRw	AI world travel
 UCsUQoRtMxiOjpn2ONej3qPQ	Syrax
 UCsURnQzT-gZ9v6C7G1pHs8w	HFY Cinema
@@ -62682,6 +62869,7 @@ UCsZVS4UljqNH_qY3ADC1dBA	Bxsghifh
 UCsZa6qEd39OZ4E9xE4F3hUA	Aussie War Archives
 UCsZbqUEBGGJkxn_2otfKluw	Divine Wealth Vibes
 UCsZmPz7wiNdRDfg9ZV9EJtQ	Pawmedian
+UCsZneUYXYB8MyH-hFfIilkg	Sleep vs History
 UCsZo2NOZtMrlKM7LFaULxSA	Qis
 UCsZp_4inAOOeaPReKqpD8UA	Angelowi
 UCsZv9nfTxRoDif3eZa3uT5g	GOLDEN AFROBEAT AFFIRMATIONS
@@ -62827,7 +63015,6 @@ UCsgyrNUNTJRz1M2pVUbJDcg	WorthBuy USA
 UCsh-8ZRSB5vfTsIrpoOhClA	Aesthetic Lofi
 UCsh2WaDQ7Kxozi3aDGXw9jQ	Bruce Lee Chronicles
 UCsh2c7TxIXUZf6Vd5plt8Mg	Daily Stoicism
-UCsh3fywebEI0LYnFSzISM9w	The Success Sound
 UCsh5Y97e655yK56BBdpnWzA	Oma story
 UCshGo15y-C4UPcS7R0VDrhg	TrekGadgets
 UCshWBOW9q5RVKTvxBEIPjgg	Immersive Bible Stories
@@ -62871,6 +63058,7 @@ UCsja60vihGzeoG_7uMTxLkw	Masa Tech Team
 UCsjg-nMHxQVbeU-bKoMSO9Q	AI UNIVERSE STUDIO
 UCsjj5vjusm5beikfmGYp6PQ	VX Finance
 UCsjkLLQ4e1VQzP9zVZ4NjRw	sefatullah noor
+UCsjoawJ-jQxVwqUAT7d3LiA	Pursuit Signal
 UCsjoq7ZScvILgdZNfn-UY1w	StickWise
 UCsjwfSXFx0s782sVOYgRf7g	Classical Memoirs
 UCsjyN6NVkXTjrv0VTCoIUAQ	R. Maddow Brief
@@ -63607,7 +63795,7 @@ UCtOQgou86R5Jt7ccmJjy_Cg	Mongol Music Studio
 UCtOR772LRu3sM1Wv621GNkA	Shattered Mirror
 UCtORPxYSg2MS7hmm3Qr27_Q	Comicay
 UCtORur3ftVpcqiglSMf4zQw	Ai Cinematic DesiVerse
-UCtOSjMmIm3l3dDVvFXwGgCA	Endless Frontier Stories
+UCtOSjMmIm3l3dDVvFXwGgCA	Endless Frontier Tales
 UCtOYeFAIcM_TDllxyy-Y7aQ	Historias de Venganza Íntimas
 UCtOcPXRwjE1EJj1M8gqN2DA	靜心古箏
 UCtOeNXMbKXNi8Mv7E8n1Bcw	Senior Health Life
@@ -63928,7 +64116,7 @@ UCteCT5YBlVQ2Td4Z68DtkjQ	Inner Sense
 UCteDDyHRr6mfbWA6gMrhUww	Reverse World Ulti Duniya
 UCteDgGHmOb8JeU8vTBjkVrA	Purrfect Vibes Daily
 UCteEE2wb0dDpIhrvMTzyO-w	Farsi Jazz
-UCteIKVVpFBjUYxTMoKbK1Aw	Cedar Hollow Stories
+UCteIKVVpFBjUYxTMoKbK1Aw	Baby Overruled
 UCteKDBzuvBsP2CFNs82Y3Iw	CalmTune
 UCteY-dI1w8piwdM3EnmG_sQ	SV - Drama Stories
 UCtecZlAyTt4Wvz2t6anjynw	Realistic AI Boy
@@ -64248,6 +64436,7 @@ UCtyDsePmKv4jsmSgoGraVEw	Beyond Earth's Orbit
 UCtyE8gnVgXq_la3yZXbcQsw	Quranic science
 UCtyEhOTxGx45sljlfryc6jw	RepoChad
 UCtyIFoylPNcgMzUwIdR44Dw	Top 5 Zone
+UCtyQ2yO-hYbSlPt_2QcEyfQ	Velum Mysteries
 UCtyQY3105L8Ib2jWhRuMr7w	WildMind AI
 UCtyTNl1PRKi4IFkkreWvq8w	African Folktales TV by Prosper
 UCtyTvU1F-AemMQyx0Qzarew	Korean boy
@@ -64308,6 +64497,7 @@ UCu0vGi1cFUCzgl8VpKhWGSA	Elarisse Vonluna
 UCu0xTQAPH-BT7oPYD-qQzGA	Harry Hilarious
 UCu0xWXE7aXVI1ntpZ6EYyNw	History Sleep
 UCu0y5Hv9WPmOJV2r272OaTA	Aniknation
+UCu10qJeImFDwZf9cTBnP74A	Rebel Tales
 UCu11AWpOiVDax4P8sF_4Cnw	Boss of the Underworld
 UCu16fvMDeZTUs9M61RT1R1g	fate.mp3
 UCu1L5TLz7pUWgD4gIog6IEg	Jumbal Sirka
@@ -64632,6 +64822,7 @@ UCuINeK-QZs657YB6yxJyJNA	Auspice Maria
 UCuIWMRtbrbIrmCIvTB5m9nw	Female Psyche
 UCuIeM9EZsV2emDSmZsndhjQ	AI Trailors
 UCuIejBOk3mwPNvn19d4YNew	GTA 6 Reload
+UCuIj2hHJ9ZzjVpI5NJfLRgg	karanmeena91
 UCuIq5HMH6VUE1Igf-c1OjUQ	Where Did Sora Go?
 UCuIqQZeg0o8G-dAoXmodhVA	Ai-Videos for Kids
 UCuIq_J8An-ozxC_IYF8UpnA	The Frozen Record
@@ -65078,6 +65269,7 @@ UCugN_Aed8rLGJydq2NUkvcQ	Ikigai Ghibli Ghar
 UCugPV_929PR2TuMlZfITiAg	Golden Realms Universe
 UCugRQpaY-1nA-97XNKBQeSQ	Nafa Raven
 UCugTlLLSwSDZHGVgqB-Rhzw	CUTE PUPPY AI
+UCugU3kNwuj5ne3d-Gl6ihNA	Finn's Fragrance Style
 UCugbjHa955ZfLNf9GDS3LTA	HARD TECH
 UCugg551hiW5FluZNZWlRZYw	Sweet Theater
 UCugi_hzOFZMyyS49vjRFj6w	Ancient Aura
@@ -65203,6 +65395,7 @@ UCuph1R-HNbMehDxU9WjbiUA	Galaxy of Titans
 UCuphYRRj3ywflaqSXBHcPPQ	Soldier_History_War
 UCupnIEXt45MZbiDZqrGnqaQ	The Mod Garage
 UCupoM8JjNs1b1vkkLW_efCA	Viral Verse
+UCupqpsun3uiPvSoAI-jLj0Q	Fruitopia AI
 UCups2mSuVppgr6bfV2sc4LQ	history teller
 UCupwIHX7UhaQ-9lFWwYcF8w	Cute AI Stories
 UCuq-pCx6x3LrrzGzGM3NrBg	Baobab Fireside Stories
@@ -65252,6 +65445,7 @@ UCus9qpFJtXYjUlCSs_wrKJA	Peaceful Piano Tunes
 UCusCt8A9nH5W0z07a2xpHWQ	WildlyCurious
 UCusDMUytiyhpGi38NejbMxQ	FrameLab
 UCusDjwhrB22swGRlFQzyX3A	Twisted African Folktales
+UCusI3HAlJlKe9aCRiQOFV8A	Tales Unhinged
 UCusMXlTYfxxKgqds59UBfYw	Bioskop Nusantara
 UCusRW9ws6RwTQuemWVLoOlQ	Full Process Factory HD
 UCusSyr8FrJlulhH19C-2KdA	Space Banjo
@@ -65542,6 +65736,7 @@ UCv6keogKOCN9eAdE-zmbHtQ	Addicting Ads | Comedy & Commercials
 UCv6nxE32kEJsaGbPGhBBSOg	Tab Twists
 UCv6onzQruKJeJo-sVTbRIoA	Erased Evidence
 UCv6s-2_bFAtlHz71E9NT9DA	Kallistus
+UCv6ulYocaJjrFN8IUuq0XFg	Geo Scope
 UCv6w2IK1pGoH2D4Bup1gmlg	Dj Peão Beat
 UCv70aBgk6AmupISZVNoODaA	African AI Drama Stories
 UCv71ZT2t_m_pggGM_iHET7w	Bang Nor
@@ -65660,6 +65855,7 @@ UCvEuKa75D6BOZpPQmwUzRqw	Cute Pengu
 UCvEuMyOGno_B416PkmTZU1A	Zrrbaby07
 UCvEy3yXc5s1hSuHqaK6bhog	Exclusive Records
 UCvF336mG3rsOnOjQ8LcsVgA	Qleya
+UCvFAnBY7Bqt4_0CNaIbPPog	Enjoy English Talks:The Podcast
 UCvFI_JzZhjzrFFx8TTDWDRg	ai aenimet
 UCvFSQoE718nBDjQQ33E_X9g	Neon Astronaut | 80s Space Synthwave
 UCvF_8F6E8wFIg0vEft9fZNg	ThatSNotRealTV
@@ -65687,6 +65883,7 @@ UCvGkUKiPPM4xw72VrAOWsKQ	Doxa Rette
 UCvGn8h1ptj10LuUsHfdjg8Q	LeoFitness Global
 UCvGt8tTKNdiMFQV4hc67YAg	EL CAMINO | Sabiduría Oriental
 UCvGuL9Cv6xZDJvT2ZnKzGWw	Greenlight AI
+UCvH2G7U2-X2pqfvRC3KgF_A	Future Uncovered AU
 UCvH6m4gAlTdJ-vkeRO9St8w	Lucerna
 UCvH7KbDnGvEyluKpmALN2Gg	Jill E. McCormack
 UCvH9wTupSIW0uzRV2eYJu7A	Qurio
@@ -65925,6 +66122,7 @@ UCvUDditigK-FXY4SHXKPsLQ	Babe Wild Yt
 UCvUHjB17hHnU669Zx9pja0g	Squared Away
 UCvUNhyvYKxkwFPgneYh9OYA	Andy Sutton
 UCvUOQUb-T-8yDY55SR8eyFw	Paquito Plays
+UCvUQ7dLN69Qeu3g3GN11BdQ	DEAN FANS
 UCvUXXrcNl2xEFxxK-aGeJRg	Merab Motivational Stories
 UCvUY1J627t2UAQSOcBJ071w	Humanity Reigns
 UCvUYskNzqLCadieBnF1iHpg	UKFootyAnthems
@@ -66034,6 +66232,7 @@ UCv_UVD3jajZNvrlwcu8sDuA	NeoNostalgia AI
 UCv_YSJC468p36xmK1LVUKSA	Mr Bobe
 UCv__Pkah-wAwc-o587rJLdw	Little Bible Guy
 UCv_c6BUuAYm_lxyVCAWWxJg	Jocelyn AI Films
+UCv_hPBAzw3UhbKmjgoDjCUw	Flux Tech
 UCv_odcIn1gCMWMq88uPJPHg	BananaProAI
 UCv_pHU69qXciiJCSOtjEayA	Wild Hearts
 UCv_uPPT7u3Iahw50a7cVUOA	callmesoren-t8f
@@ -66283,6 +66482,7 @@ UCvo4SkLnD35z_F0a6hFbCtg	Mr. DoomStick
 UCvo9BPwIyc3D2jwRBh_5SSw	Tranquil Ember Jazz
 UCvoFUQFzI8Dy-Opzd1uc4-A	Malcadorius Rex
 UCvoIMCQXg47m9GtZTgv3zMA	HOA Stories Hub
+UCvoLQiySyAi2rDobJ-hWxXA	Move To Real
 UCvoWPHeOPO1kmDp9x1SZWFA	Love Stories Space
 UCvobV5saYn-Ia3Gr2j600Eg	Ai-navlok
 UCvoe4RCWDHYHS-nWm1F3b4w	Relaxing Historian Podcast
@@ -66314,6 +66514,7 @@ UCvpqy9yGpBUxzvTYZJiBrOA	Anna | Designer • Websites & AI
 UCvpxhsHvTV86daV7ZCVP99Q	Prompt Me Bro
 UCvq-Ok1WG7g5PmyDn357YGQ	African Spicy Tales
 UCvqCRmEB-s0BSloIQ0JZygw	Human Signals
+UCvqCXFaOumDRLZE1Yh_hbuw	CineWorld_SS
 UCvqFL4Qj-Vaeom9ORHuQTgQ	Susundan
 UCvqJNL5_thKaYroQOFEG6kg	ASB Sounds Studio
 UCvqMGwBojDifK4xjRbX3UZQ	The Loreforge
@@ -66340,6 +66541,7 @@ UCvrgPKqf0Gkz6lyEbmJn9Sw	Aurora Blaze
 UCvrh5Zj7G6PK77EVhs5-QiQ	Jug Of Junk
 UCvrjK0vYHo2ekP1cqPTKtaQ	Uncanny Harry Ai productions
 UCvrlIIUzaZIoTVk9Qzuy4CA	Prisma Letal
+UCvrpwVu5MajWIl6-L9rovAw	Autodraft AI
 UCvrrnBCF-7ikqrTz776gTpw	iStark
 UCvruGtEwnya0y_qFbMRAC8Q	NOETICA
 UCvrvW4WikfLeNEryGwfoShQ	Monetize with AI
@@ -66423,6 +66625,7 @@ UCvw4P5ZXqRF9MCHO2u2pdzw	Seal Haven Stories
 UCvw6nj43Y2GVufY-eEGDybA	Game Life Live
 UCvw7ouhkBH_iRi6j_n9yHXw	Ishvani srs ai story
 UCvw7p3l1M6QZa8fZqOTy5_w	CONTENT X
+UCvwDLBrtVYVI9JU6Uns8Ycg	Toon Origins
 UCvwDpPqaqwD5f9Q4EesXMGQ	Radio Free Ultramerica
 UCvwFpBWx4p288gEEvRSUgVg	Kfunnypost
 UCvwH0wD6Chr9TGlzTexSlfw	Taste of Nations
@@ -66679,6 +66882,7 @@ UCwAOwACFOvbUtaBUfJ5Aevw	WW2 Technical Files
 UCwASLxqwqd6eGEbcQJ-JeTQ	amigos house
 UCwAUFg9lYaXrqTUtBTrrrPg	Rewind Cities
 UCwAY5ZIdDQCspuTolLxBvgQ	Vio Life Story
+UCwAYdGjwpNq7x4lrdO4gZbw	terch
 UCwA_wSv1XrY4Vl46wSjgbGQ	V-Kee
 UCwAgD8mIIlmjWG1iq4UPJGw	The Hidden Leverage
 UCwAjHnfTCyPwyP4e547zxuw	FRAME X STUDIO
@@ -66874,7 +67078,7 @@ UCwMQqh6E_SFUaxOULiU2PaQ	The Rise of Jack
 UCwMZ1riORRD4WNkUC-prCOw	cute pet shorts
 UCwMdJ8-OWBK5AKvfIYdqtpQ	KTIUACNEBHSXVBAIFE
 UCwMgWavVdVs4Anxx8u_UKig	Foxy & Vixy Tales
-UCwMngt76ANVxk-0qeQMrseQ	Blob Tells
+UCwMngt76ANVxk-0qeQMrseQ	Made in Antiquity
 UCwMo1S84GLYa87NIHV-NwQA	Noctivelle Sleep Tales
 UCwMwjV5MZMe7EcAC9QscJ9g	Production Line
 UCwN0oqhaBx2evMbxgSp49uw	Nora Ellison
@@ -67030,6 +67234,7 @@ UCwVJJ-UxB5__B4ltFOKRPdg	Cinematic Wealth Stories
 UCwVNIRx27fuyZ0F3XBk5FJA	Ai story by kids
 UCwVOzUCufLmplhd4pWvGcyA	Old Flick
 UCwVRPJacX7cR5mMNZaW4e0w	Investment Assistant
+UCwVU2uZ6M2X8NnElzYpWBJw	Buy Genius
 UCwVWHYsRmz5HtrVOup6AO0Q	Sagas Explained
 UCwVcKaNncSiLAPQz93ZMO0g	Dissonaut
 UCwVcXcjppVcms0pkEdO7N_g	AfroK Romance Stories
@@ -67038,7 +67243,7 @@ UCwVi9eWZXzcMEcFisjMhHfA	Ai Media
 UCwViGtapPQCdK_qbzW-q-Jg	Real Black Voices
 UCwVia72FmHK1qrn3mB1xsmQ	夢ASMR - Dream ASMR
 UCwVieG0gEbWSBu6dL7yixlA	English with Goose
-UCwVjWGOy9Jxj-yD8omTo_2w	Az Animation Ai
+UCwVjWGOy9Jxj-yD8omTo_2w	AZMIRAX GAMING
 UCwVlTcq6Ne470kQCjhd-1rA	99% from scratch
 UCwVnHZaW_h1iQ7rYO13-5DA	Twisted Hearts Stories
 UCwVnddF8nAxaUmNnVP5Bh5w	AI Time Travel
@@ -67180,7 +67385,6 @@ UCwcOPFNOyS-qbuNSC7gGY2w	Velvet Haven Jazz
 UCwcQQhGmyKmfgFJsfHt9CNQ	Ai Cinematic Lover
 UCwcT054fLGVagr25QgcVx6g	Frontline Wildlife
 UCwccUNYmzztmrJ88-ue3z-g	IBRAHIM RAMDANI AI FILMS
-UCwcdfefzji1hR33SvYtSeiQ	The Last Laugh Motivation
 UCwcfTL96ghX_y3YkgNpsUmQ	Plaisirs en Parcelles
 UCwchsVaxcg9KkRPw-XTuVOA	Rumi Wonderverse
 UCwcmGVp0J2h8CGElEqfh0Vw	Narrative Finance
@@ -67292,7 +67496,7 @@ UCwi9ahcBvDdf-9KYx3m39Ow	GalacticPrime HFY
 UCwiIQvSzo9wk40QR7EqnEmg	FruitDramaAI
 UCwiJnrmef_asasFL2icJM3w	Heavenfall Archives
 UCwiPDWymgUqjZwl4nFwFzew	Heartland Cowboy Tales
-UCwiSKqvML3pJWHvWy5tLxMg	Sinetron Cinta
+UCwiSKqvML3pJWHvWy5tLxMg	कहानी साम्राज्य
 UCwiTqtrNeJOJVKyq_bVK1Xw	Melodic Moments
 UCwiTwU6lbwJU_a748EDLeSw	Wild Unknowns
 UCwiav0isVOYGhU88Dh5UYHQ	Reddit-Maya
@@ -67495,6 +67699,7 @@ UCwtfd933LVCLtNKUJJIf_bg	Robot Scissorhands
 UCwtgtjXNm6zBJxsebrwEiPw	Smart Vision
 UCwtsH6S_MaqyKqMxrW-nPdw	AI Islamic World
 UCwtxMEPU3f7oXbk7PCSqp5g	Stoic Xavier
+UCwu05s7fop4MJkR8UPZTGJg	The Age of Asking
 UCwu4lgZHs5MxKfMGr8lg9Og	Cute Cat Shorts
 UCwu53NZqkOvOBaFrWAu82Xg	The Aura Stories💫
 UCwu6KYXhBTcQgExYMSqHayA	VeraTales
@@ -67806,6 +68011,7 @@ UCx9lBtJC3LkRT6RseNc1Alw	POV Wealth Chronicles
 UCx9mH1rw-_X2Za2iH_A63QQ	Quick AI World
 UCx9mPsus2IJFaUwvi-xVBGQ	Law Caliber
 UCx9sEzM6RkVTeGEqk7ZhxAg	CuteVerse Studio
+UCx9wxsNGhuqmHaMrnTHK5-Q	Choice Center
 UCxA1oUoJOVrWZwlORfNdtLw	Arlo stories
 UCxA1vENIXTOM-T_eo6SKy9w	Sina Tales
 UCxA5t4APxusNgsoSsReVEhw	AwesomeFOSS
@@ -67872,7 +68078,7 @@ UCxDU4MCImBryyn6u_RqH1AQ	BinaryDecimal
 UCxDWBxis2QynK_dGXnpvRTw	Dr. Wells Healthy Aging
 UCxDcCb3NV0Dd_2I2gEpeBTw	Korean-Mafia world
 UCxDgDZTADoIDno8KD8kiGgQ	CEOzoned
-UCxDse_S5DZrjIN8yKCC53CQ	voidhypercore
+UCxDse_S5DZrjIN8yKCC53CQ	whatifwizzz
 UCxDx8sCdfHWnOa1E_iemtFw	Bunker Days
 UCxDz4enWrejX4utXpse43-g	Useepy
 UCxE0z1tFcTTCTXSPpjblvXg	Desert Heart
@@ -67941,6 +68147,7 @@ UCxHSr58SWzLDAF16hi9uvyw	BD TOON Ai
 UCxHWzAOclpdFX1Ydwp3BW8w	Roxy's Alpha Romance
 UCxHbM_WQu8WOngfTuKwzotA	coachpeligrosso
 UCxHci9KFiDVcnj3ojhftULQ	Groovy Mascots
+UCxHil5hPoL7JRLkKqg6UGJA	Thermal Archive
 UCxHlo7FetrBtoDgCuwAJ8eQ	Kids AI Animation
 UCxHnSdCDvM3PiWBI0PPGYCg	Past Historical Events
 UCxI0SeWQbYzOly4DIaELrXA	Nestora
@@ -68393,6 +68600,7 @@ UCxitiPw1CXfck_V1dVVXqNA	Capital Beat
 UCxiu2t2MKb_op0_0vCXzHAQ	AI LIFE
 UCxiv2z67f3fIG_kMtM8kUjA	Snoozy Space
 UCxj3JD_Q2JJ5va1CgYrhR9g	One More Scene
+UCxj74Hp9wCv4wUxOKIEAhZQ	English with Selena
 UCxjHUB6bD2ILHJuM_tsTwYA	American Retirement With Diane
 UCxjKROpx1ldDEoKcs4OqZmQ	RareFinds | Liam
 UCxjO4gOaHyNbtBdUl2Ahw5Q	Curiosities of Faith
@@ -68440,6 +68648,7 @@ UCxlWn7lykB0YZjcTOR8w4VA	Ironclad HFY
 UCxlekZw7flxFrf10pzxo2rw	Still Standing History
 UCxlkMZMWjE7et1PFtSyQHfg	Phonk Raven
 UCxlqKfeJUvjAeto63ImJm9A	Prompts Drop
+UCxlrLDLmabKEoFyerrEui7Q	IndieGamesDev
 UCxluWMgrZD-CuxIxaD4Z0fQ	Peace Animation
 UCxlxLwvNo4mMGCzPbo9MUMA	Humanoid Robot
 UCxlxjvN6EOzuv-kOnSBeZXw	Elena Reed
@@ -68530,6 +68739,7 @@ UCxqqCt_Hye1_ewJ2S3AEIMw	The Mode
 UCxquS8hfXBBH_H6mA0hE1jQ	Sleep HushTV
 UCxquXK086g0GDxzV7innFtA	CRAVE YOU
 UCxqwWgFV__ArC0malgOzMGA	Soulful Stories
+UCxr1wy2zzDdPsv00IEsJUBQ	Quiet Grove
 UCxr2HcCzIdwAtz-xWWkUWaA	The Vile Historian
 UCxrAQqr7tcGtwAjS-Q4yl3w	xymen03
 UCxrKVdFCcMTht4IpEBpLs8Q	HarmoB Records
@@ -68602,6 +68812,7 @@ UCxvWabMqFL0kQ27H3pGgz5w	Karma ai films
 UCxvataVxLMNXUExUEiNUxXw	逆袭纪元
 UCxveIOcelUP9GcLGNAP20eA	The Jeep Insider
 UCxveMQ4OFA_cEnQSPmPs6EA	WW2 Military Records
+UCxvkHFGCy46gPCFnQfg3Mew	Movie Marble
 UCxvpI1rpxDcmqh1AT5GLW4g	ROOTARA_AI
 UCxvsdrCEK7bo3uayEin_lwA	Wealth POV
 UCxvukEJLmy_QiJBI80lu0gg	Iron & Ashes
@@ -68627,7 +68838,6 @@ UCxx8ti5jXwXMGbRD5ka6eSQ	time travel AI Queens j
 UCxxCDgtYptsdxkZ6Q3sBr0A	Rohit VFX Edit 2.0
 UCxxCsvBMR11Sg4ipvphmlVA	Som e Memória
 UCxxEp4wE91BhaK5dU4up9YQ	Emmanuel's Tales
-UCxxSSgDDho3N-dLd72G5Uyw	American Shield
 UCxxYdILkq2zu4AnrZL_G7kw	Cat Story
 UCxx_MvYt4hH8UFAyXcgXc4g	Souza Classical Songs
 UCxxemq-DJBWlW7hG524ziFA	Kiran Meena
@@ -68937,6 +69147,7 @@ UCyD4lSdIYD7py247y-cLu9Q	Psychological Spectrum
 UCyDAzQB5XKDZ9buf4s5ol0Q	AlphaMax Drama
 UCyDDu0BteHNHwX_n03max1w	Ready64
 UCyDRHrPlNeWdV994E7JPrjg	Canadian Car Life
+UCyDXg4ZdnQmmnVO7imeV7xQ	The Call Came In
 UCyDYMoSywl_TddljBE89fNg	KV Mamatha Reddy
 UCyDZGwMipwd8N1N28HJpGrw	AI AltVerse
 UCyDfno7GAtvq1UxCixZ3KIw	AALU KI KAHANI
@@ -69284,6 +69495,7 @@ UCyYGQpQuwUSh32vie-4CLEw	Whispered Tales
 UCyYH7sWR4NzXDHJXCE3iMNg	Flop Guy
 UCyYKEJp_wGz2U8t_i_f_PoQ	The Alpha King’s Bride
 UCyYN0xYU1OsfvS8Q8CHkLtQ	CHILL CUCUMBER
+UCyYSqdNnXkAQ1qLaA6xUbmg	TrueReview Finds
 UCyYUvbvG90FnynYfuySmYoA	Relaxing Chillout
 UCyYfpOZl4w2c5IvKOGK-z9w	HOA Tea
 UCyYh0iNkFFu-Uwts-nQlrag	AI Creator 2.0
@@ -70270,7 +70482,7 @@ UCzSQEMWpZu_rMXlRSBi0yXg	BrainrotBasilico
 UCzSU2SYy2v0lx0NgADkcLtA	world coins history
 UCzSYp6rTTrVYK28E8sgdeHw	Hello Wyoming
 UCzSZWThw9BUNChKuk0tBl5w	Mr Werkzeuge
-UCzScjpMBuKDy9SgYf3Kt4xg	Ayush X Unscripted
+UCzScjpMBuKDy9SgYf3Kt4xg	Ayush Raj
 UCzSe0NKtdKplhSpJpHTbbAw	Bloodline Atlas
 UCzSenwcAsFtISqviImCi8xA	Vlogger Bandar
 UCzSjqmBz3DAnLTNwMMi4tGw	Watch AI Build This
@@ -70302,7 +70514,7 @@ UCzTyOZrNhFI3ocVnVCwiwaw	NextGen Process Vault
 UCzU1EYW8yepuASpQL-l23XA	Kids Story
 UCzUL2yNAfCyP3-_G6nMO-vQ	Jinikal Art
 UCzUNCiXIPaXrnplqoDiU8AQ	Buddy Panda
-UCzUUkiZvkiGJUrUurjWsffA	Ai Movie Marvel
+UCzUUkiZvkiGJUrUurjWsffA	The Imaginary Tales
 UCzUXPX49rDDDB4tJXjAfoLg	Kitty.AIverse
 UCzUd-QhIoYgrSjmq4yaHYeg	Ali Aboutine
 UCzUeHvh9SLpplIiql58NUyw	R.S.I.A.
@@ -70812,6 +71024,7 @@ UCzz1nIS1sOGjOeXpS08T0NA	SuperCatPops
 UCzzAucDQ0FaybD4NZ2EDKvg	AM VOICE
 UCzzFaW9NC6oOUBSR6HeFVeA	SayJoy Creations
 UCzzGbLg8Vy5JD_xjQO6OT4w	DEVJIT's ALBUMS
+UCzzSr1_nULgZ1Zi3Opw_flg	Bitsy
 UCzzXLGQiIAMPVVTC2GvB1IQ	Kindred Road Stories
 UCzzZDRrdoMHGxi2SkFA0w3A	Animated dramas by Suman Zafar
 UCzze4_juZYocu7T2qkevVKw	Cantus Servorum
