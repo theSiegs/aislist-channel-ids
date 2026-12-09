@@ -1,9 +1,9 @@
 ! AiSList warnlist by YouTube channel ID
-! Source: https://github.com/Override92/AiSList/blob/5ded23f5b6cfd6938f9f11bfd2a268a5d00790b5/AiSList/aislist_warnlist.txt
+! Source: https://github.com/Override92/AiSList/blob/2d4bfce5237ca1e2a03e91062261b757761a8277/AiSList/aislist_warnlist.txt
 ! License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), by the AiSList contributors;
 !   converted from handles to channel IDs by https://github.com/theSiegs/aislist-channel-ids
 ! Format: channel ID, a tab, the channel's name on YouTube as of the last check; lines starting with ! are comments
-! Names: 1300 channels
+! Names: 1325 channels
 UC-3EFheERl1W1z7IwmduzTg	shhupclips
 UC-4jBCkBdDLoxY_zrYkW9iQ	Fashion Model Look
 UC-8tvuLTOvHt0q3CGBNsIuQ	State Guy
@@ -16,7 +16,6 @@ UC-R-4s2c3odARrcQyLrx8hw	Scribe 40k
 UC-TCNuRc61HZTjYY81qRuew	Creating with Conor
 UC-TrU6gsTZnvAG5HFyJyihA	WEHRTECHNIK
 UC-V8rgibzFlmVDcTxh_zdLA	Ocleg
-UC-WO4MLkwH6qwQ_IUdiKGDA	HowToCado
 UC-ew9TfeD887qUSiWWAAj1w	ElevenLabs
 UC-kc7_m0l9Wkm_c3saiWpiQ	Inspector Ray
 UC-vc_MSPsz_0TfED7bDgKiA	survival recaps
@@ -66,6 +65,7 @@ UC1nYVdCZZr7XgeKlXEXAIww	Can It Code?
 UC1qwIUkiTytsFoOsnC5zyqg	Historia na wyciągnięcie ręki
 UC1rkYRR0LC-nZw-Lm0yKf2w	Only Memes
 UC1uqFs5GF7OpH0hT4Bg5-Bg	ClikPrint
+UC24DP5BTYt4c6x4Hr73C7hQ	Who Did This?
 UC24XSklp-8JIXT0cgYDsOMg	Sudo Bit Logic
 UC25U9CHCRrclDuTjHEZ2tbA	Stories That Inspire
 UC25jAu-PvMBZBmTWwSgw_GA	Visual Realities
@@ -151,6 +151,7 @@ UC62gxKJCYfrpeO-mCiaDjhw	ChrisRanks
 UC63uKCY_FDRtasSuacqbFiQ	Level up with Blessing
 UC67hqaSfmmVcBVuX8pJdO4Q	Sleuth Reacts
 UC6BqwJRjN-qmNMFJSM-A0Xw	Analysed Like Chess
+UC6Fx-6ZCkJteuShZZKPB8Tw	Cute Spidy
 UC6Hdb0rYhUk-11ZfgirRHoA	FLASHWATCH
 UC6Iaz96RkYE-MOjnq5NPgqw	FarFromAverage
 UC6Lsx3Tgjs4A54rQJE10PKg	Lumen Theory™
@@ -162,6 +163,7 @@ UC6STjH5s5tHzZ6tGB-UOv7A	Drama Punch
 UC6XI2824YNkDUqr0qX_5lzQ	Industries from the Past
 UC6ZMmMS-8IvXnaajPGorivQ	Inaczej
 UC6fQxKtgpUAPNQ_xC9ZvFwg	Sci Fi Ξscapes
+UC6jE4CxEKJNzc3cH6bv9ufQ	Court Report
 UC6pABWB5cm6efpzCKNlys7A	Brainosophy
 UC6raXBeP0c7hSUfDTEQ-xpQ	Meowtopia
 UC6sc9HlKGqgzHhXCAvqOY8g	Slimkuns
@@ -270,6 +272,7 @@ UCCZFE8t-7VXHUBwBY9R9fww	Invisible Gyan
 UCCZUPFZSsnBLzj-tkNsh3SQ	Dial-Up Days
 UCCcJ5EiByb_-nB64kz9eutQ	Vengai Puli
 UCCcpvmDx6x7xKDHkv9LqmiA	CourtHoop
+UCCezQHEpWPdwzLlEPfHdQIQ	Linoop Tek
 UCCfzBbBX2RHAijmntenyF1w	Little Haven ASMR
 UCCh31eOasG1TCyd0By5lWXw	Rexa Recap
 UCCmVjrjC8K6qFImPVj7O_Zw	Thao
@@ -279,6 +282,7 @@ UCD30zr4K0YkLhxEMh8bJw9A	NOVA COMEDY
 UCD3JiB3f3Ek1-dI6XYYoILg	Leyendas Del Ring
 UCDAsctlVfxUJZhn9JTZ2pkw	MLB最新ニュース
 UCDGY4dRlph2HUumkmmSBE5g	Jawerly 4chan Diaries
+UCDP2EX2D68oLOhFU3Iw7jHw	Golden Agent PP7
 UCDPnPGxw18XFq8uiJUYiO6w	Tartaria Vault
 UCDVcGfeBGFFAaEEnyDPY6jw	S Merwa Mirza Novels
 UCDWx71UtCBtMzn7DQSp8iQQ	CodeGuild
@@ -295,6 +299,7 @@ UCECQgXZXqYTNqelHQ82OaOg	WolfBot
 UCEFBDjkfEev1ftosLEdansQ	Canon Roeder - E-Commerce Growth Marketer
 UCEI3SaS8gocTQ5G9F528fIw	Jeremiah Assegai
 UCEK374Y8TMu2DjHk0Pu4yog	StickTory
+UCEPS4Oc-5EqlOp8IlfUhUZQ	STRABO
 UCEQg8_qfP0me3bMpJwMHN-g	Venus De Milo
 UCEUPx_RbHwadQ6AwDBiiAFg	There I Ruined It
 UCEUUO2RSnJK4vAqx9Y6SPOA	Try Invest
@@ -320,6 +325,7 @@ UCFGc9VT7KI95ekv2PGSvTXw	SwitchTop
 UCFPTSekVqaX2o3LirbSDP_Q	Vlade
 UCFVpDjjekujIInrM6fCf7sg	LegendaryLive
 UCF_ORAbT0XvvhEJ7hN62rKA	Speed Science
+UCFcSTqvB9_Vf_i1CZbzhM3A	IqrarFajrin TV
 UCFfx7c5MTNGVox-oywyPOaQ	BHAI INFORM
 UCFlnKDqG512KkbDvPa2ybRw	Fexl
 UCFofZZGQVGBXdPRwt_dnlYQ	AumSum's World
@@ -491,6 +497,7 @@ UCNNPKPyx3q1svZSEwIXhiBw	Dillon411
 UCNQCfh9jsvPo_n88QHapaEQ	OmegaClassicRecordsTV
 UCNWvvvV3381-xOcHYftBwBg	Dark Talon
 UCNXIouk3mE08uP-1hPc1u-g	ABR7EDITS
+UCNXda3O_xBv54ubJmhvcjaA	Hymn Heroes
 UCNYL6v5weylcPKGUSBgbTKA	NextGenGamers
 UCNYaxPiba3oxmeL_3jKxnYA	Insane Curiosity
 UCNYfQ4v2DCRUswGwwr8kzYA	Well, That Backfired
@@ -501,7 +508,9 @@ UCNtkMAk_Uhd2jJ9P8NWTL5w	DeCode
 UCNwlZI3R9hFBzbplqcvw5gw	BoxBeyond
 UCNyKuYc5iS_DAsViFRJHHPA	M.BilalApriansyah
 UCO1WGqiQlmm5cpRDLmNWL1A	Furry Fables
+UCO41LQMnEzCFUgGB_QLVPLQ	Valathor
 UCO6yWPMN9jrWHFeqw8ClYjQ	Omnius Trades
+UCO8NvIONTw-S-T5CFX3W2Lw	ArtiFish
 UCO9fJcmUP6CIoaTuVIVlgPw	60Sec History
 UCO9g5Ey1SEO3PnqDEFIOsIQ	African Tales Stories And Fables
 UCOGqdfDRmzeiKZ0iHX6P5TQ	Satisfy Central
@@ -514,10 +523,12 @@ UCOYCN9LR7PjmkhUW3INz5_w	Cosmic Desert Drift 77
 UCOZ8oIyslVfCgsLBuMuCt7A	Ruby Home
 UCO_O_nz8LBblf9Wr7Xk5UpQ	Unseen Story
 UCOeBTqPpREZel0i0IRxL5XQ	Wild Companions Survival
+UCOhKv0pFY4LwB8gCPc-SA8g	Moon and Back Tarot
 UCOj9WICwHqV_smQj-ucj1AA	Trend Central
 UCOjUdjki4E8ZqJ6DTuc-R5Q	Weird Movie Facts
 UCOpqEknD0VCvm4PM9FpTpuQ	Pobre Never Mais
 UCOpwnST30vJmriyEe1i1z-g	Feel Real Good
+UCOyzXvr9K0mTWMrLEoyTnEw	YAN Truth&Giggles
 UCP21VZJKo9UTsuTqziL8lOw	Silver Wolf Drama
 UCP2bXcVsCD-drxld-SUIa9g	Naveen Tips and Tricks
 UCP56ZVJ_SdbNGX_c6ZTDNIA	Balmy Cove
@@ -634,6 +645,7 @@ UCTyHNWc3zMuGq7URSN6h_Jg	MiniCrinch
 UCU5eNoL_oZHQqbrXwxUMh3A	PokerGoneWild
 UCUKi4zY5ETSqrKAjTBgjM-g	sWooZie
 UCUPANV3gP33JQA8FLIOk70w	CrazeeGames
+UCUQE7Q-u_MKssnuQMmC4HWA	香港時事新聞台
 UCU_0ofvjo8FrkP2f6NFF7XQ	WEWIN TV
 UCUaXS1ssRSVVFHMdyzWAsbg	The Storyteller's Psyche
 UCUfhQU18TDGaEs7AV5EPxHg	Detective Mystery
@@ -712,6 +724,7 @@ UCXUiP6el7fGGa_sl_ISaA9g	Local Optima
 UCXXoj2jey9OQFHyRGnzJDZA	Wallet Mechanics
 UCXYK2EM75ocb8eeum7nuhDg	One Small Choice
 UCXZpQgX1897wYDLtvzmgyIA	Facts Verse
+UCXZyCxUemhfz7LYC3ZHF0dA	raju official bd56
 UCX_q7ll-ZGPf0B-J7e1ZfEg	StadiumDB.com
 UCXeTFAmfzoG5YrsR3zYp3MQ	Economic Edge
 UCXhJdb0HS6oHMUB4zw3f0tg	We Got Entertainment
@@ -723,6 +736,7 @@ UCXz-2IV8M1tnfYnMa3pkJAg	cantimpaloo
 UCY-PrcA-mjq3OhgsAH9C52A	Dan Dingle
 UCY4v398gTpZteqZEi1hnrxQ	Comfy Cozy Cafe
 UCY63iHl4jNNqh5dUO_4H3oQ	VANGUARD Ambience Signal | Selcuk Celebi
+UCYEUeTgPLy8MtY8iXja3AFQ	ahdukejk
 UCYF1kiTFCcYPqGTqXKt3JJg	Papa Meat
 UCYGBeSayC2Q9QO1Qs5pRtBw	Finney
 UCYHG4AVpH-BI0vXYJrhwxpQ	crochetando com amor
@@ -732,6 +746,7 @@ UCYNLO5AVpbmDRW-CEMKTKBg	HighStreet
 UCYOHJIiZwmXWvuFr0zXVyMg	EarthMappedYT
 UCYTJczbO83dnCiLcxWgZ-ow	nothix
 UCYYSC-j_1lwljCxFAS5AKww	Lawful Force – COPSCAM
+UCYYxH2E7g3Me2LCySXKYpyg	Anne Art
 UCYZGEEUS-iobFat5WtJW7Mg	Krounder
 UCYlMGSxDy8fCQGXesK64aEg	Renegade Bit
 UCYnILFa_vBNa6zatDWBl8yQ	MetaRant
@@ -791,6 +806,7 @@ UCaOa4idaoNYqivayFosOuww	Vegas En Ruinas
 UCaTCh3hIUHcrkBrMQarBKmQ	In Plain Bite
 UCaZ2M9qZfE899-JDE_TCZxA	Seals are Good
 UCa_eXygTHMQpdz5PI0vzXrg	Pandit computer
+UCacl9aZWVS0kgvl-DrpnL7A	Scientist's AI
 UCaiGyoqAtAbnxljKIbSD7fA	Best Selling Mascot Costumes For Sale
 UCaitydoE0zTWkIftfFQDVrg	GeoAnimal
 UCanuLFQFuNBSYHqNvqHIpdA	Lost Build Archives
@@ -896,6 +912,7 @@ UCeitNjrmhdmrUSTbHniQQkQ	Criminals VS Cops TV
 UCelLTglLNzDnWvborIw_PIg	Chroniques du passé
 UCelfWQr9sXVMTvBzviPGlFw	AI LABS
 UCen0ko30XIeN5IARS3E_Znw	MAD LAB
+UCenn8GV85O8RaPT7THno57w	AMAZING PLAY ZONE
 UCeqbrlDltNUoo4Dmk2sd9jA	Topic Trending Daily
 UCetJS9C8OwWTVOLUEMDjZfg	SantaBall
 UCetlTBQaTUictu2spa_iVRA	Wojenny Warsztat
@@ -929,6 +946,7 @@ UCgJFQVCc44eJM96kFAWIrcQ	Wielki plan Polski
 UCgKehuPjghhQu-gq1EeM7IQ	EUREKA US
 UCgMT8CmtTMs5R2CKdCpgPUQ	Source Past
 UCgOdxeldBqWbmy3TWYHPEiw	Libercio Official
+UCgSuOp7yg020sIHlES2KMNw	Arrowsmith Hotz
 UCgV0XiAesMW_-P4nkvMdVSw	Factinate
 UCgZ7vi_salfbAQ5bV_2U61g	HexShow
 UCga21giCua6II2w2spgaJ5w	World of Animals
@@ -961,6 +979,7 @@ UChu1qbqj1O0PlUDW29qPSmQ	Hooded Teachings
 UChwOxGIDcMNTPEi2C36xHQA	Spring Rose Drama
 UChyWZOoi1YAz6RoLSdzdl8A	Solved
 UChz57LkpP7oNfNkuhJf-rjA	Trip Insight TV em Português
+UCi0NgTHaNSjxsVvL4cwTSdg	Half Blood Theorist
 UCi5V7KwOxS4MhvshtCKQvSQ	WW2 Naval History
 UCi95GQ-VvN8kL2qxJZj1exA	Lovy Romance Audio
 UCiBLsDyg23t_TFIhryAZAuw	LIFE TIME GAMING
@@ -1032,8 +1051,10 @@ UClw6IGoKjR3ekHB9cvUVB-Q	Anatomaison
 UCm17VXHNs8VhKOzVrnAmPCw	One Wild Story
 UCm1yxl_4qMbStLHpHQu6xWg	Unknown Frequencies
 UCm2I3m8Ijt-Byhbrlb1sPMQ	FunBotan
+UCm31-CCMicTBp0VEhoheBAA	the SUV geek
 UCm41tvNRpBwWcczY--Ht0Gw	떡밥연구소
 UCm4HZ65ZdyUOaBzWW-Lz-WA	Mega Constru
+UCm4NMZNhZwi8tc3886te4pA	Survival Gear
 UCm6UvEudtYRBE9Lz9UW2n6A	NextGen Safety
 UCm7HFWpichCrgXOU1l4t4iQ	SamuraiWorkTunes
 UCm7lHFkt2yB_WzL67aruVBQ	Hindustan Times
@@ -1090,10 +1111,12 @@ UCoH2qJSyODQpBKsK63Moc6Q	spiritual brother Sci-Fi
 UCoIANUjak3te54EmXQnmZ0Q	qbo
 UCoIXU9as5xeCFQRD5SuKPiQ	甜剧女工 Binge-watching
 UCoJtvr8M8ODRDO7hnGMWJZA	Otogi.
+UCoTDAh0EkxeH9bgLiJV63Rg	Ben Minecraft Animations
 UCoXJtQ89Or4IR8IlzPf6VqQ	YouTube: Boxing & MMA
 UCo_XbucNz1018ouzp5_3GXA	Movie Rockstar
 UCobgOt3poNKlml3Y5TnVU8Q	It's AumSum Time
 UCodoLIFc-DD8Bw0yLpqnKaw	Sachin Ai Lab
+UCoktTOyATvoOH1lWiEjt6rw	Drive & Ride
 UCooPcxe_w7G58s_uRyTLmwQ	Sleep Audiobooks
 UCop28N7_1bh8hDF_NWZavFw	Explained in 10 minutes
 UCor-wayZfjKcdxbXII_h05g	Historical Attractions
@@ -1108,6 +1131,7 @@ UCpRDzm5RzyizuFt_Qj4JuOQ	shadowtracks
 UCpW03DNoiLlt9eEhFlHqADw	DramaScope Studio
 UCpX7qamEPxpEp3SPamHirFA	PocketDrama
 UCp_2i1GzK99k5JsbuPPL8iA	Politics Clips
+UCpddDlRSrgVcvCrwAkasr9Q	eagle,s
 UCph6l5XoINOYLm9O1tsWZoA	TroubleChute Basics
 UCpiM1VjFQ5Ke7lW6LICmYzA	Moebius FM
 UCpiuZXH1owPBLSj2ZAipUpg	Amelia Pathway
@@ -1273,6 +1297,7 @@ UCyNGUfyQB1Er-fy_9zCrfgw	Bạn gái quốc dân
 UCyNfVP4kr0SHRg0ItzvNLiw	Infinity Mindset
 UCyQoeqE8DGTy4Bijx58vDbg	Engiskill
 UCyS5BIXNLGK9vLPtCe2TS1w	Sobo
+UCyWd5Z2HOty6KL1zzE4lcqg	Turan Research Center
 UCybdcnFjz9FCdZOIIvcBgTA	Presidents Play Horror Games
 UCyhabfslEClORFj_Qn1Rg_A	Naval Report
 UCyiUQhgQBn1XqgtUkW5XrFA	Cinema First
