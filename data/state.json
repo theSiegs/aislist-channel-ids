@@ -1,12 +1,12 @@
 {
   "counts": {
-    "blocklist": 88312,
+    "blocklist": 87352,
     "warnlist": 1546
   },
   "quota": {
-    "day": "2026-12-14",
-    "used": 486
+    "day": "2026-12-15",
+    "used": 390
   },
-  "rechecked": "2026-12-14",
-  "source_commit": "69cbc7cb52e64893f673a196da30a49db3678cbd"
+  "rechecked": "2026-12-15",
+  "source_commit": "f0ffef12b9345b1633627ca5b5b89ef31e9d4dbe"
 }
