@@ -1,5 +1,10 @@
 # AiSList by channel ID
 
+> **Archived.** AiSList now publishes its lists by channel ID itself. Use
+> [`aislist_blocklist_channelids.txt`](https://github.com/Override92/AiSList/blob/main/AiSList/aislist_blocklist_channelids.txt) and
+> [`aislist_warnlist_channelids.txt`](https://github.com/Override92/AiSList/blob/main/AiSList/aislist_warnlist_channelids.txt)
+> from [AiSList](https://github.com/Override92/AiSList) instead. This repo stops updating when it is archived.
+
 [AiSList](https://github.com/Override92/AiSList) is a community-maintained list of YouTube channels that mainly
 publish AI-generated content ("AI slop"). It lists channels by **@handle**. Many YouTube clients, such as the Android
 TV apps (SmartTube and its forks), only see a video's **channel ID** (`UC…`). They can't match the lists without an
