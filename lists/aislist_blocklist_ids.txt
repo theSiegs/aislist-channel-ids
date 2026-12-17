@@ -1,9 +1,9 @@
 ! AiSList blocklist by YouTube channel ID
-! Source: https://github.com/Override92/AiSList/blob/a29d9402b66b0d9d99d0eb2af323a34031be22f8/AiSList/aislist_blocklist.txt
+! Source: https://github.com/Override92/AiSList/blob/e00b82d7833e5ce932b0787889c4ffd7bbc20525/AiSList/aislist_blocklist.txt
 ! License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), by the AiSList contributors;
 !   converted from handles to channel IDs by https://github.com/theSiegs/aislist-channel-ids
 ! Format: one channel ID per line; lines starting with ! are comments
-! Channels: 86865 of 88731 entries (0 not looked up yet, 8 with no channel, 42 deleted)
+! Channels: 86866 of 88732 entries (0 not looked up yet, 8 with no channel, 42 deleted)
 UC---VSS6clgbT9mXRPqzzZA
 UC--0UqGwM7yRxGwoWVLIOwA
 UC--4XQRRSgqOI1e0Zmj94Rg
@@ -38247,6 +38247,7 @@ UCQxNf2X9QjjGXWvEZxwWiDw
 UCQxQoC1TpaBalZRpHk5XfoQ
 UCQxSZcfBjVqaf6m8GuFxlCg
 UCQxXuuUk8GUksE1Xatg2grw
+UCQxZKi5KM_sgO6Q41o-udcA
 UCQxZaXgr4Oz92-iNn7UGJIA
 UCQx_SKpEPhJoM1Kv8lTrNog
 UCQxj9wI9wQ-qB1dgFl5Gehg
