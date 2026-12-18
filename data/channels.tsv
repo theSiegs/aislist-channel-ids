@@ -87,7 +87,7 @@ handle	channel_id	status	current_handle	title
 @1950sdreamtime	UCnRZgX7Pl3-Z2hFU7EKOQpg	ok		1950s Dream Time
 @1950sdreamworld	UChcVihp_WYw7EAQf0pw0Y8w	ok		1950s Dream World
 @1950sHorizon	UCqutlJl4BS5FdO1qCNLTyfQ	ok		1950s Horizon
-@1950sSweetLife	UCbtdStOhRSW5sEZI-U0v0yA	ok		1950s Sweet Life
+@1950sSweetLife	UCbtdStOhRSW5sEZI-U0v0yA	ok	@decasinocheck	Casino Check DE
 @1960sGoldenStars	UCHfpfTyHMt814BEino7-5HQ	ok		1960s Golden Stars
 @1980s-Official	UCTr59O3V-l6uHyrN_ea4k6g	ok		1980s
 @1980s_playlist	UCEOtiYCyjQIERr5SxxOqA8g	ok		1980s_playlist
@@ -221,7 +221,7 @@ handle	channel_id	status	current_handle	title
 @3DAnimatesAi	UCo5WccPPI59l5xyVLPATiyw	ok		3D AniMates Ai
 @3DanimationAI-b9c	UChFyfSQPEAZuz2NSqOU23jw	ok		3D animation AI
 @3danimationshorts1214	UCgv5D0Zh9SlYU6k4yMdK5yA	ok		3D animation shorts
-@3DcartoonVideos-7319	UCZtVaKac6YqC8PD3CbtjX9g	ok		3D Cartoon Videos
+@3DcartoonVideos-7319	UCZtVaKac6YqC8PD3CbtjX9g	ok	@90s.का.बचपन	90s का बचपन
 @3DCOR	UCN5-6-yCZvgMV1KuZbKv02g	ok		3DCOR
 @3dcrash	UCGAiy7Po03FjOfwAI9ZvT2g	ok		3DCrash
 @3demotoonhub	UCtlI092bbM8CwqNwVcQ7zwQ	ok		Alshnikk FX
@@ -478,7 +478,7 @@ handle	channel_id	status	current_handle	title
 @AachaSanju	UC2dQrtZ8s6hj-o-tfDwprcg	ok		sanju 💐
 @Aadiai-l8u	UCuID_zaSaXbJLVQmmjj0vQQ	ok		Aadi ai
 @AadiAnanthAi_108	UCIJfVjsgmCitZFO3p6carsw	ok		AadiAnanthAi
-@AadiEatsAI	UClQWGkFhUkK6IyvUidOcy0g	ok		Aadi Eats AI
+@AadiEatsAI	UClQWGkFhUkK6IyvUidOcy0g	gone		Aadi Eats AI
 @AadilShaikh-Ai	UCbTJzkVPtugFJRluQrgLs3Q	ok		Ai PRO 867
 @AADIVASI12K	UCDJg3Cv3tofyQzVSfuMfoSg	ok		AADIVASI12K
 @AadiVibeYT	UChltjcUGV-I8-EhNp42RnLw	ok		AadiVibe
@@ -556,7 +556,7 @@ handle	channel_id	status	current_handle	title
 @AbbyssHistoria	UCiLLwOc4ZSvFFephfyoB-yw	ok		Abyss Historia
 @abc_explainer	UCJuCP8oBgs_IpX3COfSfTyA	ok		abc explainer
 @AbcAdventuress	UCKmPyn8VucGyh8Vgx2q83Yw	ok		ABC Adventures
-@AbcAsmr-e3y	UCPufAt1DNrJd9mp9RBd4N5A	ok		Omelette Ai Ka Funda 185M views • 2 months ago
+@AbcAsmr-e3y	UCPufAt1DNrJd9mp9RBd4N5A	gone		Omelette Ai Ka Funda 185M views • 2 months ago
 @ABCD-m5u7c	UC_g7OeLFNXI_yYVNdkspOtA	ok		Kids ABCD
 @abcnerhswe	UCtNIFk3ofabEvSAnV_jf5OA	ok		abcnerhswe
 @abcnimations	UCpU6OFNjHiOKt4aFcPMadhg	ok		A.B.C. Animation
@@ -632,7 +632,7 @@ handle	channel_id	status	current_handle	title
 @abirhsnt	UCaIDNoHE-Q8GTSSW1d6o_tw	ok		ABIR
 @AbisAfricanStories	UC-pIYS0GKUXdzF2TsC3Tihg	ok		Abi’s African Stories
 @abismocosmico-f1x	UCN_-zwADfz1N85es9GZVH-Q	ok		Abismo Cósmico
-@AbismoCósmico-f1x	UCN_-zwADfz1N85es9GZVH-Q	ok		Abismo Cósmico
+@AbismoCósmico-f1x	UCN_-zwADfz1N85es9GZVH-Q	ok	@abismocosmico-f1x	Abismo Cósmico
 @abivyakitadarshvanshi	UC-s6xH7esmgsels3CX3Wp1Q	ok		अभिव्यक्ति आदर्शवंशी
 @abiyyumalikmusic	UCfrCq4RtJW5XsQ5kDQZ8qYQ	ok		AM MUSIC
 @abkElevate	UCp23MlZmSG0aaPcMv-LYzQw	ok		ABK Elevate
@@ -899,7 +899,6 @@ handle	channel_id	status	current_handle	title
 @Aditi_Aadia	UC2d7RPRQ-qFejQxfGTZSIZQ	ok		Aditi Aadia
 @aditiskidszone	UC8EFvEchUzMojl1SK0fBccA	ok		Aditi's Kids Zone
 @adityacinemayt	UCxNafgCORQ4ASOW1OrPFH4Q	ok		Aditya Cinema YT
-@AdityaCreationMasti	UCysmmZM7kSm2_W7EqFKY-qg	ok		Aditya Creation Masti
 @adityaladi1	UC6FrYrxDDb2_sIbtwBAL0NQ	ok		Aditya ASMR
 @AdityaMathur18	UCO4_eHPrHcI1K5bDisB4BSw	ok		Aditya Mathur
 @AdityaSkills	UCS4Lup37zE7R4cKG9SDuWKQ	ok		Aditya Skills
@@ -1103,7 +1102,6 @@ handle	channel_id	status	current_handle	title
 @Aficanfolktaleschichi	UCyhh_P3GXLtpFq60F36jxpg	ok		Afican folktales chi chi
 @AFIFIAI	UCnaF_iGukC9QIWRRRy4imjA	ok		AFIFI Studio
 @afinfoonline	UCK_FpDoFXR_V3fvWTK1pxXQ	ok		afinfo
-@AfircanStoriesTv	UCFpRQCb5cQOu99qyGRlxKrw	ok	@amakaskitchenandlifestyle	AMAKA'S KITCHEN AND LIFESTYLE
 @afirmation_vibes	UCCKKkMCywK3sTlXti3AJrCQ	ok		afirmation_vibes
 @afkar_dz	UCUD5rA9lxwUFyCu35F5AWbQ	ok		أفكار وتدابير الجزائرية
 @AFKnow47-yt	UCyAUXDZs3q-hgt-uPH3wm7g	ok		AFKnow
@@ -1701,7 +1699,7 @@ handle	channel_id	status	current_handle	title
 @africantalesbyzimmkle	UCtRmBL43tuLZDMfsDgTC0yw	ok		TALESBYZIMMKLE
 @Africantalesbyzuhu	UCXrFRMkgyav0ztOJS8O0OHA	ok		African Tales By Zuhu
 @AFRICANTALESCENTER	UCM2jdxeBaUJeFFQndvcTfqw	ok		AFRICAN TALES CENTER
-@AfricanTalesChannel1	UCiZREaCylm_HmCB-5YPmDTg	ok		African Tales Channel
+@AfricanTalesChannel1	UCiZREaCylm_HmCB-5YPmDTg	ok	@teecinema1	Tee Cinema
 @africantaleschroniclesbydee	UCOoEsXmoFvBpJhuX_Of78wA	ok		African Tales Chronicles By Dee
 @AfricanTalesCinematic	UCDefAZw1vN3LIk2AF-eKGVw	ok	@flexxfilms-y4v	Flexx Films
 @AfricanTalesDaily1	UC2kdbLJO697l0AgfuWnWxgA	ok		African Tales Daily
@@ -1728,7 +1726,6 @@ handle	channel_id	status	current_handle	title
 @AfricanTalesTodayy	UCSiNLjY0MTq7WeC0bClN0zQ	ok		African Tales Today
 @AfricanTaleStudio-q1l	UCdu6G_XgbgNPt_LDtNIqJcw	ok		African Tale Studio
 @AfricanTaleStudios	UCfrpcGHFX_V1tjmYNHWspAQ	ok		African Tales Studios
-@AfricanTalesTV-d4f	UCoRyf-nDgXKs881CMJyE_vw	ok	@whisperofafricanheart	whisper of african heart
 @Africantalestv-d5j	UCXI3bjIm5oyKWIzsjG3a4dA	ok		African Tales 254
 @AfricanTalesUnfold	UCrnD0a-qLt1NdVtCbdWGFkg	ok		African Tales Unfold
 @africantaleswithadunni	UCvlAAe8b-u2VrqV0fOyzIpQ	ok		Fireside Stories with Adunni
@@ -2497,7 +2494,7 @@ handle	channel_id	status	current_handle	title
 @ahs-d7l	UChglAf9OKybwn3zsPWohrUA	ok		AHS
 @AhsanAli-e2z1t	UC5eEZJmzUS8HNN1T28bpHPA	ok		Alien Reddit Story
 @AhsanAli-u2u2f	UCWugsLRyFTjy-igRCnsvvdw	ok		HFY Galactic Stories
-@AhsanAliAIAcademy	UCcCNTlgu8uCnk34luuBAPIg	ok		@AhsanAliAIAcademy.7.3 M views.18 horse...
+@AhsanAliAIAcademy	UCcCNTlgu8uCnk34luuBAPIg	ok	@ahsanofficiallibrary	ahsaan official library
 @AhsanCHANDIO-j1n	UCJOy3NfhcLDZ6ZwF8S0TyLQ	ok		Ahsan CHANDIO
 @AhsanCinematicUniverseACU	UCHcrTnz2PbQGCrshmjJTk9A	ok		AHSAN CINEMATIC UNIVERSE
 @ahsanofficiallibrary	UCcCNTlgu8uCnk34luuBAPIg	ok		ahsaan official library
@@ -3253,7 +3250,7 @@ handle	channel_id	status	current_handle	title
 @AIafterhoursShorts	UCnpSswYH0h6pt54efPXkp2Q	ok		AI After Hours
 @AIAfterlife93	UChLgoTMxzhZyU9-2uOB0Iqw	ok		AI Afterlife
 @AIAfterMidnight	UCpeEquNEDA_rHWdDZ62y08w	ok		AI After Midnight
-@AIAfterparty25	UCVU8bjfqnbPPO8vg781nsyg	ok		AI AfterParty
+@AIAfterparty25	UCVU8bjfqnbPPO8vg781nsyg	ok	@brainglitchchallenge	Brain Glitch AI
 @aiagent45	UCwB-WBT3Ms83aW4-TUj7Leg	ok		Ai Agent
 @AiAgentGeorg	UCOMwd9euYhUgXRPvgx-i9TQ	ok		Ai Agent Georg
 @AIAgentsPods	UCohIxrtXHaIbgWvJW4lI26w	ok		AI Agents Podcast
@@ -3611,6 +3608,7 @@ handle	channel_id	status	current_handle	title
 @AIBibleSongsOfficial	UCxN-5loA0lbK6AmR7_9Sp7w	ok		AI Bible Songs
 @aibiblestore	UC62Q8iL4BhDZ5Jh7YDxNRVA	ok		Ai Bible Store
 @Aibiblestoreis	UCUcGeogmquqRAZBLSVRpfzA	ok		Ai Bible Stories
+@aibiblestores	UCUcGeogmquqRAZBLSVRpfzA	ok		Ai Bible Stores
 @AIBibleStories-i7y	UCutAHmUpW0ZvksW6BjFPcvg	ok		AI Bible Stories
 @AIbiblestories-t4s	UC-3wHwCWpMe50skbp3aXTrA	ok		bible stories AI
 @AiBibleStories-tv	UCA-Xy7c6_zUbs5UL47YHdxw	ok		Ai Bible Stories
@@ -4000,7 +3998,6 @@ handle	channel_id	status	current_handle	title
 @Aichefcreation.1	UCRKnDJndbZ0l28ZPnOedGcQ	ok		Ai chef creation
 @AIChefDiaries-n4f	UCyucMnfHntRvU01X0Ci-icg	ok		AI Chef Diaries
 @aichefeshwar	UCc8yRDVrYrVqp9fyp2fkocA	ok		Ai chef Eshwar
-@AIChefFavoriteFoods	UC53jNml4lXGAbEqoynPbzKQ	ok	@zyquoriastudio	Zyquoria
 @aicheffluffcookingofficial	UCUUVwdlrTE0xIKyzmJCXJcg	ok		Ai Chef Fluff
 @AIChefFR	UC1y29NoL6paL7XeAMI1NSVA	ok		AI Chef FR
 @AIchefhindi877	UCrY2932D6hJx1321BRHy87Q	ok		AI Chef Hindi
@@ -5488,7 +5485,7 @@ handle	channel_id	status	current_handle	title
 @Aimewmind00	UCpKzIeAMWBHg2ku-HWic76g	ok		Ai mewmind
 @AiMewStory	UC_vGpzWzvMGDgOe1UHYrvbw	ok		AiMew
 @AiMiao-m9e2y	UCn9CqC4jfxF81ktKghCA1mg	ok		AI Miao tach
-@AIMicroChef	UCMhDInN7733-63ioItm781Q	ok		AI Micro Chef
+@AIMicroChef	UCMhDInN7733-63ioItm781Q	gone		AI Micro Chef
 @AIMIKEJACKSON	UCsve7riB0aWxGjLl79qapNw	ok		Michael King Of Pop
 @AIMikeLabs	UC1ke7K9j1TtnjhlQpbv7Hpg	ok		AI Mike Labs
 @aimillionavatar	UC3Roau7n9jG_KF1AYz4sY1A	ok		AI Million Avatar
@@ -5820,7 +5817,6 @@ handle	channel_id	status	current_handle	title
 @AiPov-b8o	UCrUAAUAln3QsiRIIZ3_NowQ	ok		Ai Pov Videos
 @aipovideo-h2i	UChULjzHxjK6wvsNJcuyKBvA	ok		A7md Elbrns
 @AIPOVUniverse	UC0ejkcWVqftwiN3ZqHx-qKw	ok		AI POV Universe
-@AIPower_10	UChxmluub471T1QNCJen_Aiw	ok		AI Power
 @aipoweredmusic1	UCR-2S5B4jKNAF-UIitASVcA	ok		PoweredMusic
 @AIPratibhaStories	UCLxA-aFGvPg493gAivhjYMQ	ok		AI Pratibha Stories
 @AiPrayanam	UCLGmR0hS8u9lW8NsfD3k0Hw	ok		Ai Prayanam
@@ -6118,7 +6114,7 @@ handle	channel_id	status	current_handle	title
 @AISmartStudio	UClHSbV3TfZE1Yfe0roAyxeg	ok		AI • Smart Studio
 @AISMR-BY-ANUJ	UCZ04XrUfUh2pJABSICDD6lw	ok		AI-SMR BY ANUJ
 @aismr-nys	UCErcgb0NTRxuYnXmVLGsq-w	ok		FAISMR
-@AIsmr-y9s	UC1v4tewZ0ZovUOwQblD_26A	ok		AIsmr
+@AIsmr-y9s	UC1v4tewZ0ZovUOwQblD_26A	gone		AIsmr
 @AISMR.therapy1	UChF0b1_PSipglY4qwrI4vUw	ok		AISMR.therapy1
 @aismr_satvid	UCCVWpYECAFN4K3g6pdfBERA	ok		AiSMR Satisfying Videos
 @aismrcoree	UCBKsHRAvlBEtenJ8utZMtQw	ok		AI ASMR VIDEOS🤏🏻
@@ -6156,7 +6152,8 @@ handle	channel_id	status	current_handle	title
 @AIspacetimetraveller	UCgHippbZL3R3Xr4p_EdJrJQ	ok		AI SpaceTime Traveller
 @AiSpark-h2c	UCYQIgfA-EETwcSPvXlK7vLQ	ok		Urdu Ai Song Gul
 @AISPARK-q8k	UCnOL5ZWJGa0ABAhVzypJweA	ok		AI SPARK
-@AISparkMiniKitchen	UCr9V6BIcVPmS1uHCHQIj3Mg	ok		AI Spark Mini Kitchen
+@aisparkkitchen	UCr9V6BIcVPmS1uHCHQIj3Mg	ok		jahee's cookbook
+@AISparkMiniKitchen	UCr9V6BIcVPmS1uHCHQIj3Mg	ok	@aisparkkitchen	jahee's cookbook
 @aisparkytofficial	UCKtEfvgHqRglnelqrU-6Htw	ok		AI Spark Anime
 @AISpatialDesignPlayground	UCyOq25oBWin91gRdrJLD8DQ	ok		AI Spatial Design Playground
 @Aispecialfood	UCgRXjaxO7Ch3KWZf967HqyQ	ok		Ai special food
@@ -7200,8 +7197,8 @@ handle	channel_id	status	current_handle	title
 @AlaamAlnoblaa	UCX9DJ_UBZDvDmUejpoDICww	ok		اعلام النبلاء-Alaam Al Nobalaa
 @alabitv-u9b	UCUu5Ax9mXMY0yN1YDPyFAvQ	ok		ALABI Tv
 @AlakaztraWorld	UCVToQN30-Nmyt0qa9Soo0ow	ok		Alakaztra Fairy Folktales
+@alalaasaa	UCAOhtVY2Q4EwnQ0jVCF0x7w	ok		Alalaasaa Tube
 @ALALAGAFIAFIAPRODUCTION	UCq_Ez_uazjTNLryy8Zvd2HQ	ok		ALALAGA FIAFIA PRODUCTION (Samoan Gospel Music)
-@Alam_theAiChef	UCZw2YAMbto5KTWhs7-0GS8A	ok	@skshahbajalam786	Sk Shahbaj Alam
 @AlamgirKobir-t8o	UC8mlz6ShSOKVkeBEFrDzxnA	ok		Alamgir Kobir
 @Alamzabkhankhn	UCZ3kAxb1gSdzT-vRun8FyiQ	ok		Alamzab khan1122
 @Alan-pp5jo	UCBDSzINbQ4gAc0nQ3KQD5Cg	ok		MARVEL AI
@@ -7268,7 +7265,7 @@ handle	channel_id	status	current_handle	title
 @AlenaMercedes	UCN6Y0qJ7LBm8S7pCAGsqO3w	ok		Alena Mercedes
 @aleph22arte	UCGMv3wJIgg94YXnsuz_2rFg	ok		ALEPH22
 @AlertaChacal	UCKmG8K87ZfgToTfsq1RyHvg	ok		Alerta Chacal
-@AlertaPortugal-u5e	UCxBWzHl-Oa75hPLHzsN_sUg	ok		Alerta Portugal
+@AlertaPortugal-u5e	UCxBWzHl-Oa75hPLHzsN_sUg	ok		Portugal em Alerta
 @ALERTAROJAUSA	UCiWYNgbvdPoaVj32V61KUqw	ok		ALERTA ROJA USA
 @AlertPrivacy	UCgxZzy9sm1dv_aTyMaOT5bQ	ok		Privacyalert
 @alessa-official-music	UCRDxx65oWI__huRmRNFz2FQ	ok		Alessa
@@ -7855,7 +7852,7 @@ handle	channel_id	status	current_handle	title
 @AlphaWolfEmpire2	UCmX6i9VWr-iYB6Esj_2Zmdw	ok		Alpha Wolf Empire
 @AlphaxEnigma	UCNLyWkStS_Dk_uatoahXNtg	ok		Alpha x Enigma (Dark BL Stories)
 @AlphonsineSalomonsson	UCbW6rDqVSi_q8kVYRlP0vPw	ok		Voice of worship
-@AlpiFlix	UC8qZRYFreLHy2yOaEawq44Q	ok		AlpiFlix
+@AlpiFlix	UC8qZRYFreLHy2yOaEawq44Q	ok		Alpiflix
 @AlpineChristmasTrails	UCgF_giay8Jm47hcVTzjnfsA	ok		Alpine Christmas Trails
 @AlpineFireplace	UCEQVZOxGLUf_mLXheB_JdLA	ok		Alpine Fireplace
 @alporfirio8678	UCyRFOfqMRMD8hE3Kn0Ug6Mg	ok		Midnight Mafia Tales
@@ -8040,7 +8037,7 @@ handle	channel_id	status	current_handle	title
 @AmberHxllow	UChHsXCGI_zAU1D8QEOstk2Q	ok		Amber Hollow
 @AmberLoungeBGM	UCUFH1-EUb-O5MUgmz8OpwvQ	ok		Amber Lounge
 @AmberMusicStudio	UCih5M2XJKFgcTWJOzosAANw	ok		Amber Music Studio
-@amberoath394	UCtG6kwYorGWV_s4Xl1651uw	ok		Silverkind Cinema
+@amberoath394	UCtG6kwYorGWV_s4Xl1651uw	ok	@silverkindfilms	Silverkind Cinema
 @amberpinefolkytb	UCuWK2qBFz-isSR2tb9DuL5Q	ok		Amberpine Folk
 @AMBERSUNSETOFFICIAL	UCOvUH4YAxsyh527nA7wsQiw	ok		AMBER SUNSET
 @Ambertonee	UCeIigin3OVSAfcqgjLYSXcg	ok		Ambertone
@@ -8941,7 +8938,6 @@ handle	channel_id	status	current_handle	title
 @AnimalChefAI-l9y	UCdByZ-ics9e5V7pftYDVHPA	ok		Animal Chef AI
 @animalchefAi-y9v	UCj0v51Iv2w-D-6-vn_uxT9g	ok		animal chef Ai
 @AnimalCop-1	UCmyyr1i0quHTNFxXPvUDp-A	ok		AnimalCop
-@animalcutes-p9s	UCfKHrIVkfQFjJwR3pOvb8Iw	ok	@animalgameplayz	Animalgameplayz
 @animalcutiz	UCdVaZAPWdL8Wcbd7Fvqaagw	ok		Animal Cutiz
 @AnimalDeposit	UCPh6pWUrEUTMwGTFftpkBTA	ok		Animal Deposit
 @animaldiariescute	UCmQyIS1Nwy9ocMZNpOkFXAw	ok		Animal Diaries Cute
@@ -8979,7 +8975,7 @@ handle	channel_id	status	current_handle	title
 @animalsaddiction-i9s	UCEUVhrjh-p0kcgbn0x2AqOg	ok		Animals addicted 🇺🇲
 @ANIMALSAI-or7ic	UC9EIyCe8HXJsL9te5MMjDzQ	ok		CRAZY AI
 @animalsAIlifejourney	UCr2Mj9J5BFa9UfeaFWcZDkw	ok		@animals AI life journey
-@animalsaivideo-i9i	UCqZVvfaxDedBL0ZTyqkQhNw	ok		Animal ai video
+@animalsaivideo-i9i	UCqZVvfaxDedBL0ZTyqkQhNw	ok	@ascend365official	Ascend + 365 = Ascend 365
 @animalsandnature001	UC0QF9ticBo69kRhwoVIJwYg	ok		Animals & Nature 🌍
 @AnimalsCookingAI-j	UC1ny--4tesd9sJQBAAgPgMw	ok		Animals Cooking AI
 @AnimalsDailyRelaxTime	UCMnuk9mrfZnfLbQ0qSAoxjA	ok		Kitten AI Media
@@ -9515,7 +9511,7 @@ handle	channel_id	status	current_handle	title
 @Aoosikheai	UCsDZhsU-3_druUk9w_o9PrA	ok		Aoosikhe Ai
 @AORAfterDark	UC6eIrNLhsvXLGlP7HQ4krHg	ok		AORAfterDark
 @AORAnthems	UCXj_CeWf4DvL-bKJwfahhIA	ok		AOR Anthems
-@AORUMStudio	UCduEa0BTEVt0CiLuBkWM5TQ	ok		AØRUM Creative Studio
+@AORUMStudio	UCduEa0BTEVt0CiLuBkWM5TQ	ok		AØRUM Studio
 @AOSANAIMUSICLAB	UCZWjxuQTd8pbPG5_MukzQIA	ok		AOSAN AI MUSIC LAB
 @AoSomdoPassado	UCGCWfTWPdX9ljSFRIrEXgWg	ok		Ao Som do Passado
 @aot_no1	UCiM2UwSfOYgwGO2TBfG1Zjg	ok		DwarfBro矮人哥
@@ -9537,7 +9533,7 @@ handle	channel_id	status	current_handle	title
 @ApatheticfaxX	UCwJgGSpVoqPWs9_t1yelefA	ok		Apathetic faxX
 @ApatiteHorizon	UCQBMabUvzBeJA4u2fovtJSw	ok		Apatite Horizon
 @apcatmeow	UCKt2Xa3AwfVAyU7DXSwhZnA	ok		AP CAT MEOW
-@apcreator24	UCTNTYJxKKU_1ce6gaN_LFzg	ok		AP Creator
+@apcreator24	UCTNTYJxKKU_1ce6gaN_LFzg	ok	@ashokkumar24ak	ashok kumar
 @ApeExplainsToU	UC8cFZNQxKo1WFNBtj7Sz4nA	ok		Ape Explains To U
 @Apefully	UC6Rv21-QX2vfSFXSVeOhPEA	ok		Apefully
 @apefully-v8p	UCGJiMay7z7oYhD3pKwmXaEg	ok		ApeCurious
@@ -9613,7 +9609,7 @@ handle	channel_id	status	current_handle	title
 @apnabhaibandar	UCatjETaVOhiYhmkbm4bo2AQ	ok		Apna Bhai Bandar
 @ApnaBox-24	UC4YWuOWHV9TJsOOtBY3J6Fw	ok		Apna Box
 @apnatoonworld1	UCBaDeItZ9OEWDchmghiSP5Q	ok		Apna Toon World
-@apnidunia-4d	UC7VyydZBfVwGY50Rb3WqeQA	ok		Apni Dunia
+@apnidunia-4d	UC7VyydZBfVwGY50Rb3WqeQA	ok	@sachinuniverse-s	SACHIN UNIVERSE
 @ApniKahani20	UC7BFfSY351e3GtytHb5gV5Q	ok		Apni Kahani
 @apocalol_ai	UCWftfruL6h6ajzbI0Ocd8OQ	ok		APOCALOL
 @apocalypse-survivors	UCnYGvrx3qVzMOUbJ0QPqbUw	ok		Apocalypse Survivors
@@ -9931,7 +9927,7 @@ handle	channel_id	status	current_handle	title
 @ArmamentFiles	UCsD_yJZ6Xyyvvpka2QPF0cg	ok		Armament Files
 @ARMAN-30hl	UC8h6VgSvIC1Fy6ilzn0jdYQ	ok		A R M A N
 @Armancreate777	UC8wLlr7FQveqQu6Y66G8lnw	ok		Arman Khan
-@ArmandoMizell-f1l	UCv10n1s2PTfLcopBGatBQrw	ok		Armando Mizell
+@ArmandoMizell-f1l	UCv10n1s2PTfLcopBGatBQrw	ok	@privatefortunes	Private Fortunes
 @ArmchairAmbience	UCXPFzrgmPFxW4Qdz7FWXZpg	ok		Armchair Ambience
 @ArmedNations	UCtsJi9EoZDDFEV0PV1b55Fw	ok		Armed Nations
 @ArmeryProfessor	UCfRxMPp9sDpZ8fWtad_TTlg	ok		Armery Professor
@@ -10014,7 +10010,7 @@ handle	channel_id	status	current_handle	title
 @artemkhorchev	UCi5B_T4nHbnSkZadUe1Gu5w	ok		Артем Хорчев
 @artemysiaa	UCZnJZhtvIIk0YCVAQQKkKUA	ok		Artemysia AI
 @artesmusicasemagias	UCfvPFwd2UX5R35NVG5wNYQw	ok		Artes Musicas e Magias
-@artfic-117	UC-2l1ncgX-BUDmvWwbivN3Q	ok		ARTFIC.
+@artfic-117	UC-2l1ncgX-BUDmvWwbivN3Q	ok	@casiposibleoficial	Casi Posible
 @artframescreens	UCci3amw4QLf-AUZuQwP3aQQ	ok		ArtFrame Screens
 @ArthaXSchool	UCSUZ6FUTX8zDc1Kkk2nsu2A	ok		ArthaX School
 @arther1994a	UCHo9pHCKvebfbw6W3p8aEXg	ok		OscarAi
@@ -10322,8 +10318,8 @@ handle	channel_id	status	current_handle	title
 @AskJoanWhitaker	UCbe_Bn8YEluKG4b6JF983Ag	ok		Joan Whitaker
 @ASKLinux	UC5t8FQP095pyHP-UkYgRX4A	ok		ASK Linux
 @AskMechael	UC2IH5BQ6bo8PlTcHulfRbyg	ok		Ask Mechael
-@askmrsterling	UCrlTwxl1c6WHrh8YS9FYVJA	gone		Ask Mr Sterling
-@askmrsterlingarchive	UCrlTwxl1c6WHrh8YS9FYVJA	gone		QUIZ DOJO
+@askmrsterling	UCrlTwxl1c6WHrh8YS9FYVJA	ok	@askmrsterlingarchive	QUIZ DOJO
+@askmrsterlingarchive	UCrlTwxl1c6WHrh8YS9FYVJA	ok		QUIZ DOJO
 @Askmrwell	UCZb-8K0muOUR6ajFXwNC9Ow	ok		Mr. Well
 @asknigel	UCGxfwkwyrpiMOnQhM8MxqwA	ok		Ask Nigel
 @AskOddQuestions	UCr6OtNFpGTcBVJRECEaR4PA	ok		Odd Questions
@@ -10753,7 +10749,7 @@ handle	channel_id	status	current_handle	title
 @ATVstudio-v8p	UCrHTPC1aZ_5MNMcxZqyISqg	ok		ATVstudio
 @AtypicalCozyTownOfficial	UCfpwmNkTBzxek2TgdZxzFvQ	ok		Atypical Cozy Town
 @AtzeJones	UCyaAFbFszvlpeeLno45FR5g	ok		Jonas K.
-@AtéasÚltimasConsequências	UCpslMpNX24J76DNRvxwxUrg	ok		Até as Últimas Consequências
+@AtéasÚltimasConsequências	UCpslMpNX24J76DNRvxwxUrg	ok	@ateasultimasconsequencias	Até as Últimas Consequências
 @au_ra.lu_me	UCsq9KpAXjr4rp1UMgsu0fCA	ok		_aura.lume_
 @AubeAtelier	UCyBBVS4lG1oN_2n7OJOj3tw	ok		Aube Atelier
 @aublockz	UCzBbXhcBdK8Qz1Rb-j4U8Fg	ok		Aublockz
@@ -10977,7 +10973,7 @@ handle	channel_id	status	current_handle	title
 @AUSTYoutube	UCUE17XalT5UFPtKfqR03RSw	ok		American University Of Science And Technology
 @Authentic_African_Folktales	UCCL_oz84S1sSTvxvlCLcIGA	ok		Authentic African Folktales
 @AuthenticIgorotMusicVibes	UC-LNkApyzCdxDpYoRW2SnUw	ok		Authentic Igorot Music Vibes
-@authenticone-w2t	UCYrFEADOrVQJNrCUfj8YZsA	ok		AuthenticOne
+@authenticone-w2t	UCYrFEADOrVQJNrCUfj8YZsA	ok	@athenticone	AthenticOne
 @AuthenticOutlawMusic	UCkQLYklc5oVJ1E11mHK1ZNg	ok		Authentic Outlaw Music
 @AuthenticTraditionalChineseMed	UCsYwn1d-h0YHaCEJpNCvIqg	ok		Authentic Traditional Chinese Medicine
 @AuthenticWesternStories	UCS6uCatYj1O6rgR2gPdwCLQ	ok		Authentic Western Stories
@@ -11220,6 +11216,7 @@ handle	channel_id	status	current_handle	title
 @Awesomo-p5c	UCt2HeKEvcR7MLlGTlvB7oEA	ok		Awesomo
 @AwevaultSal	UCLPLvw2fSLheeAm85TMRHyQ	ok		Awevault
 @awibalum49ers	UCkPSAOjouUErqGN6Q6z8U3g	ok		SoulMatrix Music Production
+@awildhunch	UCHBCfYr5iRzK3yjMvgWix4Q	ok		A Wild Hunch
 @AwkwardEgyptians	UCR58HTOFy-_9zHx5OeN4-CA	ok		CreatureQuest
 @Awkwardmeme	UC1vl3pTfYUdLUmzovNJd0_Q	ok		Awkward meme
 @AWMVietnam	UC7riYFSkI-fPx05bAdx4xPw	ok		AWM Vietnam
@@ -11424,7 +11421,7 @@ handle	channel_id	status	current_handle	title
 @BabaYagasCottage	UCLkaQ3Gf3-6YvqlsAHeQfiw	ok		Baba Yaga's Cottage
 @BabbaMelon	UC-sciX3Vr5i3KClvuI5LOJQ	ok		BabbaMelon Español
 @babcia_mowi_8	UCQGNezNa1XE70CPjvtNjNTQ	ok		Babcia Mówi
-@Babcia_Mówi_8	UCQGNezNa1XE70CPjvtNjNTQ	ok		Babcia Mówi
+@Babcia_Mówi_8	UCQGNezNa1XE70CPjvtNjNTQ	ok	@babcia_mowi_8	Babcia Mówi
 @BabciaAniaPL	UCDRPhQUqxwz7nqUGwjwHFJQ	ok		BABCIA ANIA
 @BabciaKrysiaPL	UCWhI4eIu5J78hw51h9JK2Bg	ok		BABCIA KRYSIA
 @babeepixstories	UCimZXyW8i1J2TsMI7bsY2hw	ok		BABEEPIX STORIES
@@ -11834,7 +11831,6 @@ handle	channel_id	status	current_handle	title
 @Bar-Time-Jazz-f3j	UCgA8-0pVW3f9fQ8BZ7bmZ1g	ok		FM Jazz Bar
 @bar.on.ess-brown	UCja9zNNRcvAeccAXD8AtxoA	ok	@셀럽워치-n5e	셀럽워치
 @bar_SyaU	UCB0loiyEvLYhXbprU7lNEcA	ok		SteveWiIIDolt
-@baradurtube	UCAOhtVY2Q4EwnQ0jVCF0x7w	ok	@biftudaily2	Biftu Daily
 @barakahrizqquran	UC2Y9aMA0kA0ksz0cWKtrk8g	ok		Barakah Rizq Quran
 @baram.sandeul	UC942VXSriWXKakvNYnFyzhw	ok		BARAM WAVE
 @BaramPiano	UCWwHtKN8xWeno6K9xQsi6tw	ok		Baram Piano
@@ -12260,7 +12256,6 @@ handle	channel_id	status	current_handle	title
 @BeeviAi	UCcRDYrk8B9EKux-WVXJNEuw	ok		Beevi Ai
 @before.civilization35M	UCSw5P3uvvIxoaFfn7k-ceXg	ok		Before Civilization
 @Before1945s	UCui_gcLe9W73TJipkwlPpkw	ok		Before 1945
-@before_history_0	UCUf8Y8SUSaV4_gpllnRIGJg	ok	@oddtown_1	Leo's Town
 @BeforeAfterHomeDecorMakeover	UC7WMHKUE7EHLyVLxR-3mOMQ	ok		Before & After Home Decor Makeover
 @beforeandbeyondyt2	UCtl7NrHuMzLjzZNw-0D98vQ	ok		Before & Beyond
 @beforeaustraliaforgot	UCTe43cWAdsMUe30zGGj7l9Q	ok		Before Australia Forgot
@@ -12471,7 +12466,7 @@ handle	channel_id	status	current_handle	title
 @Benchyard-f8g	UC8HIiWwj0SohPoCsby_BbdQ	ok		Bench&yard
 @bendover-i9j	UCEaQcALPrYJMM3dKuKzrWxw	ok		PORTAL DA VIDA ETERNA
 @beneathafricanskies-tv	UCNdAx6KlDEXMQb8ScO-h5eA	ok		Beneath African Skies
-@beneathhiswingsdailyprayer	UCw-TirIByFIawzDGGa1YIUw	ok		Beneath His Wings Daily Prayer
+@beneathhiswingsdailyprayer	UCw-TirIByFIawzDGGa1YIUw	ok		Daily Prayer | Beneath His Wings
 @BeneathOurRoof-US	UCbK9Zn91KnS7HhzqrPl7H6g	ok		Beneath Our Roof
 @BeneathQuietStars	UC1sVFeWUtYEKMoMi7QrE0aw	ok		Beneath Quiet Stars
 @BeneaththeBridges	UCtO2H_XB9Uai4-BY_Bska7w	ok		Beneath The Bridges
@@ -12672,7 +12667,7 @@ handle	channel_id	status	current_handle	title
 @BestTravel2	UCfNOrLQ9LF7OAsN9b25uZZw	ok		Best Travel
 @besttrendzoo	UC0V_yIJeiLvIuXqg7GLIc4Q	ok		트랜드쥬 (TrendZoo)
 @bestunder1000	UCVrCjTzP6FgJM08DQ1k3--A	ok		Best Under 1000
-@bestunder5000	UCf_OZddaA-wFXibnu5sMUIw	ok		Best Under 5000
+@bestunder5000	UCf_OZddaA-wFXibnu5sMUIw	gone		Best Under 5000
 @bestva_ai_3d	UC8fybLYbxOZfWTz8zYa_VDw	ok		Best_Ai_3D
 @BestWesternLoveStories	UCFT6IJya0rw8n3Y_qs42DhQ	ok		Best Western Love Stories
 @bestwildweststories-cowboy	UCr9tFpHSpxOGRjUZj6kdhiw	ok	@cuonggiavang	Văn Cường Giá Vàng
@@ -12779,7 +12774,6 @@ handle	channel_id	status	current_handle	title
 @BeyondAlienEyes	UCMGxDlP2fbBpSWKZNCN3jZw	ok		Beyond Alien Eyes
 @BeyondAnimeAI	UCzJ9olCZgaF0VZrCU3wWy1A	ok		Beyond Anime AI
 @BeyondBarrierBeats	UCh0EVmjeNNbhXaqaU8Kgv0A	ok		BeyondBarrier Beats
-@BeyondBeingDad	UC1P_pgRlGjc2gOlGmN5Lf1A	ok		Beyond Being Dad
 @BeyondBeliefLists	UCK8Ng9On87xPUkojQCtOqhA	ok		Beyond Belief
 @BeyondBetrayal-j8t	UCGvRvmyp1iwfH02M1jkwbxw	ok		Beyond Betrayal
 @BeyondBetrayal-x2g	UCam5ft2eYugeRrnr7pFomUw	ok		Beyond Betrayal
@@ -12943,14 +12937,13 @@ handle	channel_id	status	current_handle	title
 @BGMAESTHETIC	UCfxiZfcWiO2QG0J6kWDV0pQ	ok		BGM AESTHETIC.
 @bgmbottle	UC5aBwdOVFyT0nu5hgLuYNpQ	ok		BGMBottle
 @Bgmiforlife7777	UCyxgtfBPWWMHO_t4aIImTYA	ok		His Empire of Love
-@BGMIMastersinthehouse	UCJez1gGhPiMxGvAf194ZGDQ	ok		Crimson & Roses
 @BGMJazzBeat	UCO0By8-Ly4Iw3YZ_prX3J8A	ok		BGM Jazz Beat
 @bgnuiyre	UCihS06q7RDUQOW8jgZxBG2A	ok		bgnuiyre
 @BGTBulcsu	UCYPhM5OUq5E0jIpQ7Jo6AKg	ok		[BGT] Bulcsu
 @bhaaratdesh-tv	UCEOk5kCVSk7LFro0v_1SvPA	ok		BHAARAT DESH Tv
 @BHADRA_KP	UCWlRpAWDlo2Tag4qFhrqg_g	ok		BHADRA KP
 @Bhadrakali-e4l	UCeg_CgJBzz7F7fHYh8QUVMg	ok		Bhadrakali
-@BhagavatToonz	UCKSPKITy7JcAN5Zo5CRuFwQ	ok		Bhagavat Toonz • 2.4M • views 8 hours ago.....
+@BhagavatToonz	UCKSPKITy7JcAN5Zo5CRuFwQ	ok		Bhagavat Toonz
 @Bhagi_ai_vlog	UCb9xVMn706WoGqSot2d43eA	ok		Bhagi_ai_vlog
 @BhaiInform	UCFfx7c5MTNGVox-oywyPOaQ	ok		BHAI INFORM
 @Bhailamiya01	UCnkZtyep3-FxuJ453C0Kn-w	ok		BHAI LAMIYA
@@ -13348,7 +13341,7 @@ handle	channel_id	status	current_handle	title
 @Bigfootvlogs_off	UC1yMUw0Z9COx_gIpCflVVAg	ok		Bigfootvlogs
 @BigfootVlogsAi-i1r	UCUWQE7TOqZNoh_gWParLu9A	ok		BigfootVlogsAi
 @bigfootwithdreads	UCz-yNRlXUFoHxB7RvBgRh8A	ok		bigfootwithdreads
-@biggerview-explainer	UCqNtjBs-ckPDKlWUEak5DCQ	ok		The Bigger view explainer
+@biggerview-explainer	UCqNtjBs-ckPDKlWUEak5DCQ	ok	@monetaryaffairs	Monetary Affairs
 @biggun13e	UCKf7zxFPx5cIevpr3iHSBrg	ok		Big Gun
 @bighankwildweststories	UCM8Vi4ANe-_VuisbeqOoWcg	ok		Big Hank’s Wild West Stories
 @BigHeadsHistory	UCcs3ZB4209NspRE8FBpq7fA	ok		Big Heads History
@@ -13995,6 +13988,7 @@ handle	channel_id	status	current_handle	title
 @BlinkofaUniverse	UC-vN2j2jgdT0ibzz12NxM8Q	ok		Blink of a Universe
 @Blinkverse10	UCSX3YrZIcaV35YKmPdzMAmg	ok		Blink Verse
 @BlinkyAnimations	UC_kBRXaqCyYGRyUDqVV7XMw	ok		Blinky Animations
+@bliskiwschodanaliza	UCV1Xl0_9uwSgdpiV081kvWw	ok		Bliski Wschód: Analiza
 @BliskiWschódAnaliza	UCV1Xl0_9uwSgdpiV081kvWw	ok		Bliski Wschód: Analiza
 @bliss.ful_fx	UCT87qf1YmgmgdHI5pRd6a9g	ok		bliss_creations
 @bliss_ai	UCT87qf1YmgmgdHI5pRd6a9g	ok		bliss_AI
@@ -14141,7 +14135,7 @@ handle	channel_id	status	current_handle	title
 @bluecamzero	UC3uxqaGyQlbH3Sxy2Va9X5A	ok		BlueCam ZERO
 @BlueCoastStudio	UCc5JIzakJwzf7E3Y1ihcWsg	ok		Blue Coast Studio
 @BlueCounty-Music	UCkYirmlqsmT3JUCSSA-4ceQ	ok		Blue County
-@BlueDaon	UCU0JzHvkIe0xIvSyfrQ6XBw	ok		Blue Daon
+@BlueDaon	UCU0JzHvkIe0xIvSyfrQ6XBw	ok	@cinfenity	CINFENITY
 @BlueDino.Rantss	UCpwF6kvCqE1T_4rTT_QNWOw	ok		BlueDino
 @BlueDotDiary	UCXIpTL0w_S4s-MtVn_JLOJQ	ok		BlueDot Diary
 @bluedott_films	UC_ct8xHkxV7CZz2AOCvfiYA	ok		The BlueDott Films🧿
@@ -14497,7 +14491,7 @@ handle	channel_id	status	current_handle	title
 @BOoMLELOo	UCkyKp2wCkZsb1BaDaBrPX0Q	ok		BOoMLELOo
 @BoomToomToonTime	UCx1AuTkLVatijKaMh2h2Irg	ok		BoomToom ToonTime
 @BOOMZY-z5j	UCqUK16upxMIMeU6Y4u9K6fg	ok		BOOMZY
-@booo-u2f	UCuMjSSp8HplKUA1aeABisXw	ok		AI Short Tales
+@booo-u2f	UCuMjSSp8HplKUA1aeABisXw	ok		Adventures With Aisha
 @BoooomIQ	UCXWvXr_tJSw5p84RtoZHI1A	ok		BoomIQ
 @booploop-x9e	UCru_NGhwchgmYfSfFM926iQ	ok		ai hub videos
 @BooringSleep	UCmY8fRw6Wm6Lvi4HOi4p8nw	ok		Boring Sleep
@@ -14764,6 +14758,7 @@ handle	channel_id	status	current_handle	title
 @boyboyromancestories	UCq-4RXKlHaqxX8SqdRd6fSA	ok		BoyBoy Romance Stories
 @BoydClewis	UCmTS2gGo4gjZLt8LxVnF3XA	ok		Boyd Clewis
 @BoydMelkior	UCwXSQVzWRDcq-WA-naVJtiQ	ok		Boyd Melkior
+@boyechko_was_there	UCmIyqXdqN2Sq-THp_N8Cqvg	ok		Boyechko Was There
 @boyencatlovers	UCqbrXzrjd_spg4Pzw0-w2uA	ok		Boyen CatLovers
 @boyloveballad	UCw8g1kUU0Tv2zQWf9VscNWw	ok		Boy Love Ballad
 @boyloveforever-o2i	UCBnbTbRXLNHl6NhDoz4hGOg	ok		Boy Love forever
@@ -15121,7 +15116,7 @@ handle	channel_id	status	current_handle	title
 @brionjosef2011	UCpTid7ZO1fvjHC-7z9bKG5g	ok		Brion Josef
 @BriskdanDrama	UCsUybSJhklOqxMRUdSjR6vQ	ok		Briskdan Drama
 @Brit_AI	UCQdClG_lWoyV7U5S25FIeMQ	ok		BRIT(AI)N
-@Britain-Breaking	UCeASAU91MObbILqM8fDVJOA	ok		Britain Breaking
+@Britain-Breaking	UCeASAU91MObbILqM8fDVJOA	gone		Britain Breaking
 @britain-no4zv9ey4b	UC6vErkeSuhKfAN2mBcmx2Sw	ok		Britain's Best
 @Britain.at.War26	UCsIkuGG-vGVy9MeQKH1R8AQ	ok		Britain at War
 @britainasitwas	UC1pg4u804twYfwUgWi6k3nw	ok		Britain As It Was
@@ -15252,7 +15247,7 @@ handle	channel_id	status	current_handle	title
 @broketobuilt_2	UCg6qMObhwqOxj1sIOIt1BdQ	ok		Broke to Built
 @BroMoment-1990	UCIg6L30BauVsulKty4ajwkw	ok		BRO Moment
 @bronco-peliculasdeloeste	UCboVtB7qt7xzK891n7eAncg	ok		Bronco - Películas del Oeste
-@Bronco-PelículasdelOeste	UCboVtB7qt7xzK891n7eAncg	ok		Bronco - Películas del Oeste
+@Bronco-PelículasdelOeste	UCboVtB7qt7xzK891n7eAncg	ok	@bronco-peliculasdeloeste	Bronco - Películas del Oeste
 @BronzeAgeCollapse1	UCx-UD8OtloQncL_pA23CotA	ok		Bronze Age Collapse
 @brooke.colter	UCpkv28eb6K9efkg4Lmasn4w	ok		Brooke Colter
 @brooklynge0214	UCGw8R5MSQUkjNy7ch3yhm5g	ok		Brooklyn | Draconia Malfoy POVs
@@ -15290,6 +15285,7 @@ handle	channel_id	status	current_handle	title
 @brthongamcha	UCNBeIub7w_hDs-gV-RKFzeg	ok		BR THONGAMCHA
 @Bru-CruStudios	UCVRzDr7TFHHDNRBeIIkGZNQ	ok		Bru-Cru Studios
 @bru3D	UCVclBQFQUi9L3l94bjZF00Q	ok		bru3D
+@bruce-r8h	UC0IxLkY-NX0DutdiHXLKoVw	ok		Bruceelee evolution
 @Bruce.Lee.Wisdom	UCZxQK0SPRtp-y4zSX1pW5Og	ok		Bruce Lee Wisdom
 @BruceBlackburn-g7w	UC_jKQDQHec5aT70ywb_OIMw	ok		Velvet Neon Radio
 @BruceDefense	UCnLTmoFWqQG0Ighn5oWJ79Q	ok		Bruce Defense
@@ -15553,7 +15549,7 @@ handle	channel_id	status	current_handle	title
 @builttofail2233	UCI7Vm-AOSNMvqkODWVbpdew	ok		Built To Fail
 @BuiltToHold-1996	UCzeaFAPhKQ2r2Mp4Es7DM6A	ok		Built To Hold
 @BuiltToLastCo	UCIaknB31udM3htBMi3sIZZQ	ok		Built To Last
-@builttolest	UCmK7rixqe4BcsUcD7658cMw	ok		Built To Last
+@builttolest	UCmK7rixqe4BcsUcD7658cMw	gone		Built To Last
 @BuilttoRotYT	UCR8glJitJANwQVQxZsTX4Ag	ok		Built to Rot
 @BuilttoWonder-w8l	UCnPwHW5WteM-cFDIL6PJ--g	ok		Built to Wonder
 @BuiltUncoveredUS	UCiEDQzSy2J4xS4O2VoLQ4fw	ok		Built Uncovered
@@ -15910,7 +15906,6 @@ handle	channel_id	status	current_handle	title
 @calculusphile	UC4ycvZtDfjoi42zpnS-FyXg	ok		calculusphile
 @calderonbridger	UCcfPvlH7Q9dgPj1_vDjQIaA	ok		Calderon Bridger
 @CalebDawson84	UCw53U0JSMQLxS7FR8CRnoAw	ok		Caleb Dawson
-@CalebsConflictReport	UCYy7tuqf4M_oo5z_OXXPEDQ	ok		Caleb’s Conflict Report
 @calebsmarttales	UCQzhDhwIbv_ghuHn8uJtTag	ok		Caleb smart tales
 @calebstoneyt	UCKqQkWHUOIgh0yR9FKmVUZg	ok		Caleb Stone
 @CaledoniaSleeps	UC0Tj8RVj1dhKsMrRMiyOwow	ok		Caledonia Sleeps
@@ -16596,7 +16591,7 @@ handle	channel_id	status	current_handle	title
 @cartoonwalastudio	UCPV3trK3E2_m1K8nyFEy5jg	ok		CartoonWala Studio
 @CartoonWithAI-c4m	UCqZPbjUKHb-J4FkzSIDlQXQ	ok		Cartoon With AI | हिंदी कार्टून कहानियाँ
 @cartoonworld-l9b	UCwLIWkrdBFwYYlAMKEVqPjQ	ok		Rai animation
-@cartoonworld01-sameer	UCT9ao-HdwNMaNulSWigeLRg	ok		cartoonworld01
+@cartoonworld01-sameer	UCT9ao-HdwNMaNulSWigeLRg	gone		cartoonworld01
 @Cartoonworld123-c5p	UCJomc91tuzby3DJqk0yTWmw	ok		AI Cartoon world
 @CartoonWorldFF-22	UC1GEh-N34x1AFkFnV_yJpbA	ok		Cartoon World FF
 @CartoonWorldTV-007	UCOX5qV5Wa2lHPJ2yDZ3OdzA	ok		Cartoon World TV
@@ -16696,7 +16691,7 @@ handle	channel_id	status	current_handle	title
 @CasuallyChaoticDude	UCEhYJbBa6B19g-z15qa9h8Q	ok		Casually Chaotic Dude
 @CasuallyFinance	UCrNfRFWnLC3tCy1TnyhVQ7g	ok		Casual Finance
 @CasuallyGeopolitics	UCUGGGcauNQV1Ci4cxSD6YNw	ok		Casual Geopolitics
-@Casualmarketsffv	UCN8p8Wq4znoTHJYvWyYhx8Q	ok		Casual Markets
+@Casualmarketsffv	UCN8p8Wq4znoTHJYvWyYhx8Q	gone		Casual Markets
 @CasualStoriesRR	UCnO65ulW_90ahuGPtl9q3mg	ok		Casual Stories
 @casualwealth-x3n	UCJ7UK3fm4NWYjO5TwQLtDgg	ok		Casual Wealth
 @cat-ai99	UCcTG-gz_8ruyFjqbhawhuYQ	ok		cat-ai
@@ -16710,7 +16705,7 @@ handle	channel_id	status	current_handle	title
 @cat.meww01	UCG-1onlKTKsqvs2mNLcxcNA	ok		Cat.meww01
 @cat.time117	UC6yDzi4AUEAa83dt0Xsok5A	ok		🐾 고양이 시간
 @cat874	UCa09levRhtSm5aDxcG2XMmg	ok		Cats cute Ai
-@cat_adventures7	UCDhgU8DJSx83q3m12ylnTMQ	ok		CAT ADVENTURES 
+@cat_adventures7	UCDhgU8DJSx83q3m12ylnTMQ	ok		"CAT ADVENTURES "
 @cat_ai-aa	UCqhPzU9fE4oeCrC6t6KXb4A	ok		Ai Cats
 @cat_ai_2025_ai	UCEnGAzd4b3sxPZMTXSDDgLw	ok		cat Ai
 @cat_ai_journey	UC26eotHmOKiyn2ttSaAebCA	ok		CAT AI Journey
@@ -16926,7 +16921,7 @@ handle	channel_id	status	current_handle	title
 @CatNoirBlues	UCckTanXATDJJOqsEYwtAN_w	ok		Cat Noir Blues
 @Catnotfound404	UCyH6lvH5vMh7ENDEeJmGsKQ	ok		Cat Not Found
 @catocat-u2b	UCU1xz7xmT22f-A1FvHpRGig	ok		cat o cat
-@catofruitai	UCZhK7ERDo27HHv61iqXhSxA	ok		CatoFruit
+@catofruitai	UCZhK7ERDo27HHv61iqXhSxA	ok	@grootfootball-1	Groot Football
 @CATOKAI15	UCmPtMbo7mPly_XZIsXfiNMg	ok		CATOK AI
 @Catologyai	UC4k5_cSKIjzPSup7EH_H62Q	ok		Catology AI
 @Catometrics	UC_KjecSxkkc7nE_YkHP5wDA	ok		Catometrics
@@ -17407,7 +17402,7 @@ handle	channel_id	status	current_handle	title
 @ChansonAura	UCNofgbnsiV_nUFbrzrhAQ_w	ok		Chanson Aura
 @chansonsdamourdautrefois	UCMsMRwaY6pEpG5UKcUW6mHA	ok		Chansons d'Amour d'Autrefois
 @ChanthaNuon-l7q	UCGC7G7BqdmfuEOckmZ0gYzQ	ok		Flat Rate Memories 🔧 dealership life
-@chantibabu-p	UC0A2D_c8Cz0hHe8xdii_xdA	ok		Chanti Babu
+@chantibabu-p	UC0A2D_c8Cz0hHe8xdii_xdA	ok	@chantibabupresents	Chanti Babu
 @chantsdelumiere	UC5LFALFiLih3hXXyvWa4MIw	ok		Chants de Lumière par Fabíola Lyma
 @chantsdelumière	UC5LFALFiLih3hXXyvWa4MIw	ok	@chantsdelumiere	Chants de Lumière par Fabíola Lyma
 @ChantzTunesAI	UCN62drfqLCkkLko3yJP-BSA	ok		Chantz Tunes AI
@@ -17698,7 +17693,7 @@ handle	channel_id	status	current_handle	title
 @chibinhnguyen1304	UCY4EJ5FBwSavFCrrROqZDPw	ok		Chibinh Nguyen
 @chibiography	UCWiXfy2O8LfYoVAL4VD6ylA	ok		Rap Revived
 @ChibitekMSP	UCGdPw-BUcIflP6X_VtOnoMQ	ok		Chibitek
-@ChibyOkoye	UCOpz4WPZ7_9BKcXUDoVKAiQ	ok		Chiby TV
+@ChibyOkoye	UCOpz4WPZ7_9BKcXUDoVKAiQ	ok		Chiby Studios
 @chicagocrimevideo	UCPVUR94xIe9grp4mzgiUWWA	ok		Chicago Crime Videos
 @ChicagoMobStories	UCWMuRDfXh57uNYTq-ipjzYw	ok		Chicago Mob Stories
 @ChicagoSoulMemoriess	UC7QiNRxYpngkHFVdNVxFLfA	ok		Chicago Soul Memories
@@ -18069,7 +18064,7 @@ handle	channel_id	status	current_handle	title
 @christmas-glow-melodies	UCfinYhxjenJJLt0GSdxQERQ	ok		Christmas Glow Melodies
 @christmas.2027-mh	UCmQbHgBO7-a5gYA-XxGd-Dg	ok		Ever Noel
 @christmas_music2025	UC97N5nnNv3gWRn9gSAQX-Qg	ok		Christmas Music
-@ChristmasAmbience-d4o	UC2AH54uOWFOakQyN09AUx-w	ok		Holiday Sceneny & ChristmasAmbience
+@ChristmasAmbience-d4o	UC2AH54uOWFOakQyN09AUx-w	gone		Holiday Sceneny & ChristmasAmbience
 @ChristmasCabinHaven-h1f	UCgCLmapHvmHyX7LSf5LYJgA	ok		Christmas Cabin Haven
 @ChristmasCathedral-w	UC1XNOSbP0iPKy9Nr7ZDGcGg	ok		Christmas.Cathedral
 @ChristmasCozyHaven	UCmyG69e0n1BHpj6XgOMzSvA	ok		Christmas Cozy Haven
@@ -18169,7 +18164,7 @@ handle	channel_id	status	current_handle	title
 @ChronoFlixShorts	UCIrY3weuof9ccQzgWKhQQXw	ok		ChronoFlix Shorts
 @ChronoGalaxy-g4q	UCnL4vbdrYDRqxzv2PlsN1yA	ok		Chrono Galaxy
 @Chronogirltravel	UCVG9KFrwO_Ms_q6QR9eV61g	ok		Chronogirl
-@Chronohieros	UC04PNvJAjaQKHgd2B-f7l0A	ok		Chronohieros
+@Chronohieros	UC04PNvJAjaQKHgd2B-f7l0A	ok	@chronoveld	Chronoveld
 @ChronolaxAIFilms	UCngBhg2dVj0XgkQTVyocdeg	ok		Chronolax AI Films
 @ChronoLens10	UCNsStQFwGEN0LbnU-XhPpEg	ok		ChronoLens By Adeel
 @Chronologies-k2w	UC6FU6zpUjN5RRSBFVwfOVGw	ok		Chronologies
@@ -20248,7 +20243,7 @@ handle	channel_id	status	current_handle	title
 @creatoraiwallah2.0	UCpRRtAIxjS8_q1gUsOoua2Q	ok		creator ai wallah
 @creatorammo	UCB3kRxpo49sTA87EV_DSHtw	ok		Creator Ammo
 @Creatorhouse27	UCjSbPZN5yAJxeqrwk-HaJIw	ok		Creator House
-@creatorkraft11	UCCsIdUJYeLitH7xAbrN1Y0w	ok	@minirestoration_garage	Mini Restoration Garagee
+@creatorkraft11	UCCsIdUJYeLitH7xAbrN1Y0w	gone		Mini Restoration Garagee
 @CreatorLabs.1	UCo9FlCTe69jf9p4c9mSrYiw	ok		Creator Labs
 @CreatorMagicAI	UC08Fah8EIryeOZRkjBRohcQ	ok		Creator Magic
 @CreatorMintAI	UC-6GvGoaXDmd-WaoZYcSKXg	ok		CreatorMint AI
@@ -20430,7 +20425,6 @@ handle	channel_id	status	current_handle	title
 @cronicasestelareshfy-p1n	UCaFtNnWaI20_qX-nGLF6Ozg	ok		Crónicas Estelares HFY
 @cronicashfyespanol	UC3bYENVG7-xA-wg1OXO4IcQ	ok		Crónicas HFY Español
 @cronicasshfy	UCT_4R7hkSHwca171pNS_Abg	ok		Crónicass HFY
-@CronistaApocalíptico	UC-2l1ncgX-BUDmvWwbivN3Q	ok	@artfic-117	ARTFIC.
 @cronocronicasprohibidas	UCyPSn_4ZjBMTJ38kIMbTRuA	ok		CrónicasProhibidas
 @CronoCrónicasProhibidas	UCyPSn_4ZjBMTJ38kIMbTRuA	ok	@cronocronicasprohibidas	CrónicasProhibidas
 @CronusMakesCents	UCWrtDO6izx1KXQu_BZBrQYg	ok		This make cents
@@ -21186,7 +21180,7 @@ handle	channel_id	status	current_handle	title
 @DadReveng	UC_wmHmR3Zra5kUfYNHnmq1A	ok		Dad Revenge
 @DadRevengeChroniclesUSA	UC7IE8vIJwmHxvEhDyA1SWIQ	ok		Dad Revenge Chronicles
 @Dads_Cold_Revengeus	UCRM0Lq7qZJZVji5Bi5ThxFA	ok		Dad’s Cold Revenge
-@DadsBuriedRevenge	UCSupJS0NmwAGmxgPOSgENsA	ok		Dad's Buried Revenge
+@DadsBuriedRevenge	UCSupJS0NmwAGmxgPOSgENsA	gone		Dad's Buried Revenge
 @DadsColdRevenge-t4z	UCTxeN-afaxn-Mem0iS25ilQ	ok		Dad's Cold Revenge
 @DadSEAL_365	UCyXXXEDKO0t5Jp8500aThjQ	ok		Dad SEAL
 @DadsFamilyStories	UCxY4zH6EwwXM8TM542dPi6Q	ok		Dad's Family Stories
@@ -21860,7 +21854,6 @@ handle	channel_id	status	current_handle	title
 @DarkRomanceStudio	UCOsnmAcQwkuvcMtKsaOUnPg	ok		DARK ROMANCE STUDIO
 @DarkRomanceThrone	UCNd0ceCnbgCYbn9hQcIWe1Q	ok		Dark Romance Throne
 @DarkRoom-b4u	UC29jPuzVwL0MmSlyAvo-NEQ	ok		DarkRoom
-@DarkroomStories-l3b	UCVy92YhY5TvEMwuDy-WegAA	ok		𝗗𝗔𝗥𝗞𝗥𝗢𝗢𝗠 𝗦𝗧𝗢𝗥𝗜𝗘𝗦
 @DarkroomWW2	UCQLpE_2TbSgiBAcocFd3xOg	ok		Darkroom WW2
 @DarkrootEngine	UC7G4Utl48ixqG0Zmodcxzjw	ok		Darkroot Engine
 @DarkRootsMysteries	UC61ZI_XPhu134RDhbP3xPXw	ok		Dark Roots Mysteries
@@ -21920,7 +21913,7 @@ handle	channel_id	status	current_handle	title
 @DarkwaveCathedral	UCxOm0vqgkyye3_mlRLi1ltA	ok		Darkwave Cathedral
 @DarkWealthPOV	UCsGe5wpnTQ9XqDcg1N2xCyw	ok		Dark Wealth POV
 @darkwerewolftales	UC5gqUWYO1PnqVNInZzdxxOA	ok		dark werewolf tales
-@DarkWesternRock	UCbbFm6cHr9kHhJJQgo0WCRw	ok		Dark Western
+@DarkWesternRock	UCbbFm6cHr9kHhJJQgo0WCRw	gone		Dark Western
 @DarkWestLegendsVer2	UCgmCaMs-5uph8FMG1PpJ80Q	ok		Dark West Legends
 @darkWestStories	UCkuNpWFna-RS9zXHb1H--Xg	ok		Dark West Stories
 @DarkwolfMusic-77	UC9vymxvUabLeH9GcIPyiD2A	ok		Darkwolf Music
@@ -22788,7 +22781,6 @@ handle	channel_id	status	current_handle	title
 @DestelloBreve	UC3r0NQUvm5ZBXHordmfvgTg	ok		Destello Breve
 @Destin4God	UCU0WrRZ1fAsKe9zTFdakTEA	ok		D4G
 @DestinedAfricanHearts	UCjTD9e0TPS0dtDjWDDKnZ5A	ok		Destined African Hearts
-@Destinedheartslibrary	UCgJGdEMjVbN7WEXZJUT8QSQ	ok	@lastverse-veo	LAST VERSE
 @DestinosdelOeste-z4c	UC1cNRfAQ0yeTAqsVUePEVmg	ok		Destinos del Oeste
 @DestinoTeatro-j2z	UClLiuZveNm_hHFZlRgBaimg	ok		Destino Teatro
 @destinsbrises	UCvp4FzeQe381p5HUhqO_aAQ	ok		DESTINS BRISÉS🩸
@@ -23330,7 +23322,7 @@ handle	channel_id	status	current_handle	title
 @DistantStormsReal	UCz_29g_Hg0WITBMxtJq7XuQ	ok		Distant Storms
 @DistasteStudio	UCjSZzBxwtpaTqcm5fWIE-eg	ok		D i s t a s t e
 @distopianeon	UCkgbKP9GSkMDfGyZxtOXtww	ok		Distopía neón
-@Distopíaneón	UCkgbKP9GSkMDfGyZxtOXtww	ok		Distopía neón
+@Distopíaneón	UCkgbKP9GSkMDfGyZxtOXtww	ok	@distopianeon	Distopía neón
 @Distracted-Flow	UCqWWS-e3_LlbA3BmOO31OvA	ok		DF
 @DistressedCapital1	UCLn6JcRPNxSiBmz8o4yWI0w	ok		Distressed Capital
 @DistressMisdirectedHFY	UC9Z2B7EhsX09GSZe8dkyhZg	ok		DistressMisdirected HFY
@@ -24191,7 +24183,6 @@ handle	channel_id	status	current_handle	title
 @Dramaaddict-tv	UC77WdDKy6cbCxZkC46eaudA	ok		Drama addict
 @DramaAddiction123	UCCvJu9ZazV0Kt3hneo9sj0w	ok		Drama Noryx
 @DramaAIStories-k3m	UCrZobfx7E1RhTauRb3GDaXg	ok		Drama AI Stories
-@DramaAndChai	UC2Uh8HiH9tInZ-P2fax2yew	ok	@littlestarrhymestv6	Little star rhymesTv
 @DramaAndTwists	UCrkOstatVK_i2fsmT2hPqYQ	ok		Drama & Twists
 @dramaanime-p3u	UCnOb80F2WuMW6vI8yFQc6Sw	ok		Drama Animé
 @DramaAnimé-p3u	UCnOb80F2WuMW6vI8yFQc6Sw	ok	@dramaanime-p3u	Drama Animé
@@ -24416,7 +24407,7 @@ handle	channel_id	status	current_handle	title
 @DrameCara	UCMlFYr6At7xS6wqLxI5zooQ	ok		StardustTV-Français
 @DrameChineSerial	UCZLl5Y0f1zPeWaXpMEX0vsA	ok		Drame Chine Serial
 @dramely	UC5UsgDfL9IjAdkzs0Hj6pfg	ok		Dramely
-@dramflxhub	UC5IlwUlx9yjalxXT6oYYBeg	ok		DramFlx
+@dramflxhub	UC5IlwUlx9yjalxXT6oYYBeg	gone		DramFlx
 @DramiMax	UCIsu8YTunU1ijeISpz1QKmQ	ok		Drami Max
 @dramini_community	UCJdtQyty28lg9j8BTA3gKLQ	ok		Dramini
 @DramioneUniverseAi	UCgq8bZBoh8cmwRUvRMB0cGg	ok		Dramione Universe
@@ -24553,7 +24544,6 @@ handle	channel_id	status	current_handle	title
 @DreamdropValley	UCug11FZqZpQPUuM2QmGBC4A	ok		DreamdropValley
 @Dreamer_565	UCQekRrCmOjeTpFFbHHb5rzQ	ok		Dreamer HFY
 @dreamersoundss	UCl2m5wxjjxozBxqAjIns7kg	ok		Dreamer Sounds
-@dreamewaves	UC8uUQ3nXc9lqVc51Nt0Jrdw	ok		Relax Waves
 @DreamFactoryTvOfficial	UC0AGxWfLiarz5sEbxeoknfA	ok		Dream Factory TV
 @DreamFame_AI	UC1CZcJ046NyShtDTvoqhaLQ	ok		Tales by DreamFame
 @DreamFlixAI786	UCwhz2gZZ1fhGDGEFjdEOKyA	ok		DreamFlix AI
@@ -24678,7 +24668,6 @@ handle	channel_id	status	current_handle	title
 @DreamsHor1zon	UCn3goi2d6i2dXrzQ1fPSJwQ	ok		DreamsHorizon
 @DreamsJazzMoments	UCnE6vhLHqqtAvVFLYivxQdg	ok		Dreams Jazz Moments
 @DreamsJazzNotes	UCt3XJk4ae3_SGPtaWThsH5g	ok		Dreams Jazz Notes
-@Dreamsleeps-z6w	UCYgrdMlSO8-t7-MiP8xTnTg	ok	@lightofguidance-y1v	light of Guidance
 @DreamSliceasmr123	UCS2z4SLObmZ0aLQrMoo-LVQ	ok		DreamSlice ASMR 🌙🔪
 @DreamsLitTales	UC0ukrO7-nxa-bG5fUgFy_JQ	ok		Dream Lit Tales
 @DreamsofMiddleEarth	UCFdb75SD2EpeKSOqmljl1dQ	ok		Dreams of Middle Earth
@@ -25079,6 +25068,7 @@ handle	channel_id	status	current_handle	title
 @DukeStoriesList	UCnT6lLJIC_JICl5urE9_Iyg	ok		Duke Stories List
 @dukestory-r5c	UCltVQFABxiuH96Kz_y5kDlg	ok		Deadwood Chronicles
 @DukJon-f7l	UC73t-oSe4wR_BWQ19SUhpSg	ok		DUCAI WORLD LENS 360
+@dulariyastentertainment	UCigQP2bCRFqqMmplmzlsL7A	ok		SAUNA
 @dullestmenalive	UC3sB0c8mBRMZDRecXH5N8Vw	ok		The Dullest Men Alive | Sleep Stories
 @DullHistorySleep	UCkHNkflbjNKU679-_DO_dGQ	ok		Boring History To Sleep
 @dulsuccess	UCZREVzRRBLesSL9dDbndDZA	ok		DulSuccess
@@ -25137,7 +25127,7 @@ handle	channel_id	status	current_handle	title
 @duskframe-n9n	UCZqMuWI7OKtYFMtkCnSf7MQ	ok	@aura_radio1	Aura Radio
 @duskiStoriesStudio	UCNYIGLPS5E0lmghT01c6Faw	ok		Duski Stories
 @DuskKimo	UCkebrEjuelYzzdeW_4OU3WA	ok		Dusk Kimo
-@DuskLoveSnap	UCR47CG4RJd4mpeEtPN3OsYQ	ok		Dusk Love Snap
+@DuskLoveSnap	UCR47CG4RJd4mpeEtPN3OsYQ	ok	@時光小劇場	時光小劇場
 @DuskmanStories	UCh7EXT3PWa11ylDTqaB3gxA	ok		MindLoop 3D
 @DUSKMERAAMBIENT	UCLCffUO5HjXSQJqzSke8Keg	ok		DUSKMERA AMBIENT
 @DuskRegn	UCF07JYUDlGLHk8_D53-ovKQ	ok		Duskregn
@@ -25749,7 +25739,7 @@ handle	channel_id	status	current_handle	title
 @EchoLyrics-x5q	UCkOP0CGihu5NRBFicvplclg	ok		echo love music studio
 @EchoMachineCovers	UCddCPAGxCFP2YQUwz4WrCWA	ok		EchoMachine Covers
 @echomorrowmusic	UCut_AWU1CZsoaNi9Id6dfQg	ok		ECHOMORROW
-@EchoMusic26	UCD7kvsZY4eSUB3mrnC7jW7A	ok		Echo Music 26
+@EchoMusic26	UCD7kvsZY4eSUB3mrnC7jW7A	gone		Echo Music 26
 @echomuvic	UCKa8_SoD62rAYUjcAIJuJMQ	ok		Echomuvic
 @Echonest30	UCadRJitY3Ouq0Gnn9d6-47A	ok		Echonest
 @echonet_music	UCFNHhGGGXWPVsL0owE4Oleg	ok		Echo Net Music
@@ -28847,7 +28837,7 @@ handle	channel_id	status	current_handle	title
 @FaselD7k	UCLLYLK_kl0mr41ImoV6Z8uQ	ok		فاصل ضحك
 @FASFarmAcreStories	UC6z8EtymWRBuis3SGZ6Eq_Q	ok		SAF - Farm Acre Stories
 @fashion_holic78	UCpcBkaX1qCZg-eFiiqJJD2Q	ok		FASHION_HOLIC
-@fashionbabyverse	UCvhREPjZ_7tpBXVrovrL8LA	ok		FashionBabyVerse
+@fashionbabyverse	UCvhREPjZ_7tpBXVrovrL8LA	ok	@chioma_ai3	Chioma ai
 @fashioncatsai	UCTBzXb_YDAqtCbEWo2QD9lw	ok		Fashion Cats AI
 @FashionCrisisUK	UCFll0WBnfqrCCvRrp6dEeaA	ok		Fashion Crisis UK
 @fashiondesigners-b6g	UC0rMQ-zkLa9T8g6EdDrZRsg	ok		Fashion Design work
@@ -29062,7 +29052,7 @@ handle	channel_id	status	current_handle	title
 @FelineExplained01	UCkozvFEzUTt21VsbbzXnpOA	ok		Feline Explained
 @felinefables3	UCIHpLd8pNme6om8OyQS8tMA	ok		FelineFables
 @FelineSciFi	UCwA0lZzN5bzZzaY14-afq3A	ok		FelineSciFi
-@felinesingal	UCpyuz75AKPRJ5VRNwHzQf6Q	ok		Feline Signal
+@felinesingal	UCpyuz75AKPRJ5VRNwHzQf6Q	ok	@feline_signal	Feline Signal
 @felipe201515	UCY_Y5ROxZho_HFS51TjQRxA	ok		felipe201515
 @felipelangmoor	UCh49yTCQpJQtf6rbJ0W3KBg	ok		felipe langmoor
 @felipesilveira_vfx	UCx7ktvDR8UDwbFm8ip7CSJg	ok		Felipe Silveira VFX
@@ -29199,7 +29189,7 @@ handle	channel_id	status	current_handle	title
 @Ficknime	UCvyAq4cbdLWlH6j_OKin3iw	ok		Ficknime
 @Ficta_dept픽타뎁트	UCZaBqUBQ-pI7SdGFmcNOSgQ	ok		Ficta_dept 픽타뎁트
 @Fiction_Framez	UCAiaw50KV5PmYfEzPt99iTw	ok		Fiction Framez
-@FictionAi-Art	UCHDOUUi6zU409oOVKKbfpxw	ok		FictionAi-Art
+@FictionAi-Art	UCHDOUUi6zU409oOVKKbfpxw	ok		FictionA
 @Fictional-Movies-m5n	UCTvKfN-KJZ1djQz-Qe0_ITg	ok		Fictional Movies
 @fictionalfilmsai	UCxffyvZ6MgvsbWjdo6X7lZA	ok		Fictional Films A.I.
 @Fictionalize1	UCOffSbkE_jhlkmGLiSNmDig	ok		Dark Matter Fiction
@@ -29280,7 +29270,7 @@ handle	channel_id	status	current_handle	title
 @filmbyteai	UCdzE7wv88-yoNocTbJIpybg	ok		FilmByte AI
 @filmcld	UCPUGQrWjQZAiWKjQp1jL7xg	ok		Film CLD
 @FILMCRUX	UC7Q94lm-leWvjgsWJ89qPdQ	ok		FILM CRUX
-@FilmCult1	UCDumpETJYAtNsA9M1jabBrg	ok		FILM CULT
+@FilmCult1	UCDumpETJYAtNsA9M1jabBrg	ok	@zepfilms_us	Film Cult by ZEPFILMS
 @filmedartificially	UCScs8UPWpc6_E09EBq2fYxA	ok		Filmed Artificially
 @FilmenResumen-ox6th	UC8vaTPIcH1hIdgvrgm1FN_Q	ok		Film en Resumen
 @FilmExplorer-l2z	UCWnOQ9ZpBO4m8WP1wE4EbeQ	ok		Film Explorer
@@ -29322,7 +29312,7 @@ handle	channel_id	status	current_handle	title
 @filmycrazy4630	UCKdMeBlyIW0l13ueEdn1szg	ok		Filmy Crazy
 @filmydramaadda12	UCGg4K9qInvY_34NtzkpFY0A	ok		Filmy & Drama Adda
 @FilmyDriftIndia	UCw8aPZAkZPF3NhQQX3XZ01w	ok		FilmyDrift India
-@Filmyflix5	UCUlQlHxt4rfs2wMQ7_qyFYg	ok		Filmyflix
+@Filmyflix5	UCUlQlHxt4rfs2wMQ7_qyFYg	gone		Filmyflix
 @filmyhit24	UCbcxYrfhaoengEQo9WOTt6Q	ok		filmyhit24
 @FilmyItihas	UCMYZyUeikGYP-QEjcdFkxjA	ok		Filmy Itihas
 @FilmyJasus	UCpE5Pxpx-8aF8fuDCWceauQ	ok		Filmy Jasus
@@ -29656,7 +29646,7 @@ handle	channel_id	status	current_handle	title
 @FixYourApps	UC56Q9-3M5enLgZW4ZwDqKkw	ok		Fix Your Apps
 @FixYourLife-0f1	UCEW5Zb7Tz-nj2jcDa4E0VOw	ok	@after3amstories-p9w	After 3AM Stories
 @Fiyshem	UCvmQxjmQuMZrEQmFgyIX5xQ	ok		Fiyshem
-@FizanFizanBhaich	UCWalolgBxVYnSx8mvo4P2jw	ok		Red Feather Lakota
+@FizanFizanBhaich	UCWalolgBxVYnSx8mvo4P2jw	gone		Red Feather Lakota
 @FizaVoice	UCIj3yeu6k_DRBVjXVcIweBA	ok		Fiza Voice • 1.1M
 @FIZZ_playlist	UChGVcS-JpjefO6Fj1kQxxtA	ok		FIZZ
 @fizzakalsoom5979	UC4qYxi8nrGoq0WQrIKu3Eqw	ok		ai_magics
@@ -30153,7 +30143,7 @@ handle	channel_id	status	current_handle	title
 @foodieee_prepsss	UCL6FmokHXEFRElhSQJkOf5g	ok		_foodieee_prepsss
 @Foodieeeaiii	UC1bRYyX1TjQbnapnQTuIclA	ok		Foodieee aiii
 @foodieelife	UCFL8T9qJB5xQty4DMp9aATg	ok		foodforlife
-@foodiekitchenAi	UCDJ5hzmSqUHK105g-pI5ujg	ok		Foodie Kitchen AI
+@foodiekitchenAi	UCDJ5hzmSqUHK105g-pI5ujg	gone		Foodie Kitchen AI
 @foodietalezz	UCy2eAr4EKB4PT93LsJPavuw	ok		FoodieTales
 @foodieworldkitchen9	UC58DrfJh6Z-PJBokPAriEgg	ok		Foodie World Kitchen
 @FoodInSekunden	UCM6Peb5_FSL0LnUHQZ7GpUQ	ok		FoodInSekunden
@@ -30248,7 +30238,6 @@ handle	channel_id	status	current_handle	title
 @Forbiddenloveab94	UCXIMkIPWv0-n1Tew0pEuAIA	ok		Forbidden love
 @forbiddenloveaudiobooks	UCuBTH00NwYrjOka-g_WOiaA	ok		Forbidden Love Audiobooks
 @ForbiddenLovereel	UCNtP2jlmgYQkug9Y6SrdFeA	ok		Forbidden Love
-@ForbiddenloveStories-b6z	UCeCY1DFxr_tFz5eGYwxlCLg	ok	@abyssfilesofficial-n8i	Abyss Files
 @Forbiddenlovestories-j2l	UCupBDc108MykoOVpToPzGpw	ok		Forbidden love stories
 @ForbiddenLoveStorieTv	UCR6Xz2ba2wQ4Jqok4fEnTkg	ok		Forbidden Love Storie Tv
 @ForbiddenLoveverse	UCfNlsXQGk9bdjCbkKz5CwQQ	ok		Forbidden Loveverse
@@ -30412,7 +30401,7 @@ handle	channel_id	status	current_handle	title
 @ForgottenPlantRemedies-w1d	UC435ZjK83qppr-voQmMqkDg	ok		Forgotten Plant Remedies
 @ForgottenRailroadHistory22	UCmwBI3jGJIvG3wbyjwHFZkg	ok		Forgotten Railroad History
 @ForgottenRealms1234	UCWvzjSXuUFuA8rz3gQ1i2Vw	ok		Forgotten Realms
-@forgottenroots-dc	UCFoeSMJP3vtAlF195Ug4yvQ	ok		Forgotten Roots Bible
+@forgottenroots-dc	UCFoeSMJP3vtAlF195Ug4yvQ	ok	@turkishdefenseworks	Turkish Defense Works
 @ForgottenRootsOfficial	UCTQSKvxmRfb5Z4NoGYSjfBQ	ok		Forgotten Roots
 @ForgottenRoutes77	UCTNZJ2_k_IMM4rJ-nFxOETw	ok		Forgotten Routes
 @ForgottenRulesofficial	UCdohlAIHJOfil9JfrkkwuFg	ok		Forgotten Rules
@@ -30679,7 +30668,7 @@ handle	channel_id	status	current_handle	title
 @fredoldamerica	UCDOaZLIWQC4JeEzFmqtOMmQ	ok		Fred - Old America
 @FredSchank	UCitdDZnEz0uU8Slm8UtSgXw	ok		Fred Schank
 @FredTheEternal	UCIvHiwyn0o7uJ1oztahogCw	ok		Fred The Eternal
-@free_audiobook_180	UCeSyshptk7VGd9WkqXK1E7A	ok		Free Audiobook
+@free_audiobook_180	UCeSyshptk7VGd9WkqXK1E7A	gone		Free Audiobook
 @free_audiobook_2	UCDAnqZ8lmMbtxMRrv8t3ZMQ	ok		Free Audiobooks
 @free_audiobook_231	UCPFQOyTTaW8RmnaNo7Z3UqA	ok		Free Audiobook
 @free_fire_pb07	UCzqnz5aQWl9NjdC2xAxVqgw	ok		Sanju short ff
@@ -31621,7 +31610,7 @@ handle	channel_id	status	current_handle	title
 @FutureSteampunk	UCZ3qYqLH7W2yXpj0vEwLKEw	ok		(FSA) Future Steampunk AI
 @FuturesTech	UCz_Myes574ihap2wmMDd45Q	ok		FutureTech
 @FutureStoriesbyAI	UCE17RazHyHfZ5D6XlgalvxA	ok		Future Stories by AI
-@Futurestoryai63	UCOlF3bsDvpx9snZkdzvN7ag	ok		Future story AI
+@Futurestoryai63	UCOlF3bsDvpx9snZkdzvN7ag	ok	@apankitt	AP ANKIT
 @futurestorytelling77	UCxLHTdpPMciMyx9Xco3xXCQ	ok		Snap AI
 @FutureStructureHub	UCVfcCB3z0BHwj5qwP2A4f9A	ok		Future Structure Hub
 @FutureTaleAI123	UC7iYVOaqQ1i9xPWWW6Smtsw	ok		Future Tale AI
@@ -32061,7 +32050,6 @@ handle	channel_id	status	current_handle	title
 @GanaSunaKyaWorkout	UCh9fkkqOp4HZ_5wzFRy-GQA	ok		Gana Suna Kya Workout Music
 @Gandhi-vs9ug	UCqmI_CAiMJ5SNZQ3mDWNZVw	ok		miniature AI
 @GaneishPrajapatii	UCg1myBaxxI6QYLqlgh0lonw	ok		SCU (Stickman Cinematic Universe)
-@GANESH_REMIX_02	UCEn1KHcIDmH931G08WT3iOg	ok	@sandalscreation	Sandals Creation
 @GaneshGanesh-e5u3r	UCyg6xKXHX3KE6d430epzWRw	ok		AI STORY CHANNEL
 @GanglandChronicles19	UCY6RK3paeHyoY9pTtmDOQMQ	ok		Gangland Chronicles
 @GANGSTERDEEPHOUSE	UCELp4DAvxkoRSMaEt4p0NOg	ok		GANGSTER DEEP HOUSE
@@ -32190,7 +32178,7 @@ handle	channel_id	status	current_handle	title
 @GazzatheGreenPermaculture	UCe_VsggaD1g6vb4xOxKUmuQ	ok		Gazza the Green Permaculture
 @gbafreview	UCjawTpi6AhQrUDZ67rIFfuQ	ok		Global Banking & Finance Review
 @Gbbg-n5b	UCi5CXDkrXBoOPumvbtznYNQ	ok		Gbbg Film Orbit
-@GBBUniverse	UC_Rm81xC_M5Gp81I9Wgf_6g	ok		Gloam, Bolto&Bumblie
+@GBBUniverse	UC_Rm81xC_M5Gp81I9Wgf_6g	ok	@thebillionairetriotimeverse	THE BILLIONAIRE TRIO — TIMEVERSE
 @gbfanfilms	UCl8_UwQMqofp_tahHwsZSng	ok		GBFanFilms
 @gbinh2180	UC-R-guzA7RvtW0H0MJAOvCw	ok		Baroque Echoes
 @GBotOfficial	UCiunki4R44lOsjH97wbu7XQ	ok		GBot Notes
@@ -33388,7 +33376,7 @@ handle	channel_id	status	current_handle	title
 @GodsSaysToday-fb2en	UCjjPFYDwp1nDj9xSQirNSHg	ok		God's Says Today
 @GODSTALK1	UCzNd6sDLslpjDNDy_VbclQQ	ok		GOD'S TALK
 @GodstimeTV-j9h	UC4eQnMwY9hSVLoZstMJ3aeA	ok		EGEDE GOD'STIME TV
-@GodsWhisperNow-R	UC5JIJ53Py3tz9c5_VQ0oWBQ	ok		God’s Whisper Now
+@GodsWhisperNow-R	UC5JIJ53Py3tz9c5_VQ0oWBQ	ok	@cheaterconfessions-r	Cheater Confessions
 @godswordforyoutoday	UCWCICzxlm0I8Dt_L3gsnzXA	ok		God's Word Today
 @Godvion	UC0MWg61k6G7DejbwQcqpIEw	ok		Godvion
 @godwinvincenttv	UCs2GSousJNd2yAPonBT0Rig	ok		godwinvincenttv
@@ -33404,7 +33392,7 @@ handle	channel_id	status	current_handle	title
 @GOFYofficial	UCt-Q8ohH9IcjKwE1gQ7AJkQ	ok		GOFY
 @GoggleFlow-p9e	UChvssrD__P2IrWDnCHQl-cA	ok		VERYRAFILMS
 @goglides.finance	UCi2sEvBWnLimWMgni8FHfxA	ok		Uncle Glyde
-@GogoDeeStories	UCS8mBO1-baalzPP-rv5kM6w	ok		Gogo Dee Tales
+@GogoDeeStories	UCS8mBO1-baalzPP-rv5kM6w	ok	@gogodeetales	Gogo Dee Tales
 @gogodeetales	UCS8mBO1-baalzPP-rv5kM6w	ok		Gogo Dee Tales
 @GOGODRAMA-x3d	UC91Oaq8wM2csAeY1AQbu8Lw	ok		GOGO DRAMA
 @gogolfusa	UC_SutFH4ydEIAT_oz2h7LUw	ok		Go Golf
@@ -33456,7 +33444,7 @@ handle	channel_id	status	current_handle	title
 @goldenbabyworld	UCi8PJ_n80bu4JYu8BThmFZA	ok		Golden Baby World
 @GoldenBillionaireStories-p6x	UCAKkBKP3m6x59vaPJvJIo8A	ok		Golden Billionaire Stories
 @GoldenBlackTales	UCjve68jIi8495UA_yJsgfwQ	ok		Golden Black Tales
-@GoldenBluesCafev1	UCgYNSsgLUi58CjAgO01iPbg	ok		Southern Grace Gospel
+@GoldenBluesCafev1	UCgYNSsgLUi58CjAgO01iPbg	ok	@southerngracegospel1	Southern Grace Gospel
 @GoldenBolero-k4o	UCsqoE4OSgy1q5U8wEWec5CA	ok		Golden Bolero
 @GoldenBrewSessions-b7u	UCQZxHO5RCrAWPgw9kMKB72A	ok		Golden Brew Sessions
 @Goldencabinhomes1	UCMk3rNbtK4nbK7-ylq0RfQw	ok		Golden Cabin Homes
@@ -34246,7 +34234,7 @@ handle	channel_id	status	current_handle	title
 @GTASleeper	UCxsk_DHDd2IOZbRb0-WCTQA	ok		GTA Sleeper
 @gtatipsandtricks01	UC1QQDP1bTPDe2WWfHb91sfg	ok		Grand Theft Auto Tips and Tricks
 @Gtp_gemar111	UCN7lVKdD8E3d0h4LA34omYA	ok		Ai story kids
-@GTSPlay-b6l	UC2Za0CHA5nZa-mkw6cDJImg	ok		GTSPlay
+@GTSPlay-b6l	UC2Za0CHA5nZa-mkw6cDJImg	ok	@giantessgtsplay	GTSPlay
 @GuageNO1Drama	UCE_vxSwCIYMKMP4Qd1tsyTg	ok		瓜哥短剧GuageDrama
 @guardbrosfielddesk	UCP2HuOCArqZtyqrndWtF6Dw	ok		Guardbro's Field Desk
 @GuardedMoments	UC9-IIdffn9Ct2AUo3MZBARg	ok		Guarded Moments
@@ -34623,7 +34611,6 @@ handle	channel_id	status	current_handle	title
 @hangvalto	UC2LlSWtEI0AjsO3FiyTDwfQ	ok		HangVáltó
 @HangVáltó	UC2LlSWtEI0AjsO3FiyTDwfQ	ok	@hangvalto	HangVáltó
 @hanhthi5185	UCW-wiDwg6woQ0YgD6Ac-31g	ok		Hạnh Thị
-@hanhtrinhkydieu889	UCV7HpwQLzJRKrAeZZ0aE7_g	ok	@sapaiplikgame	세상 끝의 삶
 @HaniaAmirOfficialYouTubeChanne	UCVk_3fzpoZa-3TDbu4pXKVw	ok		Hania Amir (Official YouTube Channel)
 @Haniadiy6	UCge-g9S9uiJbNmpDKbQAbhw	ok		Hania
 @Hanianovels12	UCPHxGHrV4ePBrJJJdQd3pug	ok		Hania Novels
@@ -35154,7 +35141,6 @@ handle	channel_id	status	current_handle	title
 @heartfeltofficial80	UCNNYwnPfUjE5Hk34UyHxxkg	ok		Heartfelt Official
 @HeartfeltRomanceStories-j8l	UCFgurKM666qNYRgwlLLm1cg	ok		Heartfelt Romance Stories
 @heartfeltscars	UCDLc2dEN-Q53Vfn_EA6J8UQ	ok		Heartfeltscars
-@HeartfeltStories-l4e	UCrhlxzcZQpNx15wYivTjd1A	ok	@darksilverstories	Dark Silver Stories
 @HeartfeltStories12	UCJzXHx7wCcHaegO_3AH2fKA	ok	@casecama3	CASECAM A3
 @HeartfeltTales88	UCC1MsXlxvTNDxnKvhpDmkjQ	ok		🥇Heartfelt Tales
 @HeartfeltWildWestTales	UCKXKnRpHCplBe-Ynbmc4yqQ	ok		Heartfelt Wild West Tales
@@ -35462,6 +35448,7 @@ handle	channel_id	status	current_handle	title
 @HeraldOfTheImperium	UCEwrNZBdC8rtF-3SztSlvFA	ok		Vox Imperialis
 @HerAlienEyesHFY	UCizSOisyakjxMBvnM4f8-PA	ok		Her Alien Eyes HFY
 @herbalrhythmtv	UCRMAor3HnxkaLCDljyT8owA	ok		Herbal Rhythm TV
+@herben-t3h	UCk0QsBD48qY0cSCNSf7hLoQ	ok		herben
 @Herbert-AI-LAB	UCLjC6xSvXRKR946IuOzXtEA	ok		Herbert AI 開發筆記
 @herbertandloopycartoons	UCmFwAnUTN5bC_entl3qPBeg	ok		HerbertandLoopyCartoons
 @Herberttheentertainer	UCtWqrkjxFrUqwaGmc64pc5A	ok		Herbert the Entertainer
@@ -35683,6 +35670,7 @@ handle	channel_id	status	current_handle	title
 @hfy_en_espanol	UCc7Ls5IPHrVtPXFbEsXIKlg	ok		HFY en Español
 @HFY_en_Español	UCc7Ls5IPHrVtPXFbEsXIKlg	ok	@hfy_en_espanol	HFY en Español
 @HFY_Extraction	UCy55QZJOo8C2Yd_fG4Ckkog	ok		HFY Extraction
+@hfy_sci-fi-geschichte	UCtQ5RmMcUbeZrdYEheu9aEA	ok		HFY Sci-Fi-Geschichte
 @Hfy_Scifi_Legends	UC6V0VhQfaejiA8sAm-SR_Yw	ok		HFY SciFi Legends
 @Hfy_Scifi_SpaceOper	UCaGtlucazbkfx200Qip1bsg	ok		Hfy_Scifi_SpaceOper
 @HFY_SCIFIRedit	UCq7TaSIgreLKFCIj2FY6pyg	ok		HFY_SCIFI Reddit
@@ -37364,6 +37352,7 @@ handle	channel_id	status	current_handle	title
 @HistoverseUS	UCQju1rK4Nsg_TAQ7EAF-WNg	ok		B. Kelly - Histoverse
 @Histraction	UCQi7-ip95Aoaa3BlyQQBnrQ	ok		Histraction
 @Histrofy472	UCB9iQ18OseffSxrae5C3mPg	ok		Histrofy
+@histryaofficial	UCZy1GQOBw1bURQI5GBZLXQA	ok		HISTYRA
 @HISTRYStudios	UCVWOQQDjoD1LSuLRjtp2W9A	ok		HISTRY Studios
 @Históriascontadasdocoração-d8l	UCQcsFZRzq0smlrs__EnLOLg	ok	@historiascontadasdocoracao-d8l	Histórias contadas do coração
 @HistóriasepicasBíblia	UC-A6bLxhBOAMF6UKFCUw9BQ	ok	@historiasepicasbiblia	Histórias Épicas da Bíblia
@@ -38182,7 +38171,7 @@ handle	channel_id	status	current_handle	title
 @HowToMakeGamesWithAI	UC31-ieHeV0CQmrAExN0B6Gg	ok		How to Make Games with AI
 @howtomecm	UCAceM2bfmSUfCwJ03TB2cjg	ok		How To MECM
 @HowToSolvePro	UCpNQFNyc1DjQFGsiXp_ODzg	ok		How To Solve Pro
-@howtothomasyt	UC9DCUkIHJ9Qrgk9hAi6d-LQ	ok	@thomasreviewsyt	Thomas Reviews
+@howtothomasyt	UC9DCUkIHJ9Qrgk9hAi6d-LQ	ok		How To Thomas
 @HowUSAWorksOfficial	UCaLnbKT5zdbnjLMz2no15EA	ok		How USA Works
 @HowWealthGrows	UC0JZ2SG8Nv402Bm0PQL-U6Q	ok		How Wealth Grows
 @HowWeKnowSpace	UCI0FCZm597W7uRufVCwgAOQ	ok		How We Know Space
@@ -38284,7 +38273,7 @@ handle	channel_id	status	current_handle	title
 @HulkStories-h7q	UC92jmfQS4JTTT0CO1hO_U6Q	ok		Anil Animation Ai
 @HulkTheVlogger007	UCF39yAhGT55wLQ0G1dl8CuQ	ok		Hulk : The Vlogger
 @hulku_jiiii	UC-E3o31tj7y3k8IZs5yWIGA	ok		Hulku_jii
-@hulkupromax	UCPw9AdQFOSyZrmaMSQ7y49g	ok		TECH GENERATION
+@hulkupromax	UCPw9AdQFOSyZrmaMSQ7y49g	gone		TECH GENERATION
 @Hulkvideoai-u2l	UCByfQRWefSNcO8-6E2hT_ow	ok		Hulk video ai
 @HullbreakerHFY	UCB1gJv3wfVlbp5C2O9U86yw	ok		Hullbreaker HFY
 @Humair_Ai_Studio786	UCHMO_99rQdfK2SKHVD7ZNMQ	ok		@Humair Ai Studio786
@@ -38670,7 +38659,6 @@ handle	channel_id	status	current_handle	title
 @hyyyparvez	UCmfHAuplJMNUSnjyovot7qw	ok		Ai Motivation videos
 @hyzee-ai	UC2ODUzQNMkQeZWozwrK48nA	ok		Hyzee AI
 @hzbouzy	UCmd2UA9CgspXsIUGVElS3PA	ok		Hamza Bouzy
-@HànhTrìnhKỳDiệu889	UCV7HpwQLzJRKrAeZZ0aE7_g	ok	@sapaiplikgame	세상 끝의 삶
 @Hélène.Marchand	UCPuhfFZ-fNPHgVJMQWdBJdA	ok	@helene.marchand	Hélène Marchand
 @HéroeLegendario-r1t	UC9u2p9HKSnlRoWeRskBgpxQ	ok	@heroelegendario-r1t	Portador del Mito
 @HéroeReal	UCO2NwIHehb3Ru2WKhq9lNGg	ok	@heroereal	Herói Lab
@@ -38685,7 +38673,6 @@ handle	channel_id	status	current_handle	title
 @i.c.y-i.c.y	UCejrf4RFbULODzsovblmGEw	ok		I.C.Y
 @I2msHeritageLab	UCbPdPlPw0xk_LOcE1pGKyoA	ok		I2ms Heritage Lab
 @I_am_oLii	UCWixWw6zy2LZn27WUUExrhg	ok		oLii
-@i_asmrr-i5k	UCJgTyE8duu_3U--6PXlNLog	ok	@tingledoze	TingleDoze
 @i_Hub_Africa	UCEwoByiKuMQfZ84CUvQnAjg	ok		Inspiration Hub Africa
 @iA-ction	UCltGdP5HB4seHhmzmvImDZQ	ok		iAction Series
 @IA_Desenhos_Design	UCDcEc61efDfPdHmPxOWWzGw	ok		Desenhos_Desig
@@ -39862,7 +39849,7 @@ handle	channel_id	status	current_handle	title
 @InWrongShoes	UCHTYJQxI5k6K1YPqKtRy0Jg	ok		In Wrong Shoes
 @InyourDream-m6u	UCFQnNyu_YArI8XBa2cIikcQ	ok		In your Dream
 @inzi_m	UCPsiLpc82nY5kBuf_3UzexA	ok		Why Planes Fly
-@InzyBrother	UC09yUKXCu0oKiZte5kMhmuQ	ok		Zaidi Scary Stories
+@InzyBrother	UC09yUKXCu0oKiZte5kMhmuQ	ok	@zaidiscarystories	Zaidi Scary Stories
 @inzynieriawojny	UCLFF0k9B6u-8MK04_6ys0Dw	ok		Inżynieria Wojny
 @InżynieriaWojny	UCLFF0k9B6u-8MK04_6ys0Dw	ok	@inzynieriawojny	Inżynieria Wojny
 @IonutSabinBalaceanu	UCAhqRyzkuHYfhbanUueEL2Q	ok		Ionut Balaceanu
@@ -40139,7 +40126,6 @@ handle	channel_id	status	current_handle	title
 @IslamicVideoChannel-0	UCVqJcVEPU2PrWGq9H6OEV9g	ok		Islamic Video Channel
 @Islamki-v3s	UC_3ZKXIzb_t7K081pbYuD0A	ok		Islam ki dunya
 @IslamNageeb	UCk4aW-rIU9MIsbQ92FxXi0A	ok		Auto Hub - Islam Nageeb
-@Islamontop-o8q	UC8xW2dZsL7THbKzSGt2Cfig	ok	@muslimahcrafts1	Muslimah Crafts
 @Island-Reggae-Vibes	UCN3iIe2YX36zK89qnpGe_UA	ok		Island Reggae Vibes
 @IslandBassLounge	UCkDdvGcNjX77Pw4CuGPb2_A	ok		Island Bass Lounge
 @islandbyisland	UCDkU_28zu_c8Djy9gvm7eTA	ok		Island by Island
@@ -40482,7 +40468,7 @@ handle	channel_id	status	current_handle	title
 @Jacktech_yt	UCPOr_i8I-YxT4DRsiCTPleA	ok		Jack tech yt
 @JackTheHappyFarmer	UCYKAuqbzVQUHLRYv3swWfbA	ok		The Happy Farmer
 @Jackthommpson	UCTgB5tI7XhuxbOEwt6Wmnmw	ok		Jack Thompson
-@jackverseplay	UC8n30XA5MUdBH-J4smAiNgA	ok	@kageplayx	KagePlayX
+@jackverseplay	UC8n30XA5MUdBH-J4smAiNgA	ok	@aninexushindi	AniNexusHindi
 @JackVsAI	UCKBj5HPTd64zoQmkGNseKUw	ok		Jack Vs. AI
 @jackwilderyt	UCpAbRxQ0sXL03NkKeRf9i0w	ok		Jack Wilder
 @jackyaiflow88	UCCwpoXbu7LvadanMZS-4kiA	ok		JACKY AI FLOW
@@ -41345,7 +41331,7 @@ handle	channel_id	status	current_handle	title
 @JohnJamede	UCWKzfn5ND2yMPHUh2WJJnCA	ok		Ben's Diaries
 @johnjanuary7249	UComgaMMW0dmqerT96tdboYQ	ok		John January
 @johnjonah-w1v	UCx8JymEl0enKe6lZDpJqfQQ	ok		john jonah
-@johnkenn01	UC4n5fIk1IXiHlQt7-aCVZmg	ok		Nova Kingdom Stories
+@johnkenn01	UC4n5fIk1IXiHlQt7-aCVZmg	ok		LITTLE WONDER WORLD! 🌈
 @JohnKo-MoneyStories	UCb-1Uu010ybXppdhVeaTeLg	ok		JOHN KO Money Stories
 @JohnLazyInvestor	UCqn9ot1Bk2e-5fvna3vb0ng	ok		John - Lazy Investor
 @JohnLennontheuntoldstory	UCcej48mz9lDnOrIXNUmLQvQ	ok		John Lennon: The Untold Story
@@ -41395,13 +41381,13 @@ handle	channel_id	status	current_handle	title
 @Jojo_asthetics	UCVzwwEKrRNHVZLPn2Hc9kMg	ok		Pocket Universe
 @JoJoAi_Visual_Zone	UCKHCQVZQ42vDh-U1OvYtHGg	ok		JoJo ai Visual Zone
 @JoJoaiVisualzone	UCIdbisyGS0c4sZ6uYsQzf1Q	ok		JoJo ai Visual Zone
-@jojoaivisualzone-ahmad	UCWC_FMbsrobhd4KnOnFeGzQ	ok		Ah Ah AI VISUAL WORLD
+@jojoaivisualzone-ahmad	UCWC_FMbsrobhd4KnOnFeGzQ	gone		Ah Ah AI VISUAL WORLD
 @Jojolimo	UCUI6rREmcGj6mlONDTTnRNw	ok		Jojolimo
 @JoJoMelodies	UCMfKN6chfLtiYr_gxxcZ8Hg	ok		JoJo Melodies
 @JoJoMoonKidz	UCRu4jRnMLkANNh0fIiNdrMw	ok		JoJoMoonKidz
 @Jojostudio16	UCgorYqMqbLPhR9x02x5M5kA	ok		Jojo Studio
 @jojougc	UC314zKDwk1Z8XKvBmEnoy9Q	ok		Jo
-@jokeblobhq	UCIOBtUaKsj6baJayN7XR6hA	ok		Jokeblob
+@jokeblobhq	UCIOBtUaKsj6baJayN7XR6hA	gone		Jokeblob
 @JokeDOSETV	UCnma708lotQCTCgK5e7_h3A	ok		JokeDOSE TV
 @Jokely-d4l	UC2Tn23H2Dzis25Q_VNnY0Rw	ok		Jokely
 @JokeOrbit2026	UCY5CRSzPbjzAMleiYgGbVWA	ok		Jokes Orbit
@@ -41972,7 +41958,7 @@ handle	channel_id	status	current_handle	title
 @k_nein-t5i	UCCht3h0UsJVPMg0L8o1hIPg	ok		k_nein
 @k_pop_lovers-d4m	UC3-uG5Jo7YaJUCobnDagiLQ	ok		K_Pop_Lovers
 @k_random3	UC3Prc5ZVtIqyFItQazd5lBQ	ok		kiyaxiyh music
-@k_s_vaja_gaming	UCXBnhFdwh4OpI7rMKa1wfSA	ok		k_s_vaja_gaming
+@k_s_vaja_gaming	UCXBnhFdwh4OpI7rMKa1wfSA	ok	@asmr_cutting_video	ASMR cutting video
 @KA-w7d	UC7Ui5j0no26sqcJisbJlD-Q	ok		Kids Animation
 @ka1juwavy	UCfsKPcjzgg2SOxVyypiJmGA	ok		ka1juwav
 @ka8tieandjuliana	UCkjbLiddujOtAPLgSzHogVA	ok		ka8tieandjuliana
@@ -42028,7 +42014,7 @@ handle	channel_id	status	current_handle	title
 @KAfroTales	UC0PYPmHBh8GU2N5rWKjc46w	ok		K Afro Tales by Onyx
 @KageMangaRecaps	UC8RwMApFKye0bAMXA5wAUFg	ok		Kage Manga Recaps
 @kagenami_ai	UCp1MAJ17Yv6LPg_APGxpXiA	ok	@whatifarcadegames	What If Arcade
-@kageplayx	UC8n30XA5MUdBH-J4smAiNgA	ok		KagePlayX
+@kageplayx	UC8n30XA5MUdBH-J4smAiNgA	ok	@aninexushindi	AniNexusHindi
 @kageyume7	UCjO5ieB4WyFmWDgrxEa78WQ	ok		KageYume
 @KageZen88	UCp1D2Rrl5f33a26eGSWYK1A	ok		Kage Zen
 @KaggyInvests	UC2WrHRSdD6m0deMxEBPuf9Q	ok		Kaggy Invests
@@ -42548,6 +42534,7 @@ handle	channel_id	status	current_handle	title
 @KELVORN87	UCfizvuSzijYC4WioIk0GYuw	ok		KELVORN
 @KelvornStories	UCwDBkB6qOvhInoyGamqZQiw	ok		Kelvorn Stories
 @Kelvrosac	UCCPYjwNlAva-WCmY3ZKNxoA	ok		SatoshiCoreNews
+@kelyxai	UCodFT-8q-oO7YhR21EhbCTw	ok		Kelyx AI
 @kemetsaga	UCP-s0fZOWws8mXvU_PnoUGA	ok		Kemet Saga
 @kemetwood	UCQPGLbkWShPI8fvy6bJt9ng	ok		KEMETWOOD
 @Kemi_folktales	UC5ZFC9Dx66TAiYCK4767FNA	ok		Kemi folktales
@@ -42936,6 +42923,7 @@ handle	channel_id	status	current_handle	title
 @kieadmusic2483	UCnAPDA9Uy-HGOo197tnddPw	ok		Kiead music
 @kifruchte67	UCArYKqrk0hT9-oaaiau9m7g	ok		ki fruits
 @kifrüchte67	UCArYKqrk0hT9-oaaiau9m7g	ok	@kifruchte67	ki fruits
+@kigokorocafe	UCwL_zPZYPhxTlNjpYxKLLuQ	ok		Kigokoro Café BGM 〜 季ごころカフェ 〜
 @kigokoroCafé	UCwL_zPZYPhxTlNjpYxKLLuQ	ok		Kigokoro Café BGM 〜 季ごころカフェ 〜
 @kiii.design	UChXJO35pzDodWslXUDVAfbA	ok		kiii design
 @KijaniTimelessTales	UCtsAoAQYmECN3VA7Zi_WEJQ	ok		Kijani Timeless Tales
@@ -43222,7 +43210,8 @@ handle	channel_id	status	current_handle	title
 @Kismetromancecollection	UCWcdYbylUINaB-CMiuwu9tQ	ok		Kismet Publishing
 @kismvity	UCia29eFsi183gXfi8rMpUrw	ok		M & A
 @kisnagarg003	UCtYa020fiBVYgwYtd9Wyhjw	ok		Garg Protocol
-@kissaheadroom	UCkxk4AUheW7Mf2ug3XNwK3w	ok		KISSA
+@kissa.headroom	UCkxk4AUheW7Mf2ug3XNwK3w	ok		KISSA.
+@kissaheadroom	UCkxk4AUheW7Mf2ug3XNwK3w	ok	@kissa.headroom	KISSA.
 @KissaKohaku	UCS7UK4D-BHw3KjsOvHdw_jw	ok		Kissa Kohaku — Rainy Night Jazz
 @KissAndCrypt	UCCgPaDGR99gKTDPcY_1IjVw	ok		KissAndCrypt
 @kissatenjapan	UCe-eJsz4bNPcKFUajIbtSGQ	ok		Kissaten Japan
@@ -43569,7 +43558,6 @@ handle	channel_id	status	current_handle	title
 @Koriora	UCW81MdyyuGKiBqkjinBBgiA	ok		Koriora
 @Korp-Music	UCo4p2kJN1rjvRmpCa9DdZsg	ok		Kørp
 @KorpiAI	UCDVqWZDgEuk5rscckRjlDAA	ok		Korpi Creator
-@kortiqq	UCaa4ttJun8TnXysXhVvqFYw	ok		Mamba to Wemby
 @KorulineTales	UCK7DunotNElolmWzRbsxkFA	ok		Koruline Tales
 @KorvanaStudio	UCZx78BjUXIAl_Vi2gBfUCMw	ok		Korvana Studio
 @KoryoKeeper	UCE8pV2O7lcONcLhluUTbAUg	ok		KoryoKeeper
@@ -44103,7 +44091,6 @@ handle	channel_id	status	current_handle	title
 @lanser9407	UCt_8z7XeoT1avfWgIv8CEXg	ok		Lanser
 @lanskiebaldemor	UCoTTEEyzmRJ9fXv1VPb7ywg	ok		MrThriller
 @LanternandLegend	UCq_I_rJgxDqHRm-EEDvo3dA	ok		Lantern&Legend
-@LanterndLore	UC_7fg9k2yQuPRzpoJpIqTGg	ok	@povbth	POV: Back Then
 @LanternFolktales	UC3XWyfnvsoELqezjDQkwMjQ	ok		Lantern Tales
 @LanternHoursHistory	UCnTAFZ18FVp3UQscYbjz8rg	ok		Lantern Hours
 @lanternhoursleep	UCGSV0WpPJTs73ZXNADjFjuA	ok		The Lantern Hour
@@ -44504,6 +44491,7 @@ handle	channel_id	status	current_handle	title
 @LearnwithFun-h7c	UCx1XKmBMNupRdx9DJMwLZ4A	ok		Wonder of World
 @LearnwithFun1099	UCmyg4wYtFIXStk-1k_oJZfA	ok		Learn with Fun
 @LearnWithHassanAI	UCCUBg0T3J-D8MDnVN4hlvQw	ok		Hassan AI Hub
+@learnwithlee3d	UCA1Bjl6oTFliJ9zHyU5xD3g	ok		Learn With Lee
 @LearnwithLEESI	UCPwe54CyEgsFJamPBQE4h9A	ok		Learn with LEESI
 @LearnWithObscure	UCt2xNMJzh38wBPViAyL3W3A	ok		Learn With Obscure
 @learnwithshahid01	UCJV6njNFhVlH4XrmWXEwSsw	ok		learnwithshahid
@@ -44641,7 +44629,6 @@ handle	channel_id	status	current_handle	title
 @LegendEnginesUS	UC-YTPjME_K6foVGe39uoE_w	ok		Legend Engines
 @LegendenvonHfy	UCHtqFDtFUZAr7pFCONX1z0A	ok		Legenden von Hfy
 @LegendGrandpa1	UCAEprAJpSsLVgTi0SPle4-A	ok		Legend Grandpa
-@legendlevelspov	UCZUjcvKNePntQ387hTKEQnw	ok	@goingratetv	The Going Rate
 @LegendMangaReels	UCBpZPpLiuOW9dbAXBEF4Y_g	ok		Legend Manga Reels
 @LEGENDOFTALES	UC7Oe1fxsA6zUGu4Icmp_U8Q	ok		LEGEND OF TALES
 @LegendofWildWest	UCdhBwMJbgdoWpoUdhgkhjBg	ok		Legends of the Wild West
@@ -45278,6 +45265,7 @@ handle	channel_id	status	current_handle	title
 @Limitless123abc	UCYCV2dx7ExHS5C5crvYTfxQ	ok		Limitless Warriors
 @LimitlessGrowthAudiobook-i9s	UCRQ7FMFjk1jvfeBU3WwMNHg	ok		Limitless Growth Audiobook
 @limitlessm-m6x	UCYMhdPxoJHIjOd1HrDIpGig	ok	@limitlessprayers	Limitless Prayers
+@limitlessprayers	UCYMhdPxoJHIjOd1HrDIpGig	ok		Limitless Prayers
 @limitlesssurfer	UCgBYsoqECcFHuoCuvtRPspQ	ok		Limitless Surfer
 @limliAI	UCeah9hBjcVOH27pIOCXc99w	ok		Limli AI
 @limomovie	UCZKprXn4KeMnQatXSWTcLxw	ok		LimoMovie
@@ -45646,6 +45634,7 @@ handle	channel_id	status	current_handle	title
 @llamyfilms	UCg_nwGiZrukvMfjAbSs5zAA	ok		LLAMY
 @LLe-9999	UCc0xbxm32TdApsrfFggGfKw	ok		LLe AI cover
 @lllxxxxx	UC2VN3KnACH57LPg_DGL_mZw	ok		RevanXL
+@llmanatomy	UC0THCWCG_8bj2QlCaMiicww	ok		LLM Anatomy
 @LLMGenie	UCBmVIMEQ2q9485vJrvnnBCQ	ok		LLM Genie - Powered By NotebookLM
 @LLSCTinyKitchenAi	UCbtk-9INkb-Hk7oCnPMeaeA	ok		LLSC Tiny Kitchen Ai
 @Lluctyrson	UCGsmkdml0i0_mLlIuxP1ybg	ok		Lluc Tyrson
@@ -45892,7 +45881,7 @@ handle	channel_id	status	current_handle	title
 @LonesomeLonghornRomanceTales	UCTY-5PkYU8T7O-SYvwmUJww	ok		Lonesome Longhorn Romance Tales
 @LonestarCampfire	UCTK0O8cV6m31JV5rFl8lk1A	ok		Lonestar Campfire
 @LoneStarLove-o1r	UCwrP6S4TzK36QSoWM6OT7-g	ok		Lone Star Love
-@LoneStarShadows	UCi4NoOOfJEFr2DdM5fDxkFQ	ok		Lone Star Shadows
+@LoneStarShadows	UCi4NoOOfJEFr2DdM5fDxkFQ	gone		Lone Star Shadows
 @LoneTrailHearts	UCwRMVzniRmGgE6ypJLzLWfA	ok		Lone Trail Hearts
 @lonewestfilms	UCWCkk72g99a-yODno7eMSXw	ok		LoneWest Films
 @LoneWolfBot	UCECQgXZXqYTNqelHQ82OaOg	ok		WolfBot
@@ -46398,7 +46387,7 @@ handle	channel_id	status	current_handle	title
 @loveycats3256	UCst9NK1MqP2lkAKcYp-4fbQ	ok		AI Cat Shorts
 @love姗姗	UCtFTxxvmL_t_52MSdw7mPBA	ok		Engineer Revenge
 @Lovidastories	UCLAqVH3O6x4os6tsvEhrhxg	ok		Lovida
-@LovingKingdoms	UCLqz5hkF3k4ael-77Gj7rEA	ok		Loving Kingdoms
+@LovingKingdoms	UCLqz5hkF3k4ael-77Gj7rEA	ok	@ashyyyminecraft	Ashyyy Minecraft
 @LovingLumens	UCjfemzzCZ3_a_RbwByOcLbA	ok		바이낸스 가입방법 7
 @LovingSoulStories	UCB-W5Cv1EiI97orQRysl-ow	ok		Loving Soul Stories
 @LovingThisFood	UCuaKWqVmOWxGnQMaBprHFaA	ok		Loving This Food
@@ -47326,7 +47315,7 @@ handle	channel_id	status	current_handle	title
 @MafiaSecretPalace	UCzIyMa1_3VDN8xwk4cM_o6w	ok		Mafia Secret Palace
 @MafiaSecrets01	UCVQQzVGQtbmQLnQAwZJqPAg	ok		Mafia Secrets
 @MafiaSecretStories-i1o	UC2Emim9KMKLyF2KIXvuFsPg	ok		Mafia Secret Stories
-@mafiashadowstories	UC-Vwqj3PVVdMuvoFu7fGVwA	ok		GiggleRush TV
+@mafiashadowstories	UC-Vwqj3PVVdMuvoFu7fGVwA	ok	@gigglerushtv-j6j	GiggleRush TV
 @MafiasHiddenHeart	UC8hQZn1u2QspoIZ-jFDXcrw	ok		The Mafia’s Hidden Heart
 @MafiaSoundscape	UC_OIFoZWds2cJezfyIzZavw	ok		Mafia Soundscape
 @Mafiastale	UCbg6QI2-B-tlmCANJbtNvTA	ok		Mafia's Tale
@@ -48528,7 +48517,7 @@ handle	channel_id	status	current_handle	title
 @matjikmedia	UCfPy5kG4GdsoPO45y9e0qcA	ok		Matjik
 @matlodiacau	UCyKG5SxfcJxgFuj5qXSSdVg	ok		Mật Lộ Địa Cầu
 @matngotreview22	UCS6cxxOBg8Uu91pBDtur8Cg	ok		Mật Ngọt review phim
-@matriarch011	UCDeBAt3VXbmaVMoLWceBMQA	ok		Dark Lord Perspective
+@matriarch011	UCDeBAt3VXbmaVMoLWceBMQA	ok	@imperium.media01	Imperium Media™
 @MatriceProTech	UC1C34Q0QXjPxRg1tuGK-lZg	ok		Vettore Scientifico
 @Matrix_Ai3.0	UC27uYAvaJpi7iXIwfzkpkNg	ok		Matrix_AI_3.0
 @MatrixAI-r3f	UCM_vl2AdizoQDJ3S_HrV4IA	ok		Matrix AI
@@ -49139,7 +49128,6 @@ handle	channel_id	status	current_handle	title
 @melodyrockproject	UC-ziHqbBHSvrpkMuBURVX_Q	ok		Melody Rock Project
 @Melodysaurus	UCI2OcPw0uFXhUvCDCM6WA7Q	ok		Melodysaurus
 @MelodyTales-ch	UC9tMbCdv6-rtlNftEQwjTOQ	ok		Melody Tales
-@MelodyVerse-v8s	UC9BA88s0867jGn00wvIF-HA	gone		MelodyVerseOfficial
 @melodyvisuals_channel	UCifDucv3-X-17fptQ6OECig	ok		Melody Visuals Channel
 @melolotl	UC7wvv8CP2y6dtKo7JEz8-Iw	ok		Melolotl
 @Melon_mint_a	UCJ5gwU6jJO9_r15oy78Ayyg	ok		Melonmint
@@ -50094,7 +50082,7 @@ handle	channel_id	status	current_handle	title
 @Mildwavee	UCQjYfwwJU1sfyKfGI18lrhA	ok		Mild Wave
 @MileHighVibz	UCsG8SZMb-zUwmm2Z5YecB1A	ok		Kimberly Archuleta
 @milelulic-j9k	UCheE4qd9MzEAp63co7ilhVQ	ok		Mafia Crown Stories
-@MileLulić-j9k	UCheE4qd9MzEAp63co7ilhVQ	ok		Mafia Crown Stories
+@MileLulić-j9k	UCheE4qd9MzEAp63co7ilhVQ	ok	@milelulic-j9k	Mafia Crown Stories
 @MilenaStories-j4e	UCf9dN0XnKq1b33vN-myl_Pw	ok		Milena Stories
 @MilenaWiseAdvice	UC9y6WU3NF-my6HSZn9_swXA	ok		Milena Wise Advice
 @MilenDoychinov	UCZA3DpYtTaBoHJeGo_mQg1A	ok		Sonic Mind AI
@@ -50332,7 +50320,7 @@ handle	channel_id	status	current_handle	title
 @MindmirrorPOV	UCvnQxdIWd2H44BHH3ahoCBQ	ok		Mindmirror POV
 @MindMomentum-x2o	UCuhtRWjCHorgMS8oIMCH_0A	ok		Mind & Momentum
 @MindMorph121	UCCLDGLrd2-90dfhuDL1Ukzg	ok		MindMorph
-@MindMotionA1	UCFnfpog_zpQ_fO9MA5G97kA	gone		Mind Motion AI
+@MindMotionA1	UCFnfpog_zpQ_fO9MA5G97kA	ok		Mind Motion AI
 @MindMythologySleep	UC8ftLeZrmVTgy4b1ABvAdsA	ok		Mind Mythology Sleep
 @MindMythsWithGracie	UCSGzgA566BPb0oe3riwBbYQ	ok		MindMythsWithGracie
 @MindNest01	UC31zIhseeMBab_RahCpQ_uQ	ok		MindNest
@@ -50407,7 +50395,6 @@ handle	channel_id	status	current_handle	title
 @MindToonsVN	UCIIjE-YqfaiXRGPHesq2yBA	ok		MindToons
 @Mindtouchingdstories	UCW9hrJVTpjRICQIr-H7ANuA	ok		Mind Touching Stories
 @MindUnlocked-n7n	UCQhWkb_RfA66pZLg8Ps8Gmw	ok		Mind Unlocked
-@MindUnlocked-w4	UCarqnQWdSlWSt6V-lR7ZnnA	ok	@aurafootball67r	Aura Football
 @MindUnlockedFacts-d8n	UCf4ZSaL96FglcMr2ugT2Msw	ok		Mind Unlocked
 @MindUnpacked1	UC-HM5tAXai-9nT1R_0Ite9A	ok		MindUnpacked
 @mindveilpsychology-q9h	UCqAHED9pAj81_9AK6gZHWEw	ok		Mindveil Psychology
@@ -50664,7 +50651,7 @@ handle	channel_id	status	current_handle	title
 @minipets7	UCfDLPUVvzScnsn7ygxpjnxw	ok		Mini Pets
 @MiniPuffWorld	UCSCdVAwvf-fMcgRmZPmkLlw	ok		Tiny Miniatures Kitchen
 @MiniRasoiGhar-p9u	UCvpVHklrKPzxXjt8EbGZtBQ	ok		🏡 Mini Rasoi Ghar 🌿
-@minirestoration_garage	UCCsIdUJYeLitH7xAbrN1Y0w	ok		Mini Restoration Garagee
+@minirestoration_garage	UCCsIdUJYeLitH7xAbrN1Y0w	gone		Mini Restoration Garagee
 @MiniRomanceRipple	UCrOLiUHfQ722l3u9S_4igoQ	ok		Mini Romance Ripple
 @Minisaga2	UCeudxIz9DgQ5vhoxQ4OSmSg	ok		Minisaga
 @MiniSeries-fafa	UCSZkqMyW0Nq8fHpZUCdYLNA	ok		Mini Series Drama
@@ -51059,7 +51046,7 @@ handle	channel_id	status	current_handle	title
 @mobarchivee	UCqrqL-2THAIghBNDbqIT7Ug	ok		Mob Archive
 @mobdry-r7t	UCq0kAC557DFEraIhzr8uRDw	ok		WOWORA
 @mobecmedia	UCWhCDc5kYaaejMeIjUl_X6w	ok		Mobec Media
-@MobilePrivacyLab	UCqERMuyxtVP0mdMCFpv1oOg	ok		Mobile Privacy Lab
+@MobilePrivacyLab	UCqERMuyxtVP0mdMCFpv1oOg	ok	@quizmosquito1	Quiz Mosquito
 @MobileRedline-t9g	UCtj9I2CQC6uub1xBSHwyHuQ	ok		Mobile Redline
 @mobiletech0112	UCNoUVtPp33uV4Ax5SU94PYg	ok		Mobile Tech
 @mobita7	UCpkgaZQ2oVdzIiaZabrTbJQ	ok		mobita
@@ -51179,6 +51166,7 @@ handle	channel_id	status	current_handle	title
 @MohanDas-cd3he	UCOnRV2cRKecbAP-6GJQuEKw	ok		Mohan Das
 @MohanlalAIUniverse	UCc2UgQnKwDf4AUIVr9cvgSg	ok		Mohanlal Ai Universe
 @mohantyblogs	UCUIP5d0ImfZ7yN95yug39ig	ok		Uttam Mohanty
+@mohanunveiled	UC5yNaMnJP46g6gN0A9rStKA	ok		Mohan Unveiled
 @MohdHamza-j8m	UCEPCOg1rHXlMsC6GPWVs5MQ	ok		​Pixel US
 @MohdHasan-c4i	UCnnBerA8qz2cfZX-eERkYAQ	ok		bhojpuri song 44
 @MohdNadeem-v5p	UC6RezFi_X_L-Gt8dGrUm_Mg	ok		Nadeem Rehman
@@ -52776,7 +52764,7 @@ handle	channel_id	status	current_handle	title
 @musguess	UCncPQ1v29X1Hyfof9nUyPaw	ok		musguess
 @MusharafHussain-y3o	UC1FXD4mrv16vFtNu5KApzsQ	ok		Agri classic rock
 @MushfiqRahid_93	UCgEHSguVxw5Y0io7Fu0_flg	ok		Mushfiq Rahid
-@mushroom_gamingyt82	UCtJlfqelZ19SfwFxA2zqMSg	ok		bloop
+@mushroom_gamingyt82	UCtJlfqelZ19SfwFxA2zqMSg	ok	@bloopidkf	bloop
 @MushroomLegion89	UCKcUZNqUm6oZ3ThYwwP0qRA	ok		Mushroom Legion
 @MushusAfricanTales	UCuJaG2Nb2dIBipFbD14y7KQ	ok		MUSHUS AFRICAN TALES
 @MUSIC-AND-SONGS-ai	UC3Q1VE_Kb519P26XMxiJ_cw	ok		MUSIC-AND-SONGS
@@ -53039,7 +53027,7 @@ handle	channel_id	status	current_handle	title
 @MyBorderlessMelodies	UCc9EmRqbYXYtXIutIBZQ5LQ	ok		Melodies Without Borders
 @MyBotHasADesk	UC6zIQEO3d7mUpOn_vSIPduA	ok		My Bot Has A Desk
 @MyCalmFlow	UCRYMaTtqXFcX4_skNE12qfg	ok		CalmFlow Sounds
-@MyCamp-6p	UCkjb7l7YOmonDvazSI11Y-Q	ok		Ghibli Drama
+@MyCamp-6p	UCkjb7l7YOmonDvazSI11Y-Q	ok	@merlin-adventure	Merlin
 @MyCareersFeed	UC82XnCCKT3VtJYlElUu7N0Q	ok		MyCareerFeed
 @MyCatCasper	UCQRPKbXYcKyoZoVJKx1CX1w	ok		My Cat Casper
 @mycatpets	UCFZ7_k73qsix_pwAHj_UgGQ	ok		Mycatpets
@@ -53185,6 +53173,7 @@ handle	channel_id	status	current_handle	title
 @MysteryDecoded-o9n	UCRU1eWls3A5vxQk5-tpyvwg	ok		Mystery Decoded
 @MysteryDiscoveryVault-k3f	UC0PjPEUNzYLchKx27Ygt6rA	ok		Mystery Discovery Vault
 @MysteryDoseTV	UCtJ7sB15Z4Ij3gvWHtGcCww	ok		Mystery Dose
+@mysteryfactpoint	UCysmmZM7kSm2_W7EqFKY-qg	ok		Mystery Fact Point
 @mysteryfiles69	UCKOfmEElm6T1Cca51A7KH8Q	ok		@Mystery_files
 @MysteryForSleep	UCxfImIpvt7XKalXMvw1sV3A	ok		Mystery For Sleep
 @MysteryGyan-n9j	UCS-RLKNrsf7sAWAgiuu33iw	ok		Mystery Gyan
@@ -53221,7 +53210,7 @@ handle	channel_id	status	current_handle	title
 @mystic.dreamlands	UCW4uHoMHydXW5hwgjIzzybg	ok		Mystic Dreamlands
 @mystic_divinejbp	UCbevA--Hok-dtDWxBRvFIcw	ok		mystic_divine
 @Mystic_Highlands	UCnCP2c80kUpChnfU3dz4vcg	ok		Mystic Highlands
-@Mystic_journey09	UCBZ_KbdC_QBil3Rh8Y7Qh-w	ok		Mystic_journey
+@Mystic_journey09	UCBZ_KbdC_QBil3Rh8Y7Qh-w	gone		Mystic_journey
 @mystic_kahani07	UCvpiHZ1Do7xJLse4TEOBoBg	ok		Mystic Kahani
 @mystic_lofi_dreams	UCOk26g85Czm3TvHVLG8CY3A	ok		LoFi Reverie
 @Mystic_Swamp_Trips	UCOl5Ons_Bx8IhmN7nvIl-Lw	ok		Mystic Swamp Trips
@@ -53271,7 +53260,7 @@ handle	channel_id	status	current_handle	title
 @MysticRealm-A	UCShBNtdQTOLuHnpya-60jLA	ok		Mystic Realm
 @MysticReggae	UC-OyOpHJtOw5blA6z5w_nlg	ok		Mystic Reggae
 @MysticRomanceHeir	UCh7ULiLZhltB85F74rbiBdw	ok		Mystic Romance Heir
-@mysticroseproductions	UCNCK0wH162a213kB1ffDw8Q	ok		Mystic Rose
+@mysticroseproductions	UCNCK0wH162a213kB1ffDw8Q	ok	@catholiccinemaofc	Catholic Cinema OFC
 @mysticshadow28	UCeqGlO2EPQnSdUFYwFFTVvg	ok		MoonFire The Cat
 @MysticSideofFlowMusic	UCBOvrpjjZRMEqxpcB-iHMMg	ok		Mystic Side of Flow Music
 @mysticstoryhousestudio	UCOj5s5MQ7KKpvqTAeFZnUfg	ok		Mystic Storyhouse Studio
@@ -53870,7 +53859,6 @@ handle	channel_id	status	current_handle	title
 @naSHImanyv	UCd3gRQTvRzKtYdJ-LO64mtg	ok		naSHImanyv
 @nashsido8396	UCitEtiyoMGp9I1jzH90dxPg	ok		African stories by sido
 @NashvilleDreams-7	UCwH3M33DaUUH3K73KV1GBYA	ok		Nashville Dreams
-@NashwaTrurky	UC7RCJFNLnPB4a9fVFusqftQ	ok	@kenjiexplainslexus	Kenji Tanaka Lexus
 @nasilyaparizz	UCzE6xgxxBlU9MmWskAQChRg	ok		Nasıl Yaparız
 @nasimvlog-y4b	UCsdAKeedFAd6CTl3k0swknA	ok		Nasim vlog
 @Nasirali19080	UCSVSmK5vKBkwYiOjDlAdbug	ok		Ai Auto studio
@@ -53917,7 +53905,7 @@ handle	channel_id	status	current_handle	title
 @NationsRetoldHistory	UCVpIgutq67HS_HTyhH4Qr_w	ok		Nations Retold History
 @NationsStoryline	UCxDjX0PyZ9EMS4CsOc70wXQ	ok		Nations Storyline
 @NATIONSTHEORYYT	UCGXbCAAHvqj5sxFdiKi0-8g	ok		NATIONS THEORY
-@NationVsNation-i5z	UC70WWZ6f4KhWqBDHouob4qA	ok		NationVsNation
+@NationVsNation-i5z	UC70WWZ6f4KhWqBDHouob4qA	ok	@kingsoftheglobe-i5z	KingsOfTheGlobe
 @natiroots_26	UCWUVoMxl3ly-NQKsH6GdS-Q	ok		NatiRoots
 @NativeAfricanTales	UCdnn7_2tB-F5_X_ZBK018oA	ok		Native African Tales
 @NativeAmericanFluteJourney	UCyN7a8Tmil-v2bHOstxDPHw	ok		Native American Flute Journey
@@ -53981,7 +53969,7 @@ handle	channel_id	status	current_handle	title
 @natureismytherapy8459	UCQTznC4OW93pTFapkaYAHCg	ok		Nature is my therapy
 @NatureLabExplained	UCwn73rG2bqQZQ85WK3ghsgA	ok		Nature Lab Explained
 @NatureMeditationAmbience	UCr9vApjNJqTB9gp2zEhjg3g	ok		Nature Meditation Ambience
-@naturemorph-v4k	UCHoOVSpTfEnpmWKUzx1MG2w	ok		Nature Morph
+@naturemorph-v4k	UCHoOVSpTfEnpmWKUzx1MG2w	gone		Nature Morph
 @NatureNode2100	UCH-CCHHqyVcHErZs12mAYPQ	ok		NatureNode2100
 @NatureRebuilt	UCjmNGY-Rmsm0kEgNCanFZXQ	ok		Nature Rebuilt
 @Naturesaikitchen-r6p	UCXaPGqhO8-ljJbTdl_E2LRQ	ok		Nature's ai kitchen
@@ -54817,7 +54805,7 @@ handle	channel_id	status	current_handle	title
 @NezlomnéLidstvo	UCtIKggFCKCrpalt-LhvJFKw	ok	@nezlomnelidstvo	Nezlomné Lidstvo
 @nfaimusic	UCHO2j-fmJngehWH7qMNfNwQ	ok		NF AI MUSIC
 @NFLAgedStories	UC3ny92co7Sxk86b1StMTOJA	ok		NFL Aged Stories
-@NFMkidsword	UCZaTPq6UgFa0RGEsRqbs7Ag	ok		NFM Kids World
+@NFMkidsword	UCZaTPq6UgFa0RGEsRqbs7Ag	gone		NFM Kids World
 @nfsmotorsport	UCjirBmtJM0eRUqY9DrQjR6g	ok		NFS MOTOR SPORT
 @ngamcuocsongquanhta	UCS329gsHH6mSiSXZ_xy5GvA	ok		Ngẫm Cuộc Sống Quanh Ta
 @NGanimationCr	UCwut-KGv2ZSGrHo92JU6zpw	ok		NGanimation
@@ -54850,7 +54838,7 @@ handle	channel_id	status	current_handle	title
 @nguyenvhop-j5g	UCmni3wcIuDpQnjVKB-Wx3hQ	ok		nguyenvhop
 @nguyethoang5982	UC5LASIZ1_ZHZa3pi8KLAp5g	ok		Nguyệt Hoàng
 @NguyetQuyPhi	UCNvCHnV-1VW3q0z_AxF1O-w	ok		Nguyệt Quý Phi
-@ngườikhôngtênmusic	UCq4IQGigsC2JrpHN9IXdu9Q	ok		Người Không Tên - Music
+@ngườikhôngtênmusic	UCq4IQGigsC2JrpHN9IXdu9Q	ok	@nguoikhongtenmusic	Người Không Tên - Music
 @nhac_ai_8x	UCQreQ8jkwHfrxJC2V8aTVEQ	ok		Nhạc AI Cover
 @NhacCuaBanYou	UC-NYgP9pyFrWJ6rxCcq7QrA	ok		Nhạc Của Bạn
 @Nhahatnhotuyetvoi-vv5jr	UCspJGXz657TUr-WCzIKv1Qw	ok		Funimation Frenzy
@@ -55171,7 +55159,7 @@ handle	channel_id	status	current_handle	title
 @NiteshAIFilm	UCfv_ZaAfXCZKkcl3Eas6HmQ	ok		Nitesh AI Film
 @NiteshBuildCraft	UCUOl1wmQcCvpPudGG3yco3A	ok		Nitesh BuildCraft
 @NiteshNayak02	UCIk__r_5wBabO0LymbA88-Q	ok		Nitesh Nayak
-@Niteshparve	UCZ485iEfW52UDBFZdN1cm_w	ok		WoodVerse AI
+@Niteshparve	UCZ485iEfW52UDBFZdN1cm_w	gone		WoodVerse AI
 @NitinDecoded	UCBJ1TcNRHi_JO28UKF7Mxdw	ok		NitinDecoded
 @nitinkatam	UCNYOQpyNWEBcA1VSkvoSPjw	ok		SAVING THE BABY
 @nitinsharma0341	UCza87Bk8tnzr9jxyaISNThA	ok		AI Creation World
@@ -55403,6 +55391,7 @@ handle	channel_id	status	current_handle	title
 @noirafterdark70	UCqPnqEagW0Vv5kDExlR-stA	ok		Noir Afterdark ’70
 @NoirAudioSociety-i	UCZ7m6FKIWeQ1Feg5vK_MKiQ	ok		Noir Audio Society
 @NOIRBOLDEN	UCL_Thx66xntU77NMAu76-gQ	ok		BYBOLDEN.
+@noircafesessions26	UCxxZYEizMZCRnQudfz_DswQ	ok		Noir Café Sessions
 @Noircafésessions26	UCxxZYEizMZCRnQudfz_DswQ	ok		Noir Café Sessions
 @NoirCatLounge-sgt	UCr3oPy1Own-i7tps9EmcOFg	ok		Noir Cat Lounge
 @NoirCrown_Studios	UC3cds3KazkClGMJwyV0PYog	ok		NOIR CROWN STUDIOS
@@ -55801,7 +55790,7 @@ handle	channel_id	status	current_handle	title
 @novae_official1	UCK4BKqxyCoRnbWA8pclCxPg	ok		novae
 @NovaElis-v9i	UCiwxVk74SxG4BhgPp3_0Lwg	ok		Nova Elis
 @NovaExMachina	UC8XU2LbcfzuQiR7mZMK-AWQ	ok		Nova Ex Machina
-@novaexplainstv	UCPW7iAc_NHqjsSqLXa4-tIg	ok		Jesus Devotee
+@novaexplainstv	UCPW7iAc_NHqjsSqLXa4-tIg	ok	@jesusdevotee	Jesus Devotee
 @Novafivemusic	UCDI6X-ycZEw1GhCYQhDNs9A	ok		Nova5
 @NOVAFRAME-1	UCor2Qji9k-5WTvetRnGmqMw	ok		NOVA FRAME
 @novaframe-q7p	UCSZi21poRxu8TvyoLO_0o_w	ok		NovaFrame
@@ -56082,7 +56071,6 @@ handle	channel_id	status	current_handle	title
 @nvwangduanju	UCLS12ybEs35MlfhzUjxVNTQ	ok		Queen Theater
 @NWXpranks-f5	UCLzK5SO3RonKRXuhfeLlGLw	ok		NWXpranks
 @NXGNVERSE	UClmj01rcmmly6UGgCb8we4Q	ok		NEXTGEN VERSE
-@nxhaiedits	UCMPApK4QOjpjKJuqyXtzB-Q	ok	@nxhyapayevren	NXH YAPAY EVREN
 @nxhyapayevren	UCMPApK4QOjpjKJuqyXtzB-Q	ok		NXH YAPAY EVREN
 @NxloopAiASMR	UCrKVpLz40VNfcYvF3E4N-qA	ok		Nxloop Ai ASMR
 @nxni.builds	UCRB3vpelRjOQm8K5c4PnQ0g	ok		nxni
@@ -57058,7 +57046,7 @@ handle	channel_id	status	current_handle	title
 @Onesownstyle-d2k	UCXmkr4TKJPIaAfEaVV8iiYg	ok		One's own style
 @OneSpiritSound	UCNB9udJ5m6-4x9CPp_wD48Q	ok		One Spirit Sound
 @onestepdeepertv	UCKJwuzrKA2YVC52itVZowEw	ok		One Step Deeper
-@OneStepSuccessStory	UCKJwuzrKA2YVC52itVZowEw	ok		One Step Success
+@OneStepSuccessStory	UCKJwuzrKA2YVC52itVZowEw	ok	@onestepdeepertv	One Step Deeper
 @OneStory-c5u	UC--rq5-mPMIj1Vx1BXdir0A	ok		Fantasy Sleep
 @OneStory-s5j	UCwfgyRwvpUFSCV_OG9N8rSQ	ok		One Story 4.8M
 @onestory-x8b	UC_IRCRnj5eI_rlIdl7gr4Jw	ok		one story
@@ -57540,7 +57528,7 @@ handle	channel_id	status	current_handle	title
 @OroNyxYT	UCm3fcKQOtlOcHeCQtrAqLIQ	ok		OroNyx
 @OrpheusMusicProject	UCVohHZMNYYU32WH_DDurJ-w	ok		Orpheus Music Project
 @OrrinCapital	UCxmDrGHpQ9PrivTP1IgnxsQ	ok		Orrin Capital
-@orsonwild1	UCtQurlDuRQA-XkTyD5erNxQ	ok		Orson Wild
+@orsonwild1	UCtQurlDuRQA-XkTyD5erNxQ	ok	@warfrontanatomy	Warfront Anatomy
 @OrthodoxElders	UCq73MODa8cDCQgrD1DZkK3w	ok		Orthodox Elders’ Wisdom
 @OruTalesOfficial	UCZkZEIh1FPq6vRDGFIGc0oA	ok		OruTales
 @Orvak-Official	UCIXeDa2HNDwDTbyJ4qx53GQ	ok		Orvak
@@ -58171,7 +58159,7 @@ handle	channel_id	status	current_handle	title
 @PartyTunesOfficial	UC7Zn4laodB7rLEo9as21JSg	ok		Party Tunes
 @ParutaKolap	UCGvwI_vwRj1FRTiuLougN1g	ok		ParutaKolap
 @parutoons	UCVbgcHvSgWg0VgB-6S1XImQ	ok		Paru Toons
-@parutoons11.11	UCVbgcHvSgWg0VgB-6S1XImQ	ok		Paru Toons
+@parutoons11.11	UCVbgcHvSgWg0VgB-6S1XImQ	ok	@parutoons	Paru Toons
 @Parvesh-Rajput1	UCRUufrtFJeKtYjpOpFmMnJQ	ok		Parvesh Rajput
 @ParvindKumar-c6y	UC1JzDZJ_REcywCPyDiV8dSw	ok		mast movie no fake
 @parwez-z6x	UCuXkPYaK8BTk8EoNFXJdbGQ	ok		Parwez Nawaz
@@ -58193,7 +58181,6 @@ handle	channel_id	status	current_handle	title
 @passadoreimaginadoia	UCxBz5EC_9xf3U4jBv7F-lSA	ok		Passado Reimaginado IA
 @passaporteheavymetal25	UC5AEX4HXtCP3CCGuutnmp0g	ok		Passaporte Heavy Metal
 @passchillin101	UCP4FA81vm8eWir6SSY6UB-A	ok		Chilling 101
-@passedaway-z6z	UCdTiQhPYLHd1BKnP0GzGVeQ	ok	@lostcelebrities-h5u	Lost Celebrities
 @PassedEchoes	UCyHehkw__Pv8hEcmqoX79tw	ok		Passed Echoes
 @PassingLivesTheatre	UCaMgVM-7evOnB34852DgMEw	ok		Passing Lives Theatre
 @Passingrain123	UC8q9g9hiIVhnb-zKNZmNUGQ	ok		Passing Rain
@@ -58824,7 +58811,7 @@ handle	channel_id	status	current_handle	title
 @PhaZeMuseum	UCq_VR19TIUO9JrK65F8bGhA	ok		PhaZeMuseum
 @PhDStickman	UCyyoPL3c8mXFHpuwWjZNE-g	ok		PhD. Stickman
 @Phenomica11	UCWPF4FHucuyBICqk64hARcw	ok		Phenomica
-@philia-f1t	UCTVFBBuEmpw0_AI1gF-WVDQ	ok		Night Syntax
+@philia-f1t	UCTVFBBuEmpw0_AI1gF-WVDQ	ok	@nightsyntax8	Night Syntax
 @PHILIPDIBOSATV	UCi7M8Q7cCs1_zlkXUKYiaPw	ok		PHILIP Ai STORIES
 @PhilipFolkTalesTv	UCjCmpye5j2Rw_O-QJOMgljw	ok		Philip FolkTales Tv
 @PhilipG-BlackChronicle	UCnv_Hx2_kJuamSe9Gqz_4ig	ok		Philip G - Black Chronicle
@@ -58859,7 +58846,6 @@ handle	channel_id	status	current_handle	title
 @PhimNgắnAI-k5u	UCPLoOjImxPbOQh0yIUL7iNg	ok	@phimnganai-k5u	AI Short Films
 @Phinaromancelibrary	UCeQWUeaRZLOzxT_Cg4LUlnQ	ok		Phina's Romance Library
 @PhinSengheang-l2h	UCfsaGMK5iXNPVZwbNmQbhZQ	ok		Divine Vision AI
-@PHIROMMusic	UC04b0JXmWk1dVvHHJz5KwhQ	ok	@mmfrish	Mr Frish
 @PhiTribe	UCRlVn1LGudrEuHpKBADSj9w	ok		Phi Tribe
 @phnxbae	UCi9eSbl07o0akX_oBhrBgYQ	ok		Phoenix Bae
 @phoebe-cb-zen	UC56RRC5nimlk-xG92Jxoj5g	ok		phoebe-cb-zen
@@ -59253,7 +59239,7 @@ handle	channel_id	status	current_handle	title
 @planet_sappho	UC7rU4-VqKrVgmmA86nhMMdg	ok		Planet Sappho GL
 @planeta.emfuria	UCCr2uIxLkU3_-Aw1U3Y3ljQ	ok		Planet Strike
 @planetadescubierto01	UCm7P10AYS57dH0rhYzU2bOg	ok		PLANETA DESCUBIERTO
-@planetaextremo07	UCicUr3J4sZp6_esfZcEfkVw	ok		Planeta Extremo
+@planetaextremo07	UCicUr3J4sZp6_esfZcEfkVw	ok	@relatosdeloeste01	Relatos del Oeste
 @planetafantastico-suh	UCnmKXbwlz-in8LQXbfS9i2A	ok		Planeta Fantástico
 @planetai217	UCZr6uNPwhL90Z-z4IqKW-nQ	ok		Planet Ai
 @PlanetaLetalHFY	UC7jR_fWAVw75CJtm807_WyQ	ok	@livrodeocorrenciasoficial	Livro de Ocorrências
@@ -60304,7 +60290,7 @@ handle	channel_id	status	current_handle	title
 @primalpredatorx	UCyYsNlCKy_hyOrLV7_wIkGg	ok		Primal Survival
 @primalproblemlab_tv	UCEMmVrSJKifEjuM4IcA2PGw	ok		Primal Problem Lab
 @PrimalPulsePlots	UCPBs5a2gjN1z5SUy09YSmWA	ok		Primal Pulse Plots
-@PrimalSignalsTV	UCq4uHVNFdbo02tm7Wm33aVg	ok		Primal Signals
+@PrimalSignalsTV	UCq4uHVNFdbo02tm7Wm33aVg	ok	@pawzy8	Pawzy
 @PrimalSketch7	UCpaC15pNEoUtf2rLZqpfsUA	ok		Primal Sketch
 @PrimalTales-v7o	UCFSgV33HQVh0Q6Vzba_V2Ig	ok		Primal Tales
 @primaltoon-01	UCtIys1HzYqFPbKVk5SSqHpg	ok		PrimalToon
@@ -60317,6 +60303,7 @@ handle	channel_id	status	current_handle	title
 @PrimeAbode	UCLJsaxkyX4AH9_1fK9G7dMA	ok		Prime Abode
 @PrimeAIMind	UCHKzqTyKtv3BZDu7LxZj6qA	ok		Prime AI Mind
 @PrimeAIMovies	UCmR50SkWedDhHEfNwTR3NOw	ok		Prime AI Movies
+@primeauraeditz	UCmX9cz8CE4q9ybFSkITBvDw	ok		Prime Aura
 @PrimeAutoClub1	UCCgUGFgZCgMrn88foJVaFPg	ok		Prime Auto Club
 @PrimeBeatRhythm	UCty7y3w1jvebfnD8utGZiFA	ok		PrimeBeat Rhythm
 @PrimeCaptainHFY	UCg4LVt2vIcM2pXWLl5zs0xA	ok		PrimeCaptain HFY
@@ -61165,7 +61152,7 @@ handle	channel_id	status	current_handle	title
 @PursuingAi	UC3P0rlhvB3IFda41lb77EHg	ok		Pursuing AI
 @PursuitSignal	UCsjoawJ-jQxVwqUAT7d3LiA	ok		Pursuit Signal
 @pusatelektronik990	UC7qtJZmCtEmg4d8AAK9FN2Q	ok		PUSAT ELEKTRONIK
-@pusgamotivation	UCMU1JmmwaLQfGDnAghNo1ig	ok		Epic Kindom Movie
+@pusgamotivation	UCMU1JmmwaLQfGDnAghNo1ig	ok	@epickingdommovie	Epic Kindom Movie
 @PushkarRajThakurofficel-t1l	UC2VIA6AmBNyyeMQP8cYgQUA	ok		PushkarRaj Thakurofficel
 @pushpakdocs	UCp93gxV4lnc9TIeY08z_1cA	ok		The Pushpak
 @PushpamTech	UCzStWkugyyrIfjyEv3L3nuA	ok		Pushpam Tech
@@ -61441,7 +61428,7 @@ handle	channel_id	status	current_handle	title
 @QuickTale-d6e	UCaBir9E-P2yGUz1_XfhzYmQ	ok		Quick Tale
 @QuickTales-y7z	UCGW773tQYXycf8AtRV-w4IA	ok		QuickTales
 @QuickTalesDrama	UCEkeEdSCoTl6jZRFP9xwkVw	ok		Quick Tales Drama
-@QuickTechExplainer30	UC028rjhHl_gAqPyoRRgQk4Q	ok		Quick Tech Explainer
+@QuickTechExplainer30	UC028rjhHl_gAqPyoRRgQk4Q	ok	@techtech3030	TechToch
 @QuickTheater	UC_TT5MQgHW8Hf7Q2wOzrsJQ	ok		Quick Theater
 @QuickThink98s	UCRPAVu8NNtiv5FY0914ftbg	ok		QuickThink98s
 @quicktipsbysara	UCzBq5YHmfLLJsR8OmDHK53g	ok		quicktipsbysara
@@ -61848,7 +61835,7 @@ handle	channel_id	status	current_handle	title
 @ragyan-i9i	UCjDazP1TtoFYsPjatddr-Bw	ok		らぐやん
 @rah-e-deen_92	UCpZZI8JT0_yoHMh8l1PFS-g	ok		Rah-e-Deen
 @rahabinspires	UCSZ7UzdSaoByIioZSMdew_w	ok		Rahab Inspires
-@rahabinspireshub	UCSZ7UzdSaoByIioZSMdew_w	ok		Rahab Inspires Hub
+@rahabinspireshub	UCSZ7UzdSaoByIioZSMdew_w	ok	@rahabinspires	Rahab Inspires
 @RahasiaCinta_Drama	UC8Jc0S6jaZ4HMaTYRDWdfCA	ok		Rahasia Cinta
 @rahasiarumahtangga-x3k	UCr3gYyVEA1PQdUg27pCXzeg	ok		RahasiaRumahTangga
 @RahasMystery	UCVOib_rLKUeGpqZO4UhchJA	ok		RahasMystery
@@ -62235,7 +62222,7 @@ handle	channel_id	status	current_handle	title
 @RapMusicHDTV	UCn-ibDkEUZnToED36Azm1Xw	ok		RapMusicHD
 @RaportWojskowy	UCl2HZrixb8-AR1JpgdffGNg	ok		Raport Wojskowy
 @rapperswood	UCxkp1CE6q4nY1i7dYdxCprg	ok		RappersWood
-@rapqueensfirst	UCxnoKNpO0pzOvldwhx-gyOg	ok		Rap Queens First
+@rapqueensfirst	UCxnoKNpO0pzOvldwhx-gyOg	ok	@slipknotunmasked	SLIPKNOT UNMASKED
 @rapredline	UCRNXVmwIhFj7JZysW0Lv-ZQ	ok		Rap Redline
 @RaptoCo	UCI85jgcAMyKyfJxnjB26dcQ	ok		Rapto Co
 @raptruths	UCQ651cgQT7cz_0xdm7Miqsw	ok		Rap Truths
@@ -62852,7 +62839,7 @@ handle	channel_id	status	current_handle	title
 @ReceiptsExplained	UCQkP7UQJJeq4nA0wrYuiMug	ok		Receipts Explained
 @ReceitaseDicasdaSol	UCo1A3eJy48A2LRwxzsZW9Ag	ok		Receitas e Dicas da Sol
 @recentcenturies	UCvzfrtzr8rJVQiQJ9w27Www	ok		RECENT CENTURIES
-@RecentlyProphecy	UCuZ4mzA-je_1CE87YgfpQrA	ok		Recently Prophecy
+@RecentlyProphecy	UCuZ4mzA-je_1CE87YgfpQrA	ok		Recently Prophecy By Lucia
 @Recessionwarnings	UC6V7sxT8bpe4bhPl3HiigSA	ok		Recession Warnings
 @RechnerRatgeber	UClT3oEy3zoZcbEyfT1xvYhQ	ok		Rechner Ratgeber
 @RecipeNest-i6p	UCEatNuhjvQDhYzu1_mpIHFA	ok		Recipe Nest
@@ -63062,7 +63049,7 @@ handle	channel_id	status	current_handle	title
 @redtabbureau	UCSo3ei7IqGCyt3BHECygfgA	ok		RED TAB BUREAU
 @redtalestories-b3v	UCmDgN-WlCRLyDn2U1oU-BfQ	ok		RedTale Stories
 @redthemath	UCbbZqsc-qswrffN3s2HaNGg	ok		Red The Math
-@RedTrailz	UCmEBjcZ7Yw6ayn1AOhgAlVg	ok		Red Trailz
+@RedTrailz	UCmEBjcZ7Yw6ayn1AOhgAlVg	ok	@hatchamarshmallow	Hatch a Marshmallow
 @RedUmbrellaYoutube	UCbB1RBoHTFdj83kW-tPv2tQ	ok		Red Umbrella
 @RedVisorHouse	UCxiBrsdMr5mVA9HvRpJXdCA	ok		Red Visor House
 @RedVoidSurvivor	UCR5oVJEFP09iBMOORBNcGMg	ok		Red Void Survivor
@@ -63381,7 +63368,7 @@ handle	channel_id	status	current_handle	title
 @RelicExplains	UCdUGzALyAlr6XEZwFWHj1FQ	ok		Relic Explains
 @RelicHunter-US	UCKPI7Fj1f01hF-uFzcodyYQ	ok		Relic Hunter
 @RelicHunters1	UCVK54Buq7OBFwDDtpzayWlw	ok		Relic Hunters
-@RelicPlot	UCy_DbmDSLiopmmuryIYFprw	ok		Relic Plot
+@RelicPlot	UCy_DbmDSLiopmmuryIYFprw	ok	@themedicalarchive_usa	The Medical Archive
 @Relicpov2.0	UC2RnNUS_aw92XIZusjiprYg	ok		Relic POV
 @Relics_Realms	UChQ2GpGPsIJzog6nB50NH0g	ok		Relics & Realms
 @RelicsofFaith-s3h	UCOmZibBr_k4WvnpOS7VznUg	ok		Relics Of Faith
@@ -64010,7 +63997,7 @@ handle	channel_id	status	current_handle	title
 @RhymeBusyBee	UCVrtnC_rJRTQyGTNZ0qHMzw	ok		BusyBees
 @rhymellon	UCyI-_RRAkp_jmoBLMezmyng	ok		rhymellon-kids ai videos
 @rhymerealkids	UCQk3LSzFZT5Ru9QVGZoSWbg	ok		Rhyme Real Kids
-@rhymeswithfun-e5m	UC0HVaq0FlIN4sBaO6WcBaaA	ok		rhymes with fun
+@rhymeswithfun-e5m	UC0HVaq0FlIN4sBaO6WcBaaA	gone		rhymes with fun
 @rhymexplains	UC8uF9zB87smFfwCPKUaO2HA	ok		Rhymer
 @RhymeyStoriesHFY	UCKEECakofTljBuadJ_sqh7A	ok		Rhymey's Sci-Fi & Fantasy Tails
 @Rhymicon3000	UCTwTJ6DWGhObv6NoaWPpamw	ok		Rhymicon 3000
@@ -64231,7 +64218,7 @@ handle	channel_id	status	current_handle	title
 @RIP_Omar9	UCYyPgHO_J3h6ATyeDG1gpVA	ok		صناع المحتوى
 @RipienoSpace	UCY43v5kphf0xCTLrR8ifq3Q	ok		Ripieno Space
 @Riponmurmu-u6j	UCqbP2o4du6tl4oz5qknGx5Q	ok		Voice of Santal 24
-@RippleAtlasOfficial-1	UC1QZL8uVJ9XxSY24qZ4nqpA	ok		Ripple Atlas
+@RippleAtlasOfficial-1	UC1QZL8uVJ9XxSY24qZ4nqpA	ok	@forgottenamericaofficial-1	Ripple Atlas
 @RippledRealm	UCOJdyQAKYQHkW6FQaC7feNw	ok		Rippled Realm
 @RippleofKindness-c6g	UCpxmbR8h3JVZB1F4zO-XLTg	ok		Ripple of Kindness
 @RippleofKindness-w7s	UCijbfpdH0AnJcdy568cs5cA	ok		Ripple of Kindness
@@ -64538,6 +64525,7 @@ handle	channel_id	status	current_handle	title
 @RobyThomsan	UCJTkKkXq7jK62zCN2IXlHLg	ok		Roby Thomsan
 @RoccoMoney	UCqePKZRbGg_ZhQeZ476VHNg	ok		Rocco Money
 @roccotheracon	UCutTwnQllcXipORH0FTagNA	ok		Rocco Investigates
+@rochak3	UCqkuTcrJl2xBY4M9HgjApdQ	ok		Rochak 3D
 @Rock-1122	UCWYrN_mr3HeA0sltUfTlmiQ	ok		Rock Ai
 @rock-and-power	UCwC7CQewiJMJycbKsBF-uRA	ok		rock-and-power
 @Rock-Chinnom	UCO8la2Upv8bhR79L3L0wsLA	ok		락친놈(ROCK에 미친 놈) ROCK-CHINNOM
@@ -64863,7 +64851,7 @@ handle	channel_id	status	current_handle	title
 @RootsZionNation	UCwqQWBIE2SzFXHNQJ-KQWJg	ok		Roots Zion Nation
 @RootWorld-999	UCsFXn5XrcDP6vK_lObjBY5Q	ok		Root World
 @Roran-Fantasy	UCPsrSBSXDO_B92-XL-AizNQ	ok		Roran Baron
-@ROROaFRIENDS	UCXB9XCOIudYzlQ4wqfSkqeQ	ok		RORO & FRIENDS – Dinosaur Adventures
+@ROROaFRIENDS	UCXB9XCOIudYzlQ4wqfSkqeQ	ok	@babudy-music	BABUDY – Dětské písničky a říkanky
 @rorododotales	UC3PZGIqcPTJEZcFjNneaJwQ	ok		Roro & Dodo Tales
 @rorofanfan	UCMy1E-QtD9bepxMXUZawb5g	ok		로로판판 rorofanfan
 @RoRoo321	UCHy7d--dAbwFQ5fDrjv2erw	ok		RoRoo321
@@ -65025,7 +65013,7 @@ handle	channel_id	status	current_handle	title
 @royalpetranker	UCPetFXXKQxPQuWvhhb9Qm_g	ok		Royal Ranker
 @RoyalPicks-official	UCVjhktOknkzkBq7WhLz3nPA	ok		Royal Picks
 @RoyalQueenOrchestra	UC2816eObfYzGE5vodjDxpeA	ok		Royal Queen Orchestra
-@Royalrealmofdukes	UCc_CEKKw2be7z5yzttYQARg	ok		Royal Realm of Dukes
+@Royalrealmofdukes	UCc_CEKKw2be7z5yzttYQARg	ok	@theretirementnumbers40	The Retirement Number
 @royalreelszone-f1t	UCxwKZnBquG093t-fTM5IPrw	ok		Royal Reels Zone
 @RoyalRegretStories	UC-kd6KYeIQeaLTWDjoECyDQ	ok		Royal Regret Stories
 @RoyalRichStories	UCjK34Ht480Z5Ste26Gwdq8Q	ok		Royal Rich Stories
@@ -65453,7 +65441,6 @@ handle	channel_id	status	current_handle	title
 @S-EUROBEAT	UCSn4SH_6estmtqzDkNDYpVQ	ok		S-EUROBEAT
 @S-Scottek	UC3D6IHW8k7f89rgH5LIy-cA	ok		Scottek
 @S...B_CREATION	UCgn0bl_SZvGrPJMgRlGJN7Q	ok		S...B(CREATION)
-@S.o.b.Stories	UC-4hm4glI8d_bs6uNJhjdOQ	gone		SobStories
 @s.o.u.l.s.o.u.n.d.s	UCfU9o1w-oERA9k1asa4d8zw	ok		Soul Sounds
 @S.rM.A1	UC0XQcgsk4_LLoTJF4X23Grw	ok		S.R.M.A
 @S.Star98	UC-IWSlgdylO_2OXN28mQ_0g	ok		mesakriztle
@@ -65925,7 +65912,7 @@ handle	channel_id	status	current_handle	title
 @sanatanimohini1994	UCsyBS-ZJPQbeUeoP3KtTSxQ	ok		Sanatani Mohini
 @sanatanlegendsai	UCFFrZi7IFIEIx4ALGu_Qlgw	ok		Sanatan Legends AI
 @Sanatanmonkeyvlogs	UCvKML2hyr1nZE0SsDVVMzIw	ok		sanatani monkey vlog
-@SanatanStoriesaAi	UCBV5PMiQ2MSwxE0pvPaiqCA	ok		Sanatan Stories AI
+@SanatanStoriesaAi	UCBV5PMiQ2MSwxE0pvPaiqCA	gone		Sanatan Stories AI
 @SanatanUniverse-g3n	UCAkgxCwStUM4JzUp6M7LUFg	ok		Sanatan Universe
 @SanatanwithSachin	UCU8wpWYj5Wa5gnpSfObBawA	ok		Sanatan with Sachin
 @sanatanyatra3784	UCqReoldggSZhv4hvO9ClrBg	ok		Amarsanatan
@@ -66831,7 +66818,7 @@ handle	channel_id	status	current_handle	title
 @secretedeiubire058-p8j	UCP7WCRvm1O0jnXI0yXhNOWw	ok		Secrete de Iubire
 @SecretEngineering	UCXf_qskSdFmP8B0nCqK9FRA	ok		Secret Engineering
 @secretenvelope	UC7Pdd-Q1YdOJPjIKLQ9EAfQ	ok		Secret Envelope
-@SecretExplained-x27	UCi5wZm13bxx8eNzotbBU9OA	ok		Secret Explained
+@SecretExplained-x27	UCi5wZm13bxx8eNzotbBU9OA	ok	@businesshub-10	Business Hub
 @secretfamilystories-d4p	UCPXeb3BMWTimKN1TPtv4bLQ	ok		Secret Family Stories
 @SecretFamilyTales-SFT	UCw3-z6h71ktgo4M3tMa0SCA	ok		Secret Family Tales
 @SecretFiles-y5t	UCsvNLSXUMmwh-tUhVVlpIcw	ok		Secret Files
@@ -66989,7 +66976,7 @@ handle	channel_id	status	current_handle	title
 @Seedsofpurity	UCYzyGTDGZPljEat6t6TtSLg	ok		Seeds of purity
 @SeedThePast	UCeqyqvILOplrXSu2hfFhxkA	ok		SeedThePast
 @SeedtoBloomUs	UClGl81fV-1PtmBbG3YLkVuw	ok		Seed to Bloom
-@SeedTrek89	UCOHkFuIiC-o850bU-yinYIQ	ok		Seed Trek
+@SeedTrek89	UCOHkFuIiC-o850bU-yinYIQ	gone		Seed Trek
 @seegen_official	UCNevtnp-rM0ey8pu0ggvKlg	ok		SeeGen AI- Best See Dance AI Video Tool
 @seeingwhy	UCvexw-8BMYV88BajxJRLFlg	ok		Seeing Why
 @SeeingWhyLab	UCUDYhIzy6PW1Y2cEgtcMFlg	ok		Seeing Why
@@ -67852,7 +67839,7 @@ handle	channel_id	status	current_handle	title
 @shiv_mahapuran998	UCs8nu9o0l8KI4gntU0785Ag	ok		शिव महा पुराण /Shiv Mahapuran
 @ShivaKashyap-h9z	UCTSqA0xomOfRBrWon-F-osw	ok		Cowboy Love Stories
 @shivakeSath-d6u	UCgUjudqMPpVBkSej0AYMgwg	ok		Shiva ke Sath
-@Shivam1296-t9h	UC22gUP8uBXgHLiJIVfx0shw	ok		Shivam
+@Shivam1296-t9h	UC22gUP8uBXgHLiJIVfx0shw	ok	@shivam1tv	Shivam
 @shivam1tv	UC22gUP8uBXgHLiJIVfx0shw	ok		Shivam
 @Shivamcomedyshorts2025	UC1Wr0jBgK_TiCoGVU9aExWw	ok		Shivam comedy shorts
 @shivamedit.ai01	UCYcBY3t5u082aGV4v29Wjgg	ok		higgsfield
@@ -68207,7 +68194,7 @@ handle	channel_id	status	current_handle	title
 @SilasBusiness	UCYFhDrdNDjTkq6BajroAvsg	ok		Silas Business
 @SilasEliYoder	UCKcg8smJ7kegOSWFwbEqSDg	ok		Silas Yoder
 @SilasInvests1	UCH-t_rCPZz05fq3o8D7yPuQ	ok		Silas Invests
-@SilasMcKen	UCtO9q5S5zj9WSGlQUo1DugA	ok		Silas McKenAva's Short Drama World
+@SilasMcKen	UCtO9q5S5zj9WSGlQUo1DugA	gone		Silas McKenAva's Short Drama World
 @SilasMercerBible	UCDwbUpmVEb9rFboegdR-u3Q	ok		Silas Mercer Bible
 @SilasMercerCooking	UCCxtAwbJinaZYpKoIHmYNMw	ok		Silas Mercer Cooking
 @SilasMercerFarmstead	UCgF9qb15iTzT7O1MtnOwLxQ	ok		Silas Mercer Farmstead
@@ -68308,7 +68295,7 @@ handle	channel_id	status	current_handle	title
 @SilentJusticeStories-v8z	UCb1U37aQX-MdTeFyk3NVRxA	ok		Whispered Truth Stories
 @silentkeyradio	UCshklLw79ZJB9NIzHl5ZBLQ	ok		Silent Key
 @SilentLedger1	UCNwlAgcTtpPiPbY582Z_yGw	ok		Crimson Chronicles
-@SilentLedgerHQ	UCZezEMrFuPHbpBr3j5VQGYg	ok		TSL
+@SilentLedgerHQ	UCZezEMrFuPHbpBr3j5VQGYg	ok	@thesilentledgerresearch	TSL Research
 @Silentlegacy-b6b	UCKJRsKVVDppBm1PCGdoUCzQ	ok		Silent legacy
 @SilentLegendary-u2c	UC8tGsqoqGh_pZbVMVipqm4A	ok		Silent Legendary
 @SilentLoveStories786	UCKTfXL-p_hT_cXpHQKdFHUg	ok		“Silent Love Stories”
@@ -68361,7 +68348,7 @@ handle	channel_id	status	current_handle	title
 @SilentSandChronicles	UCR63p2HfkX4063ykiDsvagQ	ok		Silent Sand Chronicles
 @SilentSEAL-a1	UC511ftY5Cld6hBQVfTapWXQ	ok		Silent SEAL
 @SilentSecretsAI-i5y	UCu1tjaYgZKkxOD-Hb5l9Wpg	ok		Silent Secrets AI
-@SilentShowers186	UCJdHUTHhdBJhDjqE_b3GYGQ	ok		Silent Showers
+@SilentShowers186	UCJdHUTHhdBJhDjqE_b3GYGQ	gone		Silent Showers
 @SilentSniperCommand	UCNtC8dk9JNyOGxXn9wmMIaA	ok		Silent Sniper Command
 @SilentSniperTalesofWWII	UCZLaoB0WZv4R0WAMrpEY_uw	ok		Silent Sniper Tales of WWII
 @SilentSol-d3j	UCGOPqkN2KuwN3t2Jj7ZhWPQ	ok		Silent Sol
@@ -68603,7 +68590,7 @@ handle	channel_id	status	current_handle	title
 @SimpSunYT	UCBxo5S-W89-lmBnEr7ozWJA	ok		Simpsun
 @SimranAIVlogs	UC5pLyuiwneOjNGy6OQq8ITg	ok		Simran AI Vlogs
 @SimranAnimationStudio	UCToE_3RpihgKaKSYirMcC0A	ok		Animation Stories for Everyone
-@simranshetty_2121	UCZOYGaIJCUZLS4rbRw0f9Vg	ok		Asmr factory
+@simranshetty_2121	UCZOYGaIJCUZLS4rbRw0f9Vg	ok	@tv_001-mi	Asmr factory
 @simranswaraj-k1d	UCasREI534oI7v7P4pRdtZsw	ok		simran swaraj
 @SimSimKids123	UCtNVqk-RJLOPyUR1SIg2URg	ok		SimSim Kids
 @simuiationn	UC4X43RcgsGXO6tMcUeT0TBA	ok		SımuIAtion
@@ -68721,6 +68708,7 @@ handle	channel_id	status	current_handle	title
 @SIRIUSJAPAN	UCd4n28cpGkpyITE1bbtDBIg	ok		SIRIUSJAPAN
 @sirlookcloser	UCIcBrfzvWx8D81LKM2aOzTw	ok		Sir, Look Closer
 @SiroccoVibes	UC2Jz8yuzHhtcgY4IYTbg50A	ok		Sirocco Vibes
+@siroocosolacestudio	UCZAgOirwUHraLb57DBCik4w	ok		Sirooco Solace Studio
 @SiroOfCat	UC0_z-WZ1ipNLMrdoSdyoF0g	ok		Siro Of Cat
 @sirqualitat12	UCBSntzlDU5ZkdJzcOJgRnzw	ok		Sir Qualität
 @sirshopalot12	UC8aXzVFuPMeCXbyHUSzAiKw	ok		Sir Shopalot
@@ -69185,7 +69173,6 @@ handle	channel_id	status	current_handle	title
 @SleepyArchive23	UClbKDKXmen8AhnFYfDQl46A	ok		The Sleepy Archive
 @SleepyArtFacts	UCoWDdJehq5Eu6dFE62HQeFg	ok		Sleepy Art Facts
 @SleepyAshGraves-Music	UCEJ49h4j8onvQt-lhNIV8Ag	ok		SleepyAshGraves-Music
-@SleepyBiography-z8s	UC1lUshTNiD-GSj-2p7qranA	ok	@duykechuyen-m9n	Duy Kể Chuyện
 @SleepyBoringTales	UCpyC4b6p_7pLDd5SCDUeerg	ok		Sleepy Boring Tales
 @SleepyBritishHistoryyt	UCdGIUHOYoNYlYKSgYqSGTVw	ok		Sleepy British History
 @sleepyburrowofficial	UCUfGNhi2OI57tH_tGiuGsvg	ok		Sleepy Burrow
@@ -69480,7 +69467,7 @@ handle	channel_id	status	current_handle	title
 @SmallMoonlit	UCX_gCDbCxC7PtllHuvX8u1Q	ok		Moonlit Small Town
 @SmallPlateStudio	UCCtuv_a8491Jmob0kG4yMgA	ok		Small Plate Studio
 @SmallPrint-g2h	UCVVJwmz-6FO6jZbd3c1-FEw	ok		Small Print
-@SmallSpaceExplained	UCa4oPi0yS8CPGExBVnPhsgg	ok		Small Space Explained
+@SmallSpaceExplained	UCa4oPi0yS8CPGExBVnPhsgg	ok	@somehowbusy	Somehow Busy
 @SmallStudio3	UCI6TlE0eIcVaRyc4SMC07KA	ok		Small Studio
 @SmallThings-sc	UC1dWgoR3iaVeg173uuJLN9g	ok		Small Things
 @smallthings_bigchanges	UCpGXJXgoTt1xdGpHjjuQ_bg	ok		Small Things, Big Changes
@@ -70251,7 +70238,6 @@ handle	channel_id	status	current_handle	title
 @Sora_Slop	UC18jl3uUJvBi5Ipn6o9sU3g	ok		Sora Slop
 @Sora_Tube-n1x	UCtI7GUZeCkL91nXUj8cxM5w	ok		SORA-Tube
 @SoraAi-s2a	UCD4KjHG2rU1lQ9xacvjsNlg	ok		Sora ai
-@soraaicatinvitepin	UCMooYwbkfOIdkQUR95g7P9Q	gone		sora ai cat video generator free
 @SoraAiCats	UC5fA_ZwC7_Z8WTx7YMdhdqg	ok		Sora Ai Cats
 @SoraAicats-s6h	UCv2FSYbwLxcoOx2dIJc78Hg	ok		Sora Ai cats
 @SoraAiJunk	UC2ZmsLyD3K-nsn6netK_urQ	ok		SoraAiJunk
@@ -70277,7 +70263,7 @@ handle	channel_id	status	current_handle	title
 @SoraLanding	UCAZJWMfP-BhPFdfv5IqE8xQ	ok		Sora Landing
 @soralopez2003	UCfp4v_KMxHuksv8B06hMBJA	ok		SoraLopez2003
 @Soralovescatz	UC8OaLVWxh54puey_gvx0iVw	ok		Soraaaaaa
-@SoraMelodia	UCoRDo_VU_6OPMF99gdXNlLQ	ok		SoraMelodia
+@SoraMelodia	UCoRDo_VU_6OPMF99gdXNlLQ	ok		SORA MELODIA
 @SoraMelody-g1b	UCJOBu8QdefWStOba89aKVfw	ok		Sora Melody
 @Soramemesss	UCxi-N6Oqf_tIeywBQQYMwsA	ok		Sora memes
 @soramovietrailerzz	UCcrEmuqWp_lClMW24jfgpQA	ok		sora movie trailers
@@ -70612,7 +70598,7 @@ handle	channel_id	status	current_handle	title
 @Spacenews2026	UCewXKgR29p87NNf7i-vb-nA	ok		Deep Space News
 @spaceNexoraspace	UCtNLDxQUSQrtUZlExvO5nzg	ok		Nexora space
 @spacenobe	UCC8uMvoTJYCM4D8qZQxmO3g	ok		Space Nobe
-@SpaceOrcsVault	UClJDZgvlCTWd9JZAOOM83cA	ok		SpaceOrcsVault
+@SpaceOrcsVault	UClJDZgvlCTWd9JZAOOM83cA	ok	@dramaaddahindiii	SpaceOrcsVault
 @SpacePaint-c5c	UC6Ks1ZEhRMt7jn8SOp4i3iA	ok		SpacePaint
 @spacereportyt	UCw_qQMowWYCu0rL00_ItdUg	ok		Space Report
 @SpaceSamHQ	UCXfKF_jXdtYv8GMKqUnYdaA	ok		Space Sam
@@ -70682,7 +70668,6 @@ handle	channel_id	status	current_handle	title
 @SpeakOutLoud1-c7i	UCHQGBjy_CwWOLqHZAyFbLmg	ok		Speak Out Loud
 @speaksphereindia	UC3zXLyE4sGoHYijI2XiNdXg	ok		SpeakSphereIndia
 @SpeakUpSessionsEnglishPodcast	UCEcdAlhGNia2d26BHH7wfRQ	ok		SpeakUp Sessions English Podcast
-@spearheadhistory	UCi8znuJsApnaiAhJ-mOtAiQ	ok	@spearheadhistorywithmike	Spearhead History with Mike
 @spearheadhistorywithmike	UCi8znuJsApnaiAhJ-mOtAiQ	ok		Spearhead History with Mike
 @spearpointmusic	UCGlos-E-DEP2ep0UzxKUPaA	ok		Spearpoint
 @SpecialEjay	UComCyHxIOwij0DEANV9sazw	ok		EJAY
@@ -71483,7 +71468,7 @@ handle	channel_id	status	current_handle	title
 @StickmanGandalf	UCFF3PC4Ev9CiMrbv4Qyj_Lg	ok		Stickman Gandalf
 @Stickmanglory	UCMvqtUwvvN6iD5YCcKuiHVg	ok		Stickman glory
 @StickmanHelps1	UCvBPsL3ORda6-B-o5lb-fvg	ok		Stickman Helps
-@StickmanHistory-0	UCmX9cz8CE4q9ybFSkITBvDw	ok		Stickman History
+@StickmanHistory-0	UCmX9cz8CE4q9ybFSkITBvDw	ok	@primeauraeditz	Prime Aura
 @StickmanHistory-f5o	UCZYZk45lzqHghypX6q0JYSQ	ok		Stickman History
 @StickmanHistory-g5s	UC_tP72NvFXpYQ-Gy7ftrh1g	ok		Stickman History
 @StickmanHogwarts	UCYdfCXgDp2hVR8lRTI8hDaA	ok		Stickman Hogwarts
@@ -71884,7 +71869,7 @@ handle	channel_id	status	current_handle	title
 @StoriesofSleep	UCm0ac3227jcbBQTl45jBA2g	ok		Stories of Sleep
 @storiesofsoul12	UC8_pC3AlGAfOXHO1BUtjIzQ	ok		Stories of Soul
 @StoriesoftheBible-r5j	UC_QRCA3Lxwo6y0kF7_tLqcA	ok		Stories of the Bible
-@storiesofthegreat.11	UCgEL92j4cMtb8SLWPyToBcg	ok		The County Ledger
+@storiesofthegreat.11	UCgEL92j4cMtb8SLWPyToBcg	ok	@thecountyledger-1	The County Ledger
 @StoriesOfTheImperium	UCd0bpDPneRPLHeZXh8Jxxpg	ok		Stories Of The Imperium
 @StoriesOfTheOldWildWestUS	UC0H63o3pkgwTK20OKwjqyIg	ok		Stories Of The Old Wild West US
 @StoriesoftheOlives	UCJtTxQeZ_Im28neJwy0pMSw	ok		Stories of the Olives
@@ -72537,7 +72522,6 @@ handle	channel_id	status	current_handle	title
 @StudioOfAgents	UCbhmEMw-NEwvcuzSPjWd78g	ok		Studio of Agents
 @studiopublivox	UC8nq508CwZhliWRTE4s2wbQ	ok		Studio Publivox
 @StudioPurry	UCEc4YOsILxz_m1R1yX39rjg	ok		Studio Purry
-@StudioRoomMedieval	UClyBCUq56yVpxXadaW3lPPw	ok	@moorlumemusic	Moorlume Music
 @studioshigtsujido	UCI1meT7bqEMWG3qWOAgXGXQ	ok		Studio Shig Tsujido
 @studioshinri	UCTTvWxrrt_gizwepPZ-mKRw	ok		Shinri Studio
 @StudioShowdown-yt	UC5uo1wcXH1Zub7fYHrqkMXA	ok		Studio Showdown
@@ -72814,7 +72798,7 @@ handle	channel_id	status	current_handle	title
 @Sunset-Shimmer	UCFoxgd6jqUKzqabFaZaWmAw	ok		fairyland
 @sunset79-79	UCZuVIwYR0hNdGZbr19DGSCg	ok	@sunsetk79	SunsetK79
 @SunsetAfricanStories	UCd7RY5duFAhnc4TJcaSmoJA	ok		Sunset African Stories
-@sunsetbeasts	UCPp0jyssGF2JUNZdqi3givw	ok		Sunset Beasts
+@sunsetbeasts	UCPp0jyssGF2JUNZdqi3givw	ok	@fogstationarchive	Fog Station Archive
 @SunsetDrama-z8o	UC5XM_SrNB8_jgBtpwrux2VQ	ok		Sunset Drama
 @sunsetdream3795	UCRowc3Jn_OVr_klrDv7zEiQ	ok		ZeroMagic
 @SunsetDuet-q9j	UCx93xKrgvb290Z5NW8oR0rQ	ok		Sunset Duet
@@ -72864,7 +72848,7 @@ handle	channel_id	status	current_handle	title
 @SuperCatPops	UCzz1nIS1sOGjOeXpS08T0NA	ok		SuperCatPops
 @supercats-i4j	UCV6e3g8l3dtu9zi1esxdE1Q	ok		Super cats
 @superchillchinese	UC0Kc1CV4dTg1J5rx7xfbNLA	ok		Chill Chinese
-@SuperClips7777	UCLZvTLjdWjCTc6B7PpO6h8A	ok		Super Good Clips
+@SuperClips7777	UCLZvTLjdWjCTc6B7PpO6h8A	ok	@superanimations7777	Super Good Animations
 @SuperComical	UCJI5ppVFGNZa5P7wVhPX9xg	ok		Super Comical
 @SUPERCOMICS100	UC_mgKtuSReO70Lrw7-P1vrw	ok		SUPER COMICS
 @SupercoolFact	UCIcCXqe1o6XzF0BcfjJWgrQ	ok		Supercool Fact
@@ -73187,7 +73171,7 @@ handle	channel_id	status	current_handle	title
 @SwiftLines4.0	UCDCAdk5MGPG89tNgSue2o3Q	ok		Mega Production Line
 @SwiftPactClub	UCcHFtO8-qi1U1vTHxR_fnnA	ok		SwiftPact Club
 @swiftprocess	UCCkrhCEN3T22_7zDBcPJs-w	ok		Swift Process
-@swimcloser	UCz9nx_vGJz5OnOwox-o7T4A	ok		Swim Closer
+@swimcloser	UCz9nx_vGJz5OnOwox-o7T4A	ok	@mikoifteam	MikoIf Team
 @swing_art	UCsT3JX0oecMHqlFm1yZHEyA	ok		스윙아트 SWing_ART MUSIC
 @SwingersLounge	UCOANPJHed34aa6M3ap3mN-w	ok		Swingers' Lounge: New Bachelor Pad Cocktail Music
 @SwingFunTime	UCXHp-ROdV6G6BmEOn1wkmQg	ok		Swing Fun Time!
@@ -73478,7 +73462,7 @@ handle	channel_id	status	current_handle	title
 @Tail_TheoryYT	UCPtB6m8st13xmteCZ9gMEWA	ok		Tail Theory
 @tailanhthauhau6624	UCFfLxpy1DFHTt3AIsvX6jsQ	ok		tailanh thauhau
 @TailBitPets	UCb5EDn_LsSannteNmHBwl0w	ok		TailBitPets
-@Tails-m	UCt8xPETOnfLpVBvqpYJhhLA	ok		Amiezfashionfaze
+@Tails-m	UCt8xPETOnfLpVBvqpYJhhLA	ok	@amiezfashionfaz	Amiezfashionfaze
 @TailsofHope99	UCbLBL6yL0n2TgzFQpW9B27w	ok		Tails of Hope
 @TailsXIV	UC_jtNnpsDY97OOQz3jqfuVw	ok		TailsXIV
 @tailtalesjourney	UCSRb8LJUfopGYb-RjmK18GA	ok		TailTales Journey
@@ -74103,7 +74087,7 @@ handle	channel_id	status	current_handle	title
 @tarafulai	UCSi0OdIGX-LJAhttlYmY0Ew	ok		Taraful AI
 @Taraminidoll	UCRYThAPq0PYv9Ma9mEQUYyA	ok		Tara ki rashoi
 @taranmoments	UCgNrS9chXjK2Xk4hDHEv1_A	ok		Taran Moments
-@tarasshebek8270	UCIgepP6SUKEhZ3N3QL3ZA8w	ok		AURA AI Music Universe
+@tarasshebek8270	UCIgepP6SUKEhZ3N3QL3ZA8w	ok	@aurafistofficial	AURA AI Music Universe
 @Taravibes_k2	UCPlaOSGsr3n4fizoSac5rGQ	ok		Tara vibes
 @tardimasmr	UCKB2Ml5b-r2uTrClQDuzpZw	ok		Tardim ASMR
 @TargaryenKings	UClCBvNJLa4rqvpA2dCdZozg	ok		Targaryen Kings
@@ -74391,7 +74375,7 @@ handle	channel_id	status	current_handle	title
 @TechKurt69	UCeADmmuNajpJn-wCCNcMXXg	ok		Tech Kurt
 @TechLifeProYT	UC7OP7DNhaKrgP_nEgUs_bvg	ok		TECHLIFE
 @TechLifeTL	UCQsZ7dKAjvUjyNmKoN7qFHA	ok		Tech Life
-@Techlineyoutube	UCwtjSfAqgIU3I6S7OhsjpWw	ok		TechLine
+@Techlineyoutube	UCwtjSfAqgIU3I6S7OhsjpWw	ok	@techline_youtube	TechLine
 @Techlogicguy	UC2v83kWMRs5rCdal1zMAUGg	ok		Techlogicguy
 @Techloomers1	UCl3w-SSpuZYyj4WZx7nkONQ	ok		Tech Loomers
 @TechLoomWorld	UCHxZa7bvu6m_p6Vm_Ltcngw	ok		Tech Loom
@@ -74621,7 +74605,7 @@ handle	channel_id	status	current_handle	title
 @TeefaTiny	UCjJy2881vm6EkhB7bPYF_Sg	ok		Teefa Tiny
 @TeeFindsAI	UCqVUfRQttp1R-3GhbF9yUCQ	ok		TeeFindsAI
 @TEEGIRLTRUECRIME	UClVH3veI9w5T8ggTVtiO_CA	ok		Teegirl True Crime
-@teenagewood	UC_Lbvve4Gd2-Lr6ifJmkMag	ok		Teenage Wood
+@teenagewood	UC_Lbvve4Gd2-Lr6ifJmkMag	ok	@d11outbreak	D11Outbreak
 @Teenflix_stories	UCs1lBDFdFgV0Ks9F10uKQJA	ok		Teenflix stories
 @TeenkaAI	UC7fkjQCSpOLNW8FcQ8bPW1A	ok		TeenkaAI
 @TeensGallery-p5v	UCsvQeML3tRFUCLNMFX5MHsA	ok		Teens Gallery
@@ -75344,7 +75328,7 @@ handle	channel_id	status	current_handle	title
 @TheAICatKitchen	UCZ7fu9EGM0doaM3HN7raHNg	ok		The AI Cat Kitchen
 @TheAICats-yp2ng	UCQr-7LFn6GtCBUlZmbGa26A	ok		The AI Cats
 @theaicatshow247	UCDRI3z0HsOoPu6-iDLkem3A	ok		The Ai Cat Show
-@theaicatviralshort	UCKwOF7KEMPtH2ehRNdW65YQ	ok		Ai Cat Viral Short
+@theaicatviralshort	UCKwOF7KEMPtH2ehRNdW65YQ	ok	@anythingnouman	Anything Nouman
 @theaichef-10	UCw-bANYPzuOm6QwM4pKuvvQ	ok		The Ai chef
 @TheAIChef-f1o	UCv7VI0XAsdMUDG0E84rqwYQ	ok		The AI Chef
 @TheAIChef-USA	UCZ-eFyUt6aFzLhHUWZZtOjQ	ok		The AI Chef
@@ -75443,7 +75427,7 @@ handle	channel_id	status	current_handle	title
 @TheAITimelapseMagic	UCKUTSzc1hBIK7-jswPDbSow	ok		AI Timelapse Magic
 @TheAITimeVault	UC6i6afjEGPkkCOCKS24TE2w	ok		The AI Time Vault
 @TheAiVault-Marvel	UCZMa7x0jgjZPkBkjHYikRLg	ok		The Ai Vault - Marvel
-@TheAIVault_us	UCqkc0VR2JSvLNpwzX4rR9Kg	ok		The AI Vault
+@TheAIVault_us	UCqkc0VR2JSvLNpwzX4rR9Kg	ok	@eldinerodelosidolos	El Dinero de los Ídolos
 @TheAIVidLab	UClMhLQMtUgRIbOIXO5GVPvA	ok		​AI Vid Lab
 @TheAIVisionOfficial	UCsVwg26nnit4UfRHeFKxuLQ	ok		The AI Vision
 @TheAiWitch_higgsfield	UCTuRVfGWRJFnXj0iVDQ5aeg	ok		The Ai Witch Higgsfield
@@ -76251,7 +76235,7 @@ handle	channel_id	status	current_handle	title
 @TheDexterTime	UCPHWblMSVV1_qnU4786Jr3A	ok		DexterTime
 @thedialtoneyears	UCNxoj_SrM2Jrgczb3mATj_A	ok	@liveinlore1	live in lore
 @TheDiaryOfABaby	UCQ_EySSv-5te2pjKcD0aK_Q	ok		The Diary of a Baby
-@thediaryofemotions	UCSichV4poJpFVgu1mY2vUhA	ok		The Diary of Emotions
+@thediaryofemotions	UCSichV4poJpFVgu1mY2vUhA	ok	@noveladas8br	Novela das 8
 @TheDiaryofhearts	UCF5S8kGmuL58F_Dy2aQMWbw	ok		The Diary of hearts
 @thedictatorarchives	UCzJgjLREtDZSutWa-Gv36hg	ok		The Dictator Archives
 @TheDictatorLab	UCV0COfVgeu-nKCj-wjSHIhA	ok		The Dictator Lab
@@ -76320,7 +76304,7 @@ handle	channel_id	status	current_handle	title
 @TheDread-x5e	UCq5ingBUzrft22btsA8K1Gw	ok		The Black Dread
 @thedreamarchitectart	UCOV1B8LWAjGZipx4gwg4r2A	ok		The Dream Architect
 @thedreamerwave	UC3NadyOfwqZRgY9O3Ur885Q	ok		Dreamer Wave
-@TheDreamGalaxy	UCGHIAwuADz0roxQ2MHMOwvg	ok		Boring History For Sleep
+@TheDreamGalaxy	UCGHIAwuADz0roxQ2MHMOwvg	ok	@boringhistoryforsleepchannel	Boring History For Sleep
 @TheDreamhouse_Project	UCX1o46WCAXbWHtJ3VuNmE3A	ok		The Dreamhouse Project
 @thedreaminghistorianofficial	UC6D6X3ro6BWgDW31ubPMALQ	ok		The Dreaming Historian
 @TheDreamJourneyAi	UCz9blFxyZTCmQpA-aJ56svw	ok		Dream Journey Ai
@@ -76477,7 +76461,7 @@ handle	channel_id	status	current_handle	title
 @theeweheritage	UCvTxmswurKmxN6LCU-4kv8w	ok		The Ewe Heritage
 @TheExcelTales	UCg9xzph6yecEMjyTNIT6OKg	ok		Excel Tales | African Folktales
 @TheExecutiveReckoning	UCCoRRnkivQ0WTlBAXTxMPMw	ok		The Executive Reckoning
-@theExfilStudios	UCd38rPpNRv8s1IaUoZT0t5Q	ok		Exfil Studios
+@theExfilStudios	UCd38rPpNRv8s1IaUoZT0t5Q	ok	@exfilstudiosstore	Exfil Studios
 @theexhibitbox	UCqktw5orrVtvOZ2Uyn06tIA	ok		The Exhibit Box
 @TheExiledCouncil	UCR9nhpV6SaSxozelPsQkOvg	ok		The Exiled Council
 @TheExiledEmpress	UC1Y2oUKc-NP1jxccDRdwmtw	ok		The Exiled Empress
@@ -77493,7 +77477,7 @@ handle	channel_id	status	current_handle	title
 @TheLoveDynamic-c9u	UCQp-G7rykT_ypS-mJ4sCLPg	ok		The Love Dynamic
 @TheLovelyMonsterShow-t8h	UC6KQpXXjObS9tqb_bBvYAcQ	ok		TheLovelyMonsterShow
 @TheLoveOfAll	UCW9WeVngfEhMfdhZFOXwL5Q	ok		The Love Of All
-@thelullandlore	UCxM7XldfSni7t7sDeK80nAw	ok		Psalms by the Fire
+@thelullandlore	UCxM7XldfSni7t7sDeK80nAw	ok	@psalmsbythefire	Psalms by the Fire
 @thelumioracafe	UC7arHOQsLu79MqfIjER7YkQ	ok		Lumiora Cafê
 @thelunaalpha	UCz7b4CudNoCkh54dvuNtdLw	ok		Alphakingstories
 @TheLunaChronicles-c9p	UCGPAx2SLsFjgOIDDAVyI1SQ	ok		The Luna Chronicles
@@ -77676,7 +77660,8 @@ handle	channel_id	status	current_handle	title
 @TheMoneyMechanics1	UCdpY6RBdToJtqh_5i2srVmA	ok		CEOlore
 @TheMoneyMindset989	UCMIaB6k5b94ZPb_B9tVH9dw	ok		The Money Mindset
 @TheMoneyPOV-f2x	UC_lPfO6ccQPHrP9VIPwFT4Q	ok		The Money POV
-@TheMoneyPov-x1y	UCPQIVXkY6sjvnzv9i0uRVGg	ok		The Money Pov
+@TheMoneyPov-x1y	UCPQIVXkY6sjvnzv9i0uRVGg	ok	@themoneypovofficial-1	The Money Pov
+@themoneypovofficial-1	UCPQIVXkY6sjvnzv9i0uRVGg	ok		The Money Pov
 @TheMoneyProff	UCPWR5XIxqtwJM10eMXHtrLA	ok		The Money Professor
 @themoneyseat	UCpRmxaCpabICvdWfvnWWMaQ	ok		The Money Seat
 @TheMoneyVault-h6y	UC3hZzJSuSOyEHl-3cfd2Y_g	ok		the money vault
@@ -78092,7 +78077,7 @@ handle	channel_id	status	current_handle	title
 @ThePowerLedgers	UC3kXb7J0Ey7NkcrUiY9_ueQ	ok		The Power Ledger
 @thepowerofai-00	UCDr05HAMjk23jvHsw-H3lhA	ok		The Power OF Aì
 @ThePowerofDecree	UCaB78p5aH_XuUU3IXQDmHnQ	ok		The Power of Decree
-@ThepowerOffourpaws	UCE-wBSjlGNtkqKtMXkLj6WQ	ok		The power Of four paws
+@ThepowerOffourpaws	UCE-wBSjlGNtkqKtMXkLj6WQ	gone		The power Of four paws
 @thepowerofhopeSE	UCtkOsqRnL0v7xfRE5S_jGqQ	ok		The Power Of Hope
 @ThePowerOfHumanity-l7b	UCVnYBVtkG8LkyhOTtqMprJQ	ok		The Power Of Humanity
 @ThePoweroftheWord-Official	UCXmqR3oz1H_dvDc6nerTvgw	ok		The Power of the Word
@@ -78744,7 +78729,6 @@ handle	channel_id	status	current_handle	title
 @TheStickLore	UC0kP8QiikprgoiNgurD9nqQ	ok		The Stick Lore
 @TheStickManExplanation	UCEDLedvl9EETsRn_L1Mi6iA	ok		The Stick Man Explanation
 @TheStickmanScientist	UCtthclQj3xsCXJjBBmdPoWQ	ok		The Stickman Scientist
-@TheStickMind-d3x	UCmBLQYVX3yVe1LQanqAN76g	ok		The Stick Mind
 @TheStickofTime	UCUN2RLmT5tsQEwsSKazWUNw	ok		The Stick of Time
 @TheStickOrigins	UCnH4Zgpjez-RRoRjiJGDDvA	ok		Stick Origins
 @thestickroartv	UCOgGh_rsELiZ6cUAITNqnoQ	ok		STICKROAR
@@ -79532,7 +79516,7 @@ handle	channel_id	status	current_handle	title
 @thomaslundstrm	UCtl41tYr_EToUfGLzGgIckQ	ok		Thomas Lundström
 @thomasmercer09	UCRv1bU2gZtNLRBp9_kTsqOA	ok		Thomas Mercer
 @ThomasRelivesHistory	UCeaJ37P2B1QUGgsI0RyFugw	ok		Thomas Relives History
-@thomasreviewsyt	UC9DCUkIHJ9Qrgk9hAi6d-LQ	ok		Thomas Reviews
+@thomasreviewsyt	UC9DCUkIHJ9Qrgk9hAi6d-LQ	ok	@howtothomasyt	How To Thomas
 @Thommy-KI	UCHeNfq3hLo6w07W4Fy9ukZw	ok		KI - Musikkanal
 @thomvuthi8681	UCJ0w7f2DeareUeWwE0IR6fw	ok		Sufi Soul Peace
 @Thonnyhfy-e2g	UC711tk5JXWx4nlkuhs7baAw	ok		Thonny hfy
@@ -80389,7 +80373,7 @@ handle	channel_id	status	current_handle	title
 @TinyTunesKids-25	UCjEvSfWycptxWKUo7N6DalQ	ok		Tiny Tunes Club
 @TinyTunesstudio-t8s	UCn7VERtS0p67qdtcaiQbrQg	ok		Tiny Tunes studio
 @Tinyuniverse78	UCrEMPLrAotiJVEv4V9mV4Qw	ok		Tiny Universe
-@Tinyverse00001	UCVUwgpjvtBQKmF_7nQ_FRkQ	ok		Tiny Verse
+@Tinyverse00001	UCVUwgpjvtBQKmF_7nQ_FRkQ	gone		Tiny Verse
 @TinyVerse_aiCreates	UCP9Iwojsc763yz56Mp7527w	ok		TinyVerse Studio
 @tinyverse_kitchen	UCFK4oluRY6qEmG3-uLQu-LA	ok		TinyVerse Kitchen
 @TinyVerseAI-o2h	UCv5KM2YX8drd6j6FU7GMTKg	ok		TinyVerse AI
@@ -80425,6 +80409,7 @@ handle	channel_id	status	current_handle	title
 @TipoGris	UCx-a95nSuwYdqEez4dwIV5g	ok		Tipo Gris
 @TipsForAHappyLife22	UCgbX-dh3AuLdtqJJVmCKpWw	ok		Tips For A Happy Life
 @TipsHacks1234	UC01YZ9iP4n2bmY1ThxpZ1Rw	ok		Tips&Hacks
+@tipsteryt1	UCY7hz2Xj_ue6Xh2Ut66bMiw	ok		TIPSTER YT
 @TipsTricks-e7o	UC57Nz1NRm8y7FBNYu6mn-Bg	ok		Tips & Tricks
 @TipswithChase	UCUR2ZRzn2gnliIEGz0xRbgA	ok		Tips with Chase
 @Tipucreation	UCROzPw2oX2jQ-OhIiFvB3vw	ok		Tipu Creation
@@ -80547,7 +80532,7 @@ handle	channel_id	status	current_handle	title
 @Todoestrategia	UCQnowpLNfQftM5xrM45MGkw	ok		Todo Estrategia
 @TodoIAOfficial	UCE9g0wX_xab16lptgpg_ZUg	ok		TODO IA
 @todomassimple	UCG8VUvw8d2mdCDg0MCJvKdQ	ok		Todo Más Simple
-@TodoMásSimple	UCG8VUvw8d2mdCDg0MCJvKdQ	ok		Todo Más Simple
+@TodoMásSimple	UCG8VUvw8d2mdCDg0MCJvKdQ	ok	@todomassimple	Todo Más Simple
 @todschool	UC7vhtgc5Jf_8YPPA1uXedFQ	ok		Tod School — Hana Explores
 @Toekomstradar	UCLEIWwVgnNYD6Kxa9EC8UtQ	ok		Toekomstradar
 @Toffeeanime	UCcA35vHoJhoiE1oYlgdJePw	ok		塔緋說漫 Toffee Anime
@@ -80664,7 +80649,6 @@ handle	channel_id	status	current_handle	title
 @TomsToyotas	UC0C1zMgJUJZrN5yCrqARfhQ	ok		Tom's Toyotas
 @TomsZeitreisen	UCUISyHN1WROY_CQbamH3ooA	ok		Toms Zeitreisen
 @TomTalksMoney2k	UCKqgbX0MOmE5ZzyFpTP524g	ok		Tom Talks Money
-@tomtatphim-u6z	UCYh80bkocBokdA2_0TlODZQ	ok		YOUR LOVEDRAMA
 @TomTravelLogs	UCgy1QfFijt_05z2gH_AB6pA	ok		Tom Travel Logs
 @tomvelle	UCdMh8CmQWJ1o18q2iPvUXyg	ok		tom velle
 @Tomw0852	UCVZ10TbaQiq0CYK02Pe5QfQ	ok		TomW
@@ -81173,7 +81157,6 @@ handle	channel_id	status	current_handle	title
 @TranceCrowd	UC2oA_5JR_UdUblG9ym997uA	ok		Trance Crowd
 @TranceMars	UCjJMONbSEmMGpwUUhWXk0pQ	ok		Trance Mars
 @TranceNova1	UC49CVTMylNWPeuLiwQCjB7Q	ok		Trance Nova
-@TranceVision-d9u	UCrakfRP_MfBJazyYCpch_aw	ok		Trance Vision
 @trancewavesessions598	UCgT5PhIOb9EJ30GVPOJFwcw	ok		TRANCEWAVE SESSIONS
 @Tranding2-12	UCyFjCgGBW9AO72yiEs8i8Bg	ok		Best Tales
 @trangeWild	UCUiZtFj2j0h6tG0CAk1rsNw	ok		CURIOUS BEASTS
@@ -81458,7 +81441,7 @@ handle	channel_id	status	current_handle	title
 @TroveofAmbience	UCKcA-2Ad_oRrR47-3jUg0oQ	ok		Trove of Ambience
 @trovio12	UCjrUM5nYtEfypYYDlSimvpw	ok		The Trovio
 @Trovision	UCcVAyXDCwRntJZj6VkbM2Ng	ok		Trovision
-@Troyinvestt	UCV2zMqcSzvUcBw5csKw96ag	ok		Troy İnvest
+@Troyinvestt	UCV2zMqcSzvUcBw5csKw96ag	ok	@birvarmisbiromur	Bir Varmış Bir Ömür
 @TroyMcKenzie-w1y	UCiR1pwspMvpHF9wkPaGUSUw	ok		Words Sound & Story
 @TRP_AJNAL777	UCaipaeR3foDKyO9VwSWJjcw	ok		TRP STUDIO PRODUCTIONS
 @TRSTBROKEN	UCXWYz78k2LaHljq0BLb9Kgg	ok		TRUST BROKEN
@@ -81500,6 +81483,7 @@ handle	channel_id	status	current_handle	title
 @TrueCowboyStories12	UCNLyhX3w1aoOb6XeIpxKnGg	ok		True Cowboy Stories
 @TrueCrime-Wire	UCrBmpj-yyP7O9XFL6o_XvrA	ok		True Crime - Wire
 @truecrime.world1	UCDUZOXmTRoZgve8VBNK-TBg	ok		True Crime Vault |Daily Case Files
+@truecrime353	UCW5L71BBd-hHSwhok2IoCYg	ok		Money Mirror
 @truecrimeachievement	UCyYD5xjDdLTFlcpLwxx6ikQ	ok		True Crime Achievement
 @truecrimecasework	UCz1MoEmoSZPDSjDn7NtzyTw	ok		True Crime Casework
 @TrueCrimeClaude	UCS2jRU5s27kw9sjmH_6hG6w	ok		True Crime Claude
@@ -81873,7 +81857,7 @@ handle	channel_id	status	current_handle	title
 @TVMidnightMyths	UCYCPwzlmeFQq7S_qiQ1id6g	ok		Midnight Myths
 @TVOutOfContext	UCtXIWEsfSPllcOe6UWR04kg	ok		Out of Context AI
 @tvoymukalteen3	UC0KdYGXrRvJQo80CjVaKrxQ	ok	@neweraiq	NEW ERA IQ
-@TvParrotFolktales	UCPC-iIljZEofGx01xirx1KQ	ok		TvParrot Folktales
+@TvParrotFolktales	UCPC-iIljZEofGx01xirx1KQ	gone		TvParrot Folktales
 @TVSeriesReborn	UChV4OsFxkg_J3hz719PNQAw	ok		TVSeries Reborn
 @TVSpiegelYT	UCGzwhSoow9YxSidec5VV7qw	ok		TV Spiegel
 @tvstarsbiography	UCV728AidQhBMSFVLh13ORCw	ok		TV Stars Biography
@@ -82386,7 +82370,6 @@ handle	channel_id	status	current_handle	title
 @underthrough	UCt6-zpdEuxquRlV9bvj23Lw	ok		Under & Through
 @Undertone.channel	UC7x_Fdbq5B9aEEZo6JyOEbg	ok		Undertone
 @undertowfilm	UCRlf1TGHCTZbJaMaXC1Tosw	ok		Undertow
-@undertowmaps	UCrdO9xNE_cjknoGGbKP3LaA	ok	@undertowwithin	Undertow Within
 @undertowwithin	UCrdO9xNE_cjknoGGbKP3LaA	ok		Undertow Within
 @Underwoodjournal	UCNm01DpQbM0B63uNAscTNlg	ok		The Underworld Journal
 @Underworld-g1n	UCk-NV54x7283OQqdJtH1MgQ	ok		Underworld2025
@@ -82884,7 +82867,7 @@ handle	channel_id	status	current_handle	title
 @upsc_history_Ai	UCYCRaeGE7PJRlIZjgwsZfbw	ok		upsc history
 @UPSCVision-l1i	UC-iHDQjSxVo1vwDlxuu7X2A	ok		Gamer gggg
 @upsfunciono	UCtctlEUIncAiMMzLojcDoxQ	ok		Ups, Funcionó
-@UpsFuncionó	UCtctlEUIncAiMMzLojcDoxQ	ok		Ups, Funcionó
+@UpsFuncionó	UCtctlEUIncAiMMzLojcDoxQ	ok	@upsfunciono	Ups, Funcionó
 @upsilon2kappa	UCSay14E6-2T6N-xudZfcf_A	ok		upsilon2kappa
 @uptheredoniworld	UCzhbNMzniRrLhdrhs4jtbDw	ok		HE-CAT STUDIO
 @upticksmedia	UCNou8DdFR7q-KAoL0qrUYcQ	ok		UpticksMedia
@@ -83002,7 +82985,7 @@ handle	channel_id	status	current_handle	title
 @USAHotelZone	UC0CTPYeF5OnVm_ZNz58rdzQ	ok		USA Hotel Zone
 @USAInsideNews	UCkvXM73NsAybLtMfJng10dg	ok		USA Inside News
 @USAIS2026	UCjULN2VKVMvbeIWaqHZM_8Q	ok		🥇 America Insight
-@USAKidsAITV	UCJ196S-k8-BzB9A8Liechrg	ok		USA Kids AI TV
+@USAKidsAITV	UCJ196S-k8-BzB9A8Liechrg	gone		USA Kids AI TV
 @usamatheshadow	UCLjMsMRS61sL7F1a2LW3oQA	ok		Usama The Shadow
 @USAMoneyInsights	UC6cPAsZEky1EliCOnQVzkVQ	ok		USA Money Insights
 @USAMrStickman	UC9bwtT9-kZRJT1Ch39Jnjsg	ok		USA MR. Stickman
@@ -83750,7 +83733,7 @@ handle	channel_id	status	current_handle	title
 @VelvetJazzCafe2002	UCb5eTmyFgI-WDjZidKvLPAA	ok		Velvet Jazz Cafe
 @velvetjazzhaven-m8s	UCWTKkWIaU4ycXcpHDW1g8Qg	ok		Velvet Jazz Haven
 @VelvetJazzHour	UCZiaELbadoMFJTcX5oO2KQg	ok		Velvet Jazz Hour
-@VelvetJazzLoungecafe	UCoQpikRC3Vo4AJNaAcatd2g	ok		Jazz Lounge Relaxing
+@VelvetJazzLoungecafe	UCoQpikRC3Vo4AJNaAcatd2g	ok		Velvet Jazz Lounge Café
 @velvetjazzmoments88	UCs4OEN8JuBYkqpxsiJzPo3w	ok		Velvet Jazz Moments
 @velvetjazznotes	UCIBMl8hELWupwafa2cDIHkw	ok		Velvet Jazz Notes
 @VelvetJH	UC8Dzsu27ce66i-MMcUDD89w	ok		Velvet Jazz House
@@ -83862,7 +83845,6 @@ handle	channel_id	status	current_handle	title
 @VelvetTheatreAi	UCCAqZRjvULXURgw_Jz_utBg	ok		Velvet Theatre
 @VelvetThornStories	UCYLTs1ZokZSWKbspSMmW1vw	ok	@forgottenwestvirginia	FORGOTTEN WEST VIRGINIA
 @VelvetToneSounds	UCwS1HYnscfvsKd0DwuzY1Rg	ok		VelvetTone Sounds
-@VelvetTrapDocs	UCYGeG4uWNSuOg2CBG8MMGzQ	ok	@hiddencatchfiles	Hidden Catch Files
 @VelvetTruthss	UCQ9gfqk_NL-GW0UgbPxv87A	ok		Velvet Truths
 @VelvetTruthStoriesTV	UCTB1Yr77WS6Q2_br8ApNTtA	ok		Velvet Truth Stories
 @velvettunes-j9n	UCGHQTsKO2sDQyvcR8c_0XIQ	ok		Velvet Tunes
@@ -84118,6 +84100,7 @@ handle	channel_id	status	current_handle	title
 @Vgvlogs-04	UCs6yqYDB-4wU4YcUKzHD27g	ok		VG vlogs
 @Vheen21	UCyN3Qo-CKXbS5cC8IBA3ICg	ok		Vheen Ai Cinema
 @VHSFMMemory	UCBYuI0WiAnZ9eVtqdHQRICQ	ok		VHS FM Memory
+@viaductjourneys	UCsGlRd6Renpri5UYb0coQQw	ok		Viaduct Journeys
 @viajerodeltiempo_es	UCeUXFGiWGvscb4U554Z7Mgg	ok		El Viajero del Tiempo
 @ViannyCinematics	UCv0c4qdqmmNq4D4oACdhGLw	ok		VIANNY CINEMATICS
 @viarlaishorts	UCgwYrFYMe0mgi6apeZ_Wkag	ok		Ai shorts
@@ -84818,7 +84801,7 @@ handle	channel_id	status	current_handle	title
 @VisitorC137	UC5sEi2Kp__QzrizBYQh354A	ok		Visitor
 @visitsnail	UCiSQJvdECWOiyzGSVpqRZ3g	ok		Brumbleberry
 @visitvietnamclick	UCb04FFyZMFvM8zAZprotntg	ok		Visit Viet Nam Click
-@VisiónEspañola	UC218ogo6IcUNFPITMsEa32g	ok		Visión Española
+@VisiónEspañola	UC218ogo6IcUNFPITMsEa32g	ok	@visionespanola	Visión Española
 @visomitales	UChdBofpINTNjUhmmvyktuqw	ok		VisomiTv
 @VisonNovaAi	UC3VeXRCkzeO6SmEUxDo_S9Q	ok		Vison Nova Ai
 @visou_official	UC7BFwiku2ttMu1IH-Trc7tQ	ok		visou | Wissen, visualisiert
@@ -84896,7 +84879,7 @@ handle	channel_id	status	current_handle	title
 @vivianrobertson59	UCEEydJ2MofoCcUMZMR8rUEg	ok		Mafia Sweet Love Stories
 @ViviansCooking	UCwQWExkbSGcp3PgaL8veVrw	ok		Vivian Cooks
 @VivianSinclairStyle	UCfDezkF4P9FNxrD6PFGCoPw	ok		Vivian Sinclair
-@Vivid-Tale-Clip	UCMS2f78JLGiyyysQJIxJIeg	ok		寵愛百分百
+@Vivid-Tale-Clip	UCMS2f78JLGiyyysQJIxJIeg	ok	@寵愛百分百	寵愛百分百
 @VividASMR0_0	UCH5M_R2xyeBPzFgbXq0-Img	ok		Vivid ASMR
 @VividAudioLib	UC3CXcztk5NXjsKhoeV3z9JA	ok		Vivid Audio Library
 @VividBotStudio	UCJcnIRxBAljqI8XPE4BTZaw	ok		VividBotStudio
@@ -85177,7 +85160,7 @@ handle	channel_id	status	current_handle	title
 @vonguyen8508	UCBxACkAbzsQi9AuofFTUHRA	ok		History Lullabies
 @Vonn692	UC9n_hE42_jEm0pq5B_6dFyA	ok		Vonn
 @Vonrad-m3s	UCTvDRzUkjtletFLQnYc08Mw	ok		Vonrad
-@vontaindaniel1	UCpFg-ofa-sL2YwFRzjH3ysQ	ok	@embercountry1	Ember Country
+@vontaindaniel1	UCpFg-ofa-sL2YwFRzjH3ysQ	ok	@vontaintruecrime	True Crime With Vontain
 @Vonzki-h5u	UCiV6EZbwC-X9c5cWnX7vSgw	ok		Vonzki kids story channel
 @Vook.Shorts	UC-L9tD0jsg47DSh6qZg49IQ	ok		Vook Shorts
 @Voooooooss	UCEi_c4aF_YK2xQKORrAz-UQ	ok		Voss
@@ -85684,11 +85667,11 @@ handle	channel_id	status	current_handle	title
 @WarZoneHFY	UC3tyj0TV046ZW1YS2IPRTgg	ok		WarZoneHFY
 @WARZONEINSIGHT-s4t	UCaxTI9R05Vz8OFbUGXyLcOw	ok		Warzone Insight
 @WarZoneRadarNews	UCfafBw7oZmzdfbYjqRnAvXQ	ok		WarZone Radar
-@warzonesecret1	UCYTAQHZo9YyKRHXyp203Vng	ok		Warzone Secrets
+@warzonesecret1	UCYTAQHZo9YyKRHXyp203Vng	ok	@dreadly-e1d	DREADLY
 @waseemstoryanimations	UC8Kn83g-mAVSHQgxtkfJX5Q	ok		AI ANIMATION 3181
 @waseemvlogs786-k7j	UCi5_5vjUhbBOxnlGC7J0NXQ	ok		Waseem Vlogs
 @wasessenerzahlt	UCINE8f3xHxPmRbvp4XqvqVw	ok		Was Essen erzählt
-@WasEssenErzählt	UCINE8f3xHxPmRbvp4XqvqVw	ok		Was Essen erzählt
+@WasEssenErzählt	UCINE8f3xHxPmRbvp4XqvqVw	ok	@wasessenerzahlt	Was Essen erzählt
 @WashingtonMinutes	UCVKN8FMWC04PFvEjw_nF_Pg	ok		Washington Minutes
 @WashingtonTruth	UCxFUtwyCNgqklw0Z1PfbxXw	ok		PowerDrive Updated
 @washinhitsproducoes	UCIQ_ib2bc2gqj-HNQScO7Dg	ok		WASHIN HITS PRODUÇÕES
@@ -86022,7 +86005,6 @@ handle	channel_id	status	current_handle	title
 @welcomedailyview	UCdDK7gsIFXKGJbBb9fMYR9Q	ok		Daily View
 @WELCOMETOMYBADSIDE	UCDhxoQddKS0A1_ZEeUNyEuQ	ok		WELCOME TO MY BAD SIDE
 @weldpro23	UCClIEhn8S1qZ0cgH47fryQQ	ok		WeldPro
-@welikecutecat	UC_MWrxqkIL6BbttYx0oCYNg	ok	@jhou1204	JHou
 @Well-g9x	UC0ySbw65p08uAXLRUxSC8zQ	ok		Wells
 @WellFedFacts	UCj_7KU-crfzwLQEUG8SRhvg	ok		Well Fed
 @WellnessforLife-w8b	UC1XGbsYSCAsntytJUDef_7A	ok		Wellness for Life
@@ -86296,7 +86278,7 @@ handle	channel_id	status	current_handle	title
 @WhatIfCorey	UCf3r5Zapod5aTiTFZ0QjYyg	ok		What If Corey
 @WhatIfCrossovers-d2e	UCCJcEhp3XxgcFuwR-wD-eQQ	ok		What If Crossovers
 @WhatIfDance	UCqSO2nKiQZ-zTy4cfMjZU5A	ok		WhatIfDance
-@WhatIfDayShift	UCbtvBNdvmZs5hcBb3eFtyXQ	ok		Map Moose en Español
+@WhatIfDayShift	UCbtvBNdvmZs5hcBb3eFtyXQ	ok	@mapmoosees	Map Moose en Español
 @whatifexplainedtv999	UCIEoe8akOB624rom2nzxzCw	ok		What If Explained TV
 @WhatIfFruits	UCzbIUF5oeqQLfscTNsGxpIQ	ok		WhatIfFruits
 @WHATIFFYFILMS	UCH3GwaC9oc6MIaDsDQgPxNQ	ok		WHATIFFY
@@ -87021,7 +87003,7 @@ handle	channel_id	status	current_handle	title
 @WildWestDiaries-z2b	UCGkzQ_hDmaIDJx7Nt0uZ-dA	ok		Wild West Diaries
 @WildWestEmotionsYT	UC2Nx4UN96wbnYlBMABo5Vww	ok		Wild West Emotions
 @wildwestEnglishstories-k8y	UCbaYWyHol5-63Y6cQ6BhHvw	ok		wild west English stories
-@WildWesternTalesk9y	UCpOw20hZDSobIkaJZqMndEg	ok		Wild Western Tales
+@WildWesternTalesk9y	UCpOw20hZDSobIkaJZqMndEg	ok	@bestrobloxanimationstory2y	Best Roblox Animation story
 @WildWestFrontierTales	UCTux-IwyTbIQQCT0K128I4g	ok		WildWest Frontier Tales
 @WildWestHearts-b7d	UC-GLGXdVjAXWsrZwXo9G3OA	ok		Wild West Hearts
 @wildwestjustice-y1n	UCRc4zSvtZ3GQfQewG3HIbMQ	ok		Wild West Justice
@@ -87159,7 +87141,7 @@ handle	channel_id	status	current_handle	title
 @wincatai689	UCgR9cV3xbmkc33L5G5Z81_g	ok		AI Cute cat
 @WindbellTalesASMR	UC73Z0hjB3j2IoEugy7Rweuw	ok		Windbell Tales ASMR
 @WindborneAnime	UC986xtTCa02kAASrHNmHMRA	ok		听风漫剧
-@winddriftlofi	UCM7u0zotP5HJiG-5U7wyd8A	ok		Loofii
+@winddriftlofi	UCM7u0zotP5HJiG-5U7wyd8A	ok	@loofiiishere	Loofii
 @windiyulianniwlindiyulianni	UCOni_IlG03o3mT0s1sMlLyA	ok		Windiyulianni
 @windlofi.	UCPb7HS_gEFJYV-1IOrKIUKw	ok		W I N D
 @WindowCornerJazz	UCkjav95Jy0IxPn4Vikd528A	ok		Window Corner Jazz
@@ -87906,7 +87888,7 @@ handle	channel_id	status	current_handle	title
 @ww2dispatchh	UCjtXSIPyazqbm2ll1BxpEsA	ok		WW2 Dispatch
 @ww2documentaries90	UCPj4HLj4Xno5f_egANKUcLA	ok		WW2 Documentaries
 @ww2documentary1	UCVRmdXwxzV9TTZERiZjEgtQ	ok		WW2 | Documentary
-@WW2DocumentaryForSleep	UChtFU1Yia9QlsH0_3kSNDaQ	ok		WW2 Documentary For Sleep
+@WW2DocumentaryForSleep	UChtFU1Yia9QlsH0_3kSNDaQ	ok	@the-fifth-star	The Fifth Star
 @ww2documents	UCN54rLWQt8QugIcE18ilm3A	ok		WW2 Documents with Steven
 @ww2dossierr	UChjdsX71krIrJ4WFyZYFvYA	ok		WW2 Dossier
 @ww2dust	UCM0-vMQvn1Y-qCCHMDYPpJQ	ok		WW2
@@ -88346,7 +88328,7 @@ handle	channel_id	status	current_handle	title
 @yantraflix	UCLMuPZkfbJ6j3Vjk1vlsruA	ok		Yantra Gen Cinemas
 @YantraGenEntertainments	UCLMuPZkfbJ6j3Vjk1vlsruA	ok	@yantraflix	Yantra Gen Cinemas
 @Yantungtoys	UCC1AMNxMwC6CNkX8gl-57IA	ok		Yantung toys
-@YanvyGhibli	UC699BOvq6xezkotKNgTZJEQ	ok		Yanvy Ghibli
+@YanvyGhibli	UC699BOvq6xezkotKNgTZJEQ	ok	@nowhy-l1u	NO! WHY?
 @yaoiblossombox1	UCmux35brwl6HIFFBuel7JLg	ok		Yaoi Blossom Box
 @YaoiRecap25	UC6_SOWceY1_LEeBMpZoPYzg	ok		Yaoi Recap
 @yaoyao8866	UC_wFVsA9do4LfmKudQKvGYA	ok		瑤瑤AI短劇
@@ -88431,6 +88413,7 @@ handle	channel_id	status	current_handle	title
 @YellowPurple	UCNqYc-ojesF6AbXwiWdZbeg	ok		Yellow Purple
 @yenpham8346	UCeKD_vKyES8Ixdpnu9q2xGw	ok		Twin Audiobooks
 @Yeongwol_AI	UCYoV7meCjMOEB-n6EUZ5R-g	ok		Creator YW
+@yeouncinema	UCBSeLolrVIL84Dytf6VFVtA	ok		여운극장 YEOUN
 @Yesayya_Songs	UCyG0Rxd4pu6LS4paNeQTTzg	ok		YESAYYA SONGS
 @yesbobo_songs	UC-C87fNI3roqju7dkm__dmg	ok		Yes Bobo - Baby and Kids Songs with Nursery Rhymes
 @yeshhh-b4k	UCtWiCA_xo1fpdHlk48VV2NQ	ok		yeshhhh
@@ -89254,7 +89237,7 @@ handle	channel_id	status	current_handle	title
 @ZielonyWarzywnik27	UCgfNsAczKuQJQQFz-3Uma1g	ok		Zielony Warzywnik
 @zigglepop-official	UCsqilKbinHFlpg3daTc6xxw	ok		ZigglePop
 @ziggyfunny-zf	UCHmUdzAriQFEEmx4513q2kw	ok		Ziggy Funny
-@ZiggysQuest	UC5IlwUlx9yjalxXT6oYYBeg	ok	@dramflxhub	DramFlx
+@ZiggysQuest	UC5IlwUlx9yjalxXT6oYYBeg	gone		DramFlx
 @zigmeowmama	UCqbpWpXfsV_44a_hO-zmsJw	ok		Mama Cat and Zigmeow
 @zihad_ai_official	UCm9l7CQmSRD3s6ovSUheNJg	ok		Zihad AI Studio Official
 @ZihStories	UCQcloRyC-eG9woR58hJubAg	ok		Zih Stories
@@ -89509,7 +89492,7 @@ handle	channel_id	status	current_handle	title
 @Zuri_AI_Studio	UCK1Dfr9f-h7o4-ey9qB9DQw	ok		Zuri's Studio
 @ZuriChronicles	UCoEKrTthEbdhTX5ADDNBw9w	ok		Zuri Chronicles
 @Zurikora	UCuw4q8dYYXl1nv6xQOcSXNA	ok		Zurikora
-@ZushayaAiWorld	UCJofh7Grh8QeL4TTrdWqoZA	ok		Zushaya AI World
+@ZushayaAiWorld	UCJofh7Grh8QeL4TTrdWqoZA	ok	@unfilteredsubhan	Subhan Unfiltered
 @Zutto-playlist	UC1mMu36rCzv9JaJdNEpoVqA	ok		Zutto
 @zuxabuilderbot	UCudb7NbyOEOgUSickwLylMw	ok		ZUXABUILDERBOT
 @zuzu-toons-c4u	UCmM4obpuHJ9egnyZ_1ehfSg	ok		Rhymevilo
@@ -89903,7 +89886,7 @@ handle	channel_id	status	current_handle	title
 @新建4-f8i	UCW7aYv3DkQ17ZRDPs1P5q_w	ok		Film Pendek dan Serial TV Terbaik
 @无眠剧毒物语	UC9kHvnhNbb5sPoWCNx4bcJw	ok		无眠剧毒物语
 @日本レビュー	UCTm966U0Y46IJAKxdKeSmsw	ok		日本レビュー
-@明かされた起源	UCTW5syJDam8-wfRwUjrpdjw	ok		明かされた起源
+@明かされた起源	UCTW5syJDam8-wfRwUjrpdjw	ok		BODYCAM REACTION
 @星河劇場-s1x	UCShY-j5uAy1mtrRcBVBQ7tw	ok		星河劇場
 @星洇漫劇社-c8k	UCykIP95fbVk0Otzq01GnXcw	ok		星洇漫劇社
 @星火短劇	UCkXBkAYezobt1iCE7FdHcUA	ok		星火短劇
@@ -90244,7 +90227,6 @@ handle	channel_id	status	current_handle	title
 @예능압축zip-o4s	UClrhaPG-W6f54Di8YOlWh5Q	ok		예능압축zip
 @오늘도빵	UC8xxHP-av-Bg62WQaQsUf2Q	ok		오늘도빵
 @오늘쓱봐	UCHlm2Dx8J1rVIgk3wTP2a1A	ok		오늘쓱봐
-@오늘을말하다_NEW	UCfPF5iRUPExSHkCO9zayEfA	gone		오늘을 말하다
 @오늘의썰노트	UCa9mv0dPjF1Dpmi95pnPtHA	ok		오늘의썰노트
 @오늘의한국-z7e	UCsSkH1-5QQghzEEcB7aT-Mw	ok		오늘의한국
 @오래된설계도	UCBJQGGPEKmuD9fy6m4CzfHQ	ok		오래된 설계도
@@ -90297,7 +90279,6 @@ handle	channel_id	status	current_handle	title
 @크리에이터밤띠	UCB_MdOc5-5O37is1AC34mCQ	ok		AI 크리에이터 밤띠
 @킥킥상명학	UClAAqyQNUWShN9Sng3O1ArA	ok		킥킥 상명학
 @텍스트캐드	UCM5ivwc6PI1fbg-oGDHJWmw	ok		텍스트캐드
-@판타지공주	UCNoXPQLxWIBx4kXnRlHEv6g	ok	@ai_goodfilm	AI GOODFILM
 @팬심공방	UCOuMmMuqGtyPk-AYaA5q_6Q	ok		팬심공방
 @퍼피휴게소	UCT9DkmXw1GdFb97CNEyHTgg	ok		퍼피휴게소
 @펀펀TV26	UC0Nef-8-SjMKSFImdOiZtfQ	ok		펀펀TV26
