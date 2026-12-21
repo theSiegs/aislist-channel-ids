@@ -1,9 +1,9 @@
 ! AiSList warnlist by YouTube channel ID
-! Source: https://github.com/Override92/AiSList/blob/a61bf6c196452fb59b1009030d9fccc996a6f2c0/AiSList/aislist_warnlist.txt
+! Source: https://github.com/Override92/AiSList/blob/2370a282c1705ff0c493767e31c99cafd01305e1/AiSList/aislist_warnlist.txt
 ! License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), by the AiSList contributors;
 !   converted from handles to channel IDs by https://github.com/theSiegs/aislist-channel-ids
 ! Format: one channel ID per line; lines starting with ! are comments
-! Channels: 1465 of 1490 entries (0 not looked up yet, 1 with no channel, 2 deleted)
+! Channels: 1468 of 1493 entries (0 not looked up yet, 1 with no channel, 2 deleted)
 UC-3EFheERl1W1z7IwmduzTg
 UC-4jBCkBdDLoxY_zrYkW9iQ
 UC-8tvuLTOvHt0q3CGBNsIuQ
@@ -165,6 +165,7 @@ UC6Hdb0rYhUk-11ZfgirRHoA
 UC6Iaz96RkYE-MOjnq5NPgqw
 UC6Lsx3Tgjs4A54rQJE10PKg
 UC6Lwv5jV4jZ2CcqxMT7GoVg
+UC6MQBzkP2-4EfhCe7QlN1_Q
 UC6NKG05LJRjwnI3Gc6-UmSg
 UC6NOA9puYPy_xZHArAPHWyw
 UC6OFGusZ5H7oXQZeKuOydHg
@@ -507,6 +508,7 @@ UCLYiXjmjNssmxXs5lGhJNbw
 UCLbv2cfPU3kn1-OuzP87Qvg
 UCLoe46vokIWT50lOoqcr5kg
 UCLp2cR0NxY60YM5FwabfgnQ
+UCLpG1PUwBMc0qsdBH5Vq3bQ
 UCLrEnhme_6p29fKrwBMXqnw
 UCM02SXOvv2r8-F2bA_FTONQ
 UCM0YvsRfYfsniGAhjvYFOSA
@@ -1044,6 +1046,7 @@ UCg42eFhfw3VMvoxbnmNS74A
 UCg856ZKuI8NZ4aKupRCjPOw
 UCgEEamOZGJ5W5YzWtSKhGOg
 UCgG_Io05vof57-NowIkHf0A
+UCgGqR_4m9RB53Nuyb7ynwQQ
 UCgITnYOtD8EN_6XcIYv5U5A
 UCgJFQVCc44eJM96kFAWIrcQ
 UCgKehuPjghhQu-gq1EeM7IQ
