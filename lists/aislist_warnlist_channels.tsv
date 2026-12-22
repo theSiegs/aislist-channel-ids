@@ -1,9 +1,9 @@
 ! AiSList warnlist by YouTube channel ID
-! Source: https://github.com/Override92/AiSList/blob/6dfb1954af788d7e3b95f1a86dbb5395b06c6965/AiSList/aislist_warnlist.txt
+! Source: https://github.com/Override92/AiSList/blob/1c8df00586ea92480df44fb1b19a09f0d2ad2612/AiSList/aislist_warnlist.txt
 ! License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), by the AiSList contributors;
 !   converted from handles to channel IDs by https://github.com/theSiegs/aislist-channel-ids
 ! Format: channel ID, a tab, the channel's name on YouTube as of the last check; lines starting with ! are comments
-! Names: 1468 channels
+! Names: 1477 channels
 UC-3EFheERl1W1z7IwmduzTg	shhupclips
 UC-4jBCkBdDLoxY_zrYkW9iQ	Fashion Model Look
 UC-8tvuLTOvHt0q3CGBNsIuQ	State Guy
@@ -129,6 +129,7 @@ UC4NxuPZPsNLwHZNruUwyLFg	Small Business Risk - Expert Strategies
 UC4PbUKZspIiJUF_SpYIjHrw	Dennis Gorcea
 UC4RQApd_RbriXHgdvnzsiaQ	Golden Rewind 1960s
 UC4TcrghEPHEHxWq-TvtmA9A	MiliTech
+UC4dCl73e7RkPtoXacefOBBA	Runway Revealed
 UC4flZ-DVneV-yy3Izp4YLzg	Chris Explains
 UC4kn_eKQQ1msJMq3fxdaihg	Courtroom Reckoning
 UC4lDreBKFQHmm7s_SF-qaig	Adamrose
@@ -228,6 +229,7 @@ UC9KwnRIYNLU3EsHcJl7OPxg	USA Uttam
 UC9NUEIVt0LPz0KA4SUWO9Hg	Iris Ogli - Modeling, AI Animation & Game Assets
 UC9O9_9zANfvSCBuZlCljSIg	Beast Builders Polska
 UC9QEniv5uDMsuS5glpB7vTA	SpongeTruths
+UC9RPSLSg51LijHjBgfaPFrw	Estrategas de Guerra Gaming
 UC9TcuDlGy9FTaYxhkOet0Ig	Frugal Solutions
 UC9Y1gzJl13t9ltjzodyUvbQ	What If Animations
 UC9_ooyjboFvw-zEITlKaa-w	Nick
@@ -481,6 +483,7 @@ UCKf7zxFPx5cIevpr3iHSBrg	Big Gun
 UCKmo0_6vu9XhOWsfOKSjbmw	TENNIS🎾GAME
 UCKoo9Wmjawt9F3NI5L4wdnQ	Unicorn Shorts TV
 UCKpSeX1L6Xqk8td7O1ChfgA	Curious Elephant
+UCKudD3b4NC8JfRVMFTrtOEg	The Gnostic Sun
 UCKwk_aV0yL8e_xe_NYQLROA	Jay Reed
 UCL-TofzedtcmjmeH8X8hWjQ	Evo Inception
 UCL01QG9rG7Nvv5OBRZ7P-Fg	BTN - Historia
@@ -726,6 +729,7 @@ UCUpppsP5x1KHIAwfIujFMIg	世界短劇
 UCUqRWGc0nUIaZXI6oSZ8n_g	butter 🧈
 UCUrWvZICgoAnxPFnC4e0YFg	Calm Keys Music
 UCUvkPEm38w6pq8w5QYgtPPw	CyberFlow
+UCUvv0UBSphSkGa1m_NRbmWg	Skill With AI
 UCV0COfVgeu-nKCj-wjSHIhA	The Dictator Lab
 UCV269T352IlIFMot1Sqx1BA	Squintist
 UCV3Zz9T8JXT_4n4el4JFYQw	Movie Memo Recaps
@@ -812,6 +816,7 @@ UCXwLYoHrGsiNe3MfGv_3AMw	Economic Edge USA
 UCXyGci8VnLysFbf4GHz4QYg	Warships & Warriors
 UCXz-2IV8M1tnfYnMa3pkJAg	cantimpaloo
 UCY-PrcA-mjq3OhgsAH9C52A	Dan Dingle
+UCY1UbbN5qU06Z7BV1ULkNpA	Mundo Scalextric
 UCY4v398gTpZteqZEi1hnrxQ	Comfy Cozy Cafe
 UCY5DRB8dpr4oMdzl4-gQf7Q	States Debrief
 UCY63iHl4jNNqh5dUO_4H3oQ	VANGUARD Ambience Signal | Selcuk Celebi
@@ -1140,6 +1145,7 @@ UCkZSlTQJ4kdyDCLcICvkkeg	dnadz
 UCk_wgIOz9m9ZZMi5jXTVPpA	Roar Channel
 UCkc5sjf1O41JSa8ASuwKXWw	patienceiskey
 UCkeA3fTr4I6Way_WwZcERkw	Expedition Studio
+UCkea75GYCg66tR-qSPQOpEQ	Senkiri Ch
 UCkgakTe8jwcAVJSSJwKdvCA	Vintage Vault TV
 UCki3MJBSjXfCxdNSBFYMMIg	Targaryen Prince
 UCkp3UF7FTtB2FapW1D-_mUw	fairy fun
@@ -1319,6 +1325,7 @@ UCsBmu8BT6_ZbDUN-_eOoMgw	idgolu facts
 UCsGxeJO-apUDHKP_MPoU3Xg	Orton
 UCsRRBwwrnsmG-74hqUcq-Qg	REGULAR CASES
 UCsSWzBu6bg_GoUwWH9-C8qQ	WED - Fail Zone
+UCsVYgZ92f6aa7cGUP50oFEg	SC-XP
 UCsYwn1d-h0YHaCEJpNCvIqg	Authentic Traditional Chinese Medicine
 UCsZYDGikOKdA2utMxcUyvQg	VoxImperialis
 UCsbzc6NKF8LHmH8Yz1T_g9w	Edgar Bro
@@ -1368,6 +1375,7 @@ UCuRW6_Vg-8YQHkw_uIqrInw	The Economic Edge
 UCu_HEJvy-KDN3b8PcApNTFQ	Sim Terminal
 UCuafbSPEs38I5u7aFSpUHOA	The Movie Codex
 UCukBh_hmQ8CixugFmxrzagQ	Kanał Poznawczy
+UCuuzLwF8mnya9nuocwlidIg	ODDLYŸ
 UCuwy7s_JleH6gCAQLTxcdUw	Rhy Elliot
 UCuyvaRuDaB-0T8ZlVERzyug	Drama Glitz
 UCv3rTCoDnWzzchl2F34IBUA	Stock Studio
@@ -1411,6 +1419,7 @@ UCwtdEy7oKzuKy5NLf67KQjQ	CodeInc
 UCwtjSfAqgIU3I6S7OhsjpWw	TechLine
 UCwtwYGIw8jC6fbAsQBAEcmA	CineGlobe
 UCwuDapbtgOoQGAWNXBXYZng	故事小窩
+UCwxriWld-EKfP_R50GBvXyA	Discípulo de Satoshi
 UCwya-oGbqjD1XCxZAZh6DRg	NamCar
 UCx0PZmCXTyqiCd07Kemrp5A	Slop Architect
 UCx88hWQrq8fWZnpsiZZBqnA	Our History
