@@ -1,5 +1,5 @@
 ! AiSList warnlist by YouTube channel ID
-! Source: https://github.com/Override92/AiSList/blob/5f1cd48720381e4fb1acf0d86fb0540a7e12bb63/AiSList/aislist_warnlist.txt
+! Source: https://github.com/Override92/AiSList/blob/fee40263173340e35f44b431cbba4acf8b1da574/AiSList/aislist_warnlist.txt
 ! License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), by the AiSList contributors;
 !   converted from handles to channel IDs by https://github.com/theSiegs/aislist-channel-ids
 ! Format: one channel ID per line; lines starting with ! are comments
