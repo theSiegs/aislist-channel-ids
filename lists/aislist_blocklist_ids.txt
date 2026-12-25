@@ -1,9 +1,9 @@
 ! AiSList blocklist by YouTube channel ID
-! Source: https://github.com/Override92/AiSList/blob/311ccf9e3a2f6bc4744e7bc5e9c5ac8ae24f0671/AiSList/aislist_blocklist.txt
+! Source: https://github.com/Override92/AiSList/blob/7b41e427aaa84c7c3cd1df44ef0e68dd1aa4f2d4/AiSList/aislist_blocklist.txt
 ! License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), by the AiSList contributors;
 !   converted from handles to channel IDs by https://github.com/theSiegs/aislist-channel-ids
 ! Format: one channel ID per line; lines starting with ! are comments
-! Channels: 90592 of 92484 entries (0 not looked up yet, 5 with no channel, 29 deleted)
+! Channels: 90576 of 92420 entries (0 not looked up yet, 5 with no channel, 16 deleted)
 UC---VSS6clgbT9mXRPqzzZA
 UC--0UqGwM7yRxGwoWVLIOwA
 UC--4XQRRSgqOI1e0Zmj94Rg
@@ -20787,7 +20787,6 @@ UCDW8RWX-SKj5MShqccsV44Q
 UCDWAgvUxpPBHQaodgfnbNkw
 UCDWIbs46D56nXQGRl2UZcSQ
 UCDWIwXaY7oY4441GP0e70CA
-UCDWO22tG2RilVXPub1V1Z4g
 UCDWSKx_2wi1MDXRDECGc7cw
 UCDWTbFvaSpqvtxTfxA5Eztw
 UCDWTjK8Momc_oygjK3KhuVw
@@ -26223,7 +26222,6 @@ UCHM-CdgJ4w7Cer2dI0ypjaA
 UCHM3c3KXVw4QSnbMd8nO0dQ
 UCHM8lxoIFKMnOe4_661BRuw
 UCHMBjvAx6zi5vEdgNTM-QYQ
-UCHMD3AE6tQPkfquFUzCV6Og
 UCHME_07dq7G0b6FmdYAXDng
 UCHMIW_kxjgkCG4Mha8kOgUg
 UCHMIiGVHpPVPushyF6cfr9g
@@ -29328,7 +29326,6 @@ UCJYwBl2bYnzlOuTC7WEhTnQ
 UCJZ0waOgPqcERVef_0JIUuA
 UCJZ2t0wrJviS8bnromjPeEw
 UCJZ37-OTpAEtnFrpz2GkpIw
-UCJZ8xYpoow8pARzh4dXZLXw
 UCJZCCndlOXLto8K5OUQyZWA
 UCJZD36adbw-B_Th06IR_mFQ
 UCJZFvrg3xOEUb4W7DQNKKyg
@@ -31653,7 +31650,6 @@ UCLCw9rHsk6pnsQpo-D_l8kQ
 UCLCxTL-ixkHKF4zC0al7wzA
 UCLD1_NmIiKOCcFLyPMV_ttg
 UCLD8b85wuDEei8h9k0LWG4A
-UCLDAf0XUr19nwnxpbRvTdiw
 UCLDI9NGc3cG63JVBhn0wK8g
 UCLDJgZ9sZ1crpx-MYzoc6Vw
 UCLDTE0ZNyLjxwjM0QukInqw
@@ -33466,7 +33462,6 @@ UCMRkG6Z03YDVTvfiOOWuNdQ
 UCMRkY1IaJqzEirMlVGw6W7w
 UCMRmCSv2jQvagfCEYzvKn8Q
 UCMRoyu7re47ZACFRTrk9yEw
-UCMRqGTr9w1YkYKyXI3xjwfw
 UCMRta9HA7T52nNFPtk8Huvw
 UCMRyQOgKZOi2aWt1nxH1ozQ
 UCMS0aIfzpcQwfO4t9dFX1bQ
@@ -45144,7 +45139,6 @@ UCUeGm57d-Mc32lxeJfC8sXQ
 UCUeJlal9G0BFqn8yXuM0d9Q
 UCUeRcqWIwhK9TxAjuVgddmw
 UCUeRiOc-Rh3vH5DT8zp8ETA
-UCUeTZUcEeQ1ToH6xcfXRx4g
 UCUeV4BCgAAXU8Z1a1I9Ychw
 UCUeV8i4B0rZDK4OZkJURhBw
 UCUeVuGEpqf3sAV5Hwf4QA-w
@@ -50611,7 +50605,6 @@ UCY_Y5ROxZho_HFS51TjQRxA
 UCY__Fn6Zfne7d-5HE39cPBw
 UCY__lFKUjXDaG3b8UqGB2gQ
 UCY_bIReQfRJy2UknPsFOveQ
-UCY_eMB-B-XhripbXguAkzPw
 UCY_g2H4qUGXgk41vNCDgVxQ
 UCY_j9IQ-rSSWDxHjVowAgBg
 UCY_kskhIR9N7lcou0FZPc8A
@@ -55736,7 +55729,6 @@ UCbDe2t_6xNynmmSLaXyljdg
 UCbDhDpB3YVr6jrNrWD0uMqQ
 UCbDhRq6SaHYxUkkFhyJEA_A
 UCbDjozB9BpRrdfP1l7-wmFw
-UCbDkMSsW03yXMvHCpOU3H6A
 UCbDkdKOSYCRBMGWreth_jKQ
 UCbDnxOVFZGv8khx3uHuFLcA
 UCbDp2b5skqibSefomQpwkWw
@@ -57574,7 +57566,6 @@ UCcXQsH1-_6SYWVqH8eMyHYg
 UCcXRuNl_0WxlF2IvAnu54DQ
 UCcXSwjUcXbvPjt3pWUNuQ0w
 UCcXWEkmQOBQxAWcJ_r1TKDw
-UCcXY9UC9_tH3CGsesyU5Tig
 UCcXYY7-2bJvWMbyLR5U0IlQ
 UCcXao_rPJmC8n3eh3r7MmLg
 UCcXattmGmffRTVquXzbfWvA
@@ -66953,7 +66944,6 @@ UCj6B91-ep_-eOa6dYPCrrYQ
 UCj6DFDMhvqK4mQ-jbr-hSqw
 UCj6MFa218AfA50e5T-ANNeQ
 UCj6MVIOEuoABOL4sfYf11gw
-UCj6O7c1CjPwjFwWqh64-eTQ
 UCj6OugE2FpXZF-AAkpFSE8A
 UCj6XIiANau9hZ7BraXBvVrw
 UCj6XsRNSrzyKod_m6zw1tgw
@@ -70776,7 +70766,6 @@ UClso0CIPuObmdb7XUOkr5WA
 UClstUhLnRGLOrefQkKOO2CA
 UClszOED4E6ZgtXuzw2SOIVw
 UClt-Du2m07iAISWUq-zRUqQ
-UClt2P-0oHXWnr1JlCbID5gQ
 UClt3JhSBfBBI7CglsXUug1g
 UClt44G5jQD18L3Z7WkTZm8w
 UClt6FWCZ2_oPyucA7qN0Mbg
@@ -74811,7 +74800,6 @@ UCoobB0GOYyBJdo6yEt4CknQ
 UCoocTtO3Hm1HUmOZ2tuHF-Q
 UCoocn7VPQgqOlP0poUgcrvA
 UCoognDrMo0YH0sd8TGclxyw
-UCoohUoA26BDj1dwf7Mam4qg
 UCooiJ9HIvcHOc0PELrFgh0g
 UCookZWjDxEXC57EDVXGClDQ
 UCoopt0ETggLqq8_k1ijSUGg
@@ -79601,7 +79589,6 @@ UCsC46LlYOdP8QQnXbAjw_ow
 UCsC576l8guwqLh6kul3XyFQ
 UCsC7Q2IgiZtO-wIJzcZgC7Q
 UCsC8-6ek-mkVn9BN1jPs88w
-UCsC97hAeGja2YbQOhPKAJgQ
 UCsCAHfP9usSY0n93_BICIiw
 UCsCFUAkVpVjr0cmw1bFzc9w
 UCsCFdEeRa-xI8bjLiR64EHQ
@@ -82124,7 +82111,6 @@ UCty5UlU4P2JhIHvbjGw3voA
 UCty7y3w1jvebfnD8utGZiFA
 UCty9JUy6QBHNRN5xSHMLm8w
 UCtyCvaWO1iXOxOY1M3ZrlyQ
-UCtyDsePmKv4jsmSgoGraVEw
 UCtyE8gnVgXq_la3yZXbcQsw
 UCtyEhOTxGx45sljlfryc6jw
 UCtyIFoylPNcgMzUwIdR44Dw
@@ -82610,7 +82596,6 @@ UCuHWR2cfRm9MluTKE6gJvvg
 UCuH_ufVnd5Eth6ieeVG5dHA
 UCuHbLoHdgNaWRRFK4kIcfvg
 UCuHdtW5xaERBWPTv_ozeFWQ
-UCuHduHtWWyyJ3T-UgKxwZKA
 UCuHfoDLE4J-1ds4pLHk-sug
 UCuHhBG8m3Ye-tltAjZYJn9w
 UCuHmPUjA5rMAnNXbdIZ7qGg
@@ -85423,7 +85408,6 @@ UCwGo-92d8OttzwDmY-0_nbw
 UCwH-TcP1cN-X1fbKLwh6JVg
 UCwH-lORF3rBFef9gk8HGwUg
 UCwH0dZK6bjUk8sxl7QpKdyg
-UCwH3M33DaUUH3K73KV1GBYA
 UCwH8vhxtC3FirSwSv5xNa1g
 UCwHA2l35rrP7ca8ix0cz5kQ
 UCwHEFzXjh2e0f5TgcvUDObA
