@@ -1,21 +1,21 @@
 {
   "lists": {
     "blocklist": {
-      "channel_ids": 94127,
-      "entries": 96167,
-      "gone": 27,
+      "channel_ids": 94091,
+      "entries": 96206,
+      "gone": 33,
       "missing": 5,
-      "ok": 96135,
+      "ok": 96168,
       "pending": 0
     },
     "warnlist": {
-      "channel_ids": 1581,
+      "channel_ids": 1579,
       "entries": 1616,
-      "gone": 4,
+      "gone": 6,
       "missing": 1,
-      "ok": 1611,
+      "ok": 1609,
       "pending": 0
     }
   },
-  "source_commit": "a7a07d01978e2eb9603ef5effa8275bb4dfe2369"
+  "source_commit": "d53179424e0a87d2d0b14f0fbdb4b75f7c49a7fb"
 }
